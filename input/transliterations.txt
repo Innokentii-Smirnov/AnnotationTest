@@ -26,6 +26,7 @@
 (-)d<del_fin/>a-ma(-)x<del_in/>
 (-)d<del_fin/>u-ni-t<del_in/>a<corr c="?"/>(-)
 (-)d<del_fin/>u<corr c="?"/>-u-ri(-)
+(-)e<del_fin/>n-na
 (-)g<del_fin/>a-<ras_in/>lu<ras_fin/>-ú-wa
 (-)g<del_fin/>a-a-la
 (-)g<del_fin/>a<corr c="?"/>-a-ta-li
@@ -2203,6 +2204,7 @@
 <d>m</d>ma-an-na-mi-iš-du-un
 <d>m</d>ta-<del_in/>aš-me-šar-ri-pal<del_fin/>
 <d>m</d>ta-aš-m<del_in/>i-šar-ri-ta<del_fin/>
+<d>m</d>ta-aš-mi-<d>D</d><sGr>LUGA<del_fin/>L</sGr>-ma-ni-wi<subscr c="i"/>
 <d>m</d>ta-aš-mi-<d>D</d><sGr>LUGAL</sGr>-ma<del_fin/>-<laes_in/>ni<laes_fin/>-wi<subscr c="i"/>
 <d>m</d>ta-aš-mi-<sGr>LUGAL</sGr>-i<del_in/>n<del_fin/>
 <d>m</d>ta-aš-mi-šar-ri-bi
@@ -3007,6 +3009,7 @@
 <del_fin/>-ri
 <del_fin/>-ri(-)eš-šal-lim
 <del_fin/>-ri-e-x<del_in/>
+<del_fin/>-ri-eš
 <del_fin/>-ri-ia
 <del_fin/>-ri-ia-aš
 <del_fin/>-ri-ik-ki
@@ -6032,6 +6035,7 @@
 <laes_in/>ta-a<laes_fin/>-ta-an-a-al
 <laes_in/>ta-ad<laes_fin/>-du
 <laes_in/>ta-al-ḫi-na<laes_fin/>-ša
+<laes_in/>ta-an-ti-na-am<laes_fin/>
 <laes_in/>ta-ap-da-ni<corr c="(?)"/><laes_fin/>
 <laes_in/>ta-ma<laes_fin/>-a-aš-ši-na
 <laes_in/>ta<corr c="?"/>-a<laes_fin/>-bi-i-ú<note c="Nach dem Foto scheint ein 〈SP_f_AO_3a_SIGN〉TA〈/SP_f_AO_3a_SIGN〉 wahrscheinlicher als ein 〈SP_f_AO_3a_SIGN〉GA〈/SP_f_AO_3a_SIGN〉 zu sein, aber ohne es völlig ausschließen zu können."/>
@@ -6872,6 +6876,7 @@
 <sGr>AMA</sGr>
 <sGr>AMAR</sGr>-ti
 <sGr>ARAD</sGr>
+<sGr>ARAD</sGr><aGr>-KA</aGr>
 <sGr>ARAD</sGr><d>MEŠ</d>-iš
 <sGr>BA.ÚŠ</sGr>
 <sGr>BA.ÚŠ</sGr>-da
@@ -7141,6 +7146,7 @@
 <sGr>KI.MIN</sGr>
 <sGr>KI<del_fin/>.<laes_in/>MIN</sGr><corr c="?"/><laes_fin/><del_in/>
 <sGr>KUR.KUR</sGr><d>MEŠ</d>
+<sGr>KUR.KUR</sGr><d>MEŠ</d>(-)na(-)<laes_in/>ak-ku<laes_fin/>-<del_in/>
 <sGr>KUR.KUR</sGr><d>MEŠ</d>-ni-bi-n<del_in/>a
 <sGr>KUR.KUR</sGr><d>MEŠ</d><aGr>-TI</aGr>
 <sGr>KUR</sGr>
@@ -8019,6 +8025,7 @@ a-ku-ul-la
 a-ku-ul-li<del_fin/>-ri
 a-ku-um
 a-ku-uš
+a-ku-uš-<del_in/>ta<del_fin/>
 a-ku-uš-ku-ta
 a-ku-uš-ta
 a-ku-ú-ma-a-al-la
@@ -9602,6 +9609,7 @@ da-ḫi-ni-eš
 da<corr c="?"/>-ki
 da<corr c="?"/><del_fin/>-<laes_in/>a<laes_fin/>-ḫi-ni-pa
 da<del_fin/>-<laes_in/>i<laes_fin/>-nu-ia-a
+da<del_fin/>-an-ti
 da<del_in/>m-r<del_fin/>i<corr c="!?"/>-e-el<note c="Die Platzverhältnisse und die Verteilung der Keile könnten für ein ḪU statt eines RI sprechen."/>
 da<del_in/>m-ra
 da<del_in/>m-ri-e-e<del_fin/>l
@@ -9959,6 +9967,7 @@ e-gi
 e-gi-<ras_in/>ni<ras_fin/>
 e-gi-n<del_in/>a
 e-i<del_fin/>n-za-ar-ra
+e-i<del_fin/>r-ti
 e-i<del_in/>n-
 e-ia-a<corr c="sic"/>-ri-eš<note c="Das A fehlt in der Autographie."/>
 e-ia-ar-ri(-)<del_in/>
@@ -10400,6 +10409,7 @@ ga-<laes_in/>na-ki<laes_fin/>-<del_in/>it-ḫi
 ga-<ras_in/>a<ras_fin/>-aš-šu-i
 ga-<ras_in/>aš<corr c="!"/><ras_fin/>-ša-ap-t<del_in/>e(-)
 ga-<ras_in/>aš<ras_fin/>-ti
+ga-<ras_in/>aš<ras_fin/>-šap-t<del_in/>a-am<del_fin/>
 ga-a-aš-la
 ga-a-da-a-ú-ul
 ga-a-ta-al
@@ -10904,6 +10914,7 @@ i-š<del_fin/>a-aš
 i-š<del_in/>a-aš<corr c="?"/><del_fin/>
 i-š<del_in/>a-aš<del_fin/>
 i-š<del_in/>u-uḫ-ni
+i-š<del_in/>u<del_fin/>-l<del_in/>i
 i-ša
 i-ša-<del_in/>
 i-ša-<laes_in/>aš-ša<laes_fin/>
@@ -10923,6 +10934,7 @@ i-ša-aš-ku-šu
 i-ša-aš-ku<del_fin/>-šu
 i-ša-aš<del_fin/>-ku-un
 i-ša-ma
+i-ša-ri<corr c="!"/>-da<note c="Geschrieben AR. Es wäre auch i-ša-ar-da möglich, doch erfordert der Ergativ ein transitives Verb."/>
 i-ša<del_fin/>-aš-ku-un
 i-šal
 i-šal-la
@@ -11473,6 +11485,7 @@ ka-aš-ša-ap-ti
 ka-aš-ša-p<del_in/>a-a-ti-i<del_fin/>l<note c="Vielleicht wäre auc ka-aš-ša-a[p-pa-a?-ti-i]l möglich."/>
 ka-aš-ša-pa-a-ti-il
 ka-aš-ša-pu<del_in/>r<corr c="?"/>-
+ka-aš-ša<del_in/>p-ta-a<del_fin/>m
 ka-aš-šap-ta-am
 ka-aš-šap-ta<corr c="!"/>-am<note c="Geschrieben GA."/>
 ka-aš<del_fin/>-ša-ap-te<note c="Eine Ergänzung mit GA statt KA ist ebenfalls möglich."/>
@@ -12725,6 +12738,7 @@ mu-ut-ri
 mu-uš-a-am
 mu-uš-ni
 mu-uš-pa-a-al
+mu-uš-ta-<del_in/>a-am
 mu-uš-ša-am
 mu-x<del_in/>
 mu-ú-i-ra(-)<del_in/>
@@ -13134,6 +13148,7 @@ ni-eš-ši<note c="Über dem Ende des waagerechten Keils des NI befindet sich ei
 ni-eš-ḫi-na
 ni-ga
 ni-ga(-)za-a<del_in/>z-
+ni-ga-la-aš-tap
 ni-ga-la<corr c="?"/>-aš-tap
 ni-i-<c type="sign">W<del_in/>A</c>-
 ni-i-i<del_in/>r-
@@ -13236,6 +13251,7 @@ nir-<del_in/>
 nir-še
 nu
 nu-<del_in/>
+nu-<del_in/>uz<corr c="?"/>-za-a-i<del_fin/>
 nu-<laes_in/>ku-ú<laes_fin/>-uš-ni-i<del_in/>a(-)
 nu-<laes_in/>ú-la<laes_fin/>
 nu-<laes_in/>ú<laes_fin/>-<del_in/>
@@ -13795,6 +13811,7 @@ pu-ku-ul-ti-tu-ul
 pu-la-aḫ-ḫi(-)aš-ḫi-na<note c="Es liegt eine Lücke zwischen ḪI und AŠ vor."/>
 pu-li-ti-pa-a-e
 pu-lu-uš-d<del_in/>u-
+pu-nu-ḫu-un-ni-b<del_in/>i
 pu-nu-ḫu-un-zi-ra
 pu-nu<del_fin/>-ḫu-un-zi-ra
 pu-r<del_fin/>a-<laes_in/>am<laes_fin/>-mu-uš
@@ -13833,6 +13850,7 @@ pu-u-e-na-šu-uš
 pu-u-ku-<del_in/>
 pu-u-ku-ta-a-ra
 pu-u-la
+pu-u-la-aḫ-ḫi(-)<laes_in/>aš-ḫi-na<laes_fin/><note c="Es liegt keine Lücke zwischen ḪI und AŠ vor."/>
 pu-u-lu-x<del_in/>
 pu-u-r<del_in/>i(-)
 pu-u-ra-al-<laes_in/>li<laes_fin/>-ni(-)ni-eš-<laes_in/>ša<laes_fin/>
@@ -13844,6 +13862,7 @@ pu-u-ri
 pu-u-ri-<laes_in/>i<laes_fin/>-<del_in/>
 pu-u-ri-i<del_in/>t-a-i
 pu-u-ri-ia
+pu-u-ri-ik-ki
 pu-u-ri-pa
 pu-u-ri-pu-t<del_in/>a-al
 pu-u-ri-pu-ta-al
@@ -13893,6 +13912,7 @@ pu-ul-le-eš
 pu-ul-li-iš
 pu-ul-li-pa-a-e
 pu-un-ḫu-na
+pu-un<del_fin/>-ḫu-un-na
 pu-ut-<laes_in/>kar<laes_fin/>-t<del_in/>i(-)
 pu-ut-ga-a-e
 pu-ut-ga-e
@@ -14047,6 +14067,7 @@ t<del_in/>i-pu-uš-ḫa-a-i<del_fin/>
 t<del_in/>i-w<del_fin/>u<subscr c="u"/><corr c="?"/>-u-uš-<laes_in/>ḫa<laes_fin/>(-)<del_in/>
 t<del_in/>u-
 t<del_in/>u-bi-na-šu-uš<del_fin/>
+t<del_in/>u-ni-im-ma<del_fin/>
 t<del_in/>u-u-bi<note c="Oder der gleiche Fehler wie in KBo Rs. IV 34′ tu-u〈〈ru-ub〉〉-bi. "/>
 t<del_in/>u-u-e-en-ni
 t<del_in/>u-u-e-en-ni<del_fin/>
@@ -14885,6 +14906,7 @@ tu-<del_in/>u-wi<subscr c="i"/>-le-eš
 tu-<del_in/>u<corr c="?"/><del_fin/>-ul-li
 tu-<del_in/>um-ma-an-na-iš<del_fin/>
 tu-<laes_in/>u<laes_fin/>-<del_in/>ni
+tu-<laes_in/>u<laes_fin/>-ru-mu
 tu-<ras_in/>ru-uḫ-ḫi<ras_fin/>
 tu-bi-na-šu-uš
 tu-ga-al-la
@@ -14975,6 +14997,7 @@ tu-u-ru-bi-na
 tu-u-ru-ub-bi
 tu-u-ru-ub-bi(-)ni-<del_in/><note c="Es besteht keine Lücke zwischen BI und NI."/>
 tu-u-ru-up-<gap c="(Rasur)"/><del_in/>bi<del_fin/>
+tu-u-ru-up-w<del_fin/>a<subscr c="a"/>-wa<subscr c="a"/>
 tu-u-ru-up-wa<subscr c="a"/>-wa<subscr c="a"/><note c="Vielleicht tu-u-ru-up-wa|a〈〈wa|a〉〉?"/>
 tu-u-ru-uḫ-ḫa-a-e
 tu-u-ru-uḫ-ḫa-a-i
@@ -15419,6 +15442,7 @@ uš-ta-ne-e-di
 uš-ta-ni
 uš-te-ti-ia
 uš-ti-ḫi
+uš-š<del_fin/>i-ni-bi
 uš-ša-la-pa-ú
 uš-ša-la-pa<del_fin/>-ú
 uš-še-e-ep-wa<subscr c="a"/>
@@ -15589,6 +15613,7 @@ wa<subscr c="a"/>-aš-ša-ra
 wa<subscr c="a"/>-aš-še-et-ḫu-le-eš
 wa<subscr c="a"/>-aš-ši
 wa<subscr c="a"/>-aḫ-<laes_in/>ḫa<laes_fin/>-<del_in/>
+wa<subscr c="a"/>-aḫ-ni-i-b<del_in/>i
 wa<subscr c="a"/>-aḫ-r<del_fin/>a-a-ma
 wa<subscr c="a"/>-aḫ-r<del_in/>u-še-en-ni-eš
 wa<subscr c="a"/>-aḫ-ra-a-m<del_in/>a<note c="Das Wort ist eingerückt."/>
@@ -17177,6 +17202,7 @@ zé-er-tum
 šal-la-e-ne-en
 šal-la-i-e-ni-el
 šal-lu-ur-ḫi
+šal-ši
 šal-ḫi-e-du
 šal-ḫi-eš
 šal-ḫu-le-e-eš
@@ -17243,6 +17269,7 @@ zé-er-tum
 šar<corr c="!"/>-ri<note c=" Die Positionierung der Winkelhaken ist ungewöhnlich weit oben." n="19"/>
 šar<corr c="?"/>-r<del_fin/>a-aš-ši-i
 šar<corr c="?"/><del_fin/>-<laes_in/>re<laes_fin/>-eš
+šar<del_fin/>-ru(-)mu-uš-ša-an
 še-<add_in/>el<add_fin/>-li-ni-we<subscr c="e"/><corr c="!"/>-na<note c="Geschrieben ist eine Supskription A."/>
 še-<del_in/>
 še-<del_in/>e-ri
@@ -17885,6 +17912,7 @@ zé-er-tum
 ši-in-zu-uḫ-ḫa-am-ma
 ši-in<del_fin/>-<laes_in/>ta<laes_fin/>-ta-a-i
 ši-in<del_fin/>-ni<corr c="?"/>-ia-<laes_in/>ri<laes_fin/>
+ši-in<del_fin/>-za-an-ni-ma
 ši-ip
 ši-ir-da
 ši-ir-mi-ḫi
@@ -18013,6 +18041,7 @@ zé-er-tum
 ši-ḫi-il-zu-ut
 ši-ḫi-ú-ta-a<del_in/>n
 ši<corr c="?"/>-i<del_fin/>t-aḫ-e-na-an
+ši<corr c="?"/>-iḫ<corr c="?"/>-a<corr c="?"/>-i<del_fin/>l
 ši<corr c="?"/><del_fin/>-<laes_in/>i-ia<laes_fin/>-<del_in/>a<del_fin/>-<laes_in/>i<laes_fin/>
 ši<corr c="?"/><del_fin/>-ia-a-i
 ši<del_fin/>-<laes_in/>ia<corr c="(?)"/><laes_fin/>
@@ -18023,6 +18052,7 @@ zé-er-tum
 šu-<c type="sign">ḪAR</c>-ri
 šu-<del_in/>
 šu-<del_in/>u-ni-ia
+šu-<del_in/>u-ur-ri
 šu-<del_in/>u<corr c="?"/>-p<del_fin/>a-am
 šu-<del_in/>u<corr c="?"/>-ḫu<corr c="?"/>-u<del_fin/>r-ri
 šu-<del_in/>up-ri-bi
@@ -18406,6 +18436,7 @@ zé-er-tum
 šu<del_fin/>-<laes_in/>u<laes_fin/>-ni-ia
 šu<del_fin/>-<laes_in/>u<laes_fin/>-ni-ip
 šu<del_fin/>-<laes_in/>wa<laes_fin/>-lu-uš
+šu<del_fin/>-uḫ-a-an-ni-im
 šu<del_fin/>m-mi-in
 šu<del_fin/>m<corr c="?"/>-mi
 šu<del_in/>m-mi-ta
@@ -18914,6 +18945,7 @@ zé-er-tum
 ḫa-pa-aḫ-<laes_in/>ḫu-u<laes_fin/>-pa-<add_in/>ta<corr c="?"/><add_fin/>
 ḫa-pa-aḫ-ḫu-u-pa-<del_in/>t<del_fin/>a
 ḫa-pal-ki
+ḫa-pu-ru-u<del_in/>n-ni
 ḫa-pu-ru-u<del_in/>n-ni(-)
 ḫa-pu-ru-u<del_in/>n-ni-we<subscr c="e"/>-ni-eš
 ḫa-pu-u-ru-un-ni
@@ -18929,6 +18961,7 @@ zé-er-tum
 ḫa-pur-n<del_in/>a
 ḫa-pur-na
 ḫa-pur-ni
+ḫa-pur-ni-<del_in/>wi<subscr c="i"/><note c="Ein BI als Ergänzung wäre ebenso möglich."/>
 ḫa-pur-ni-in
 ḫa-pur-ni-wi<subscr c="i"/>
 ḫa-ra(-)<del_in/>
@@ -19269,6 +19302,7 @@ zé-er-tum
 ḫi-im-za-at<corr c="!"/>-ḫa-ap<note c="Geschrieben AD."/>
 ḫi-im-zi-du
 ḫi-im-zi-ḫi
+ḫi-in-<del_in/>ni
 ḫi-in-<laes_in/>zi-ta<laes_fin/>
 ḫi-in-<ras_in/>ni<ras_fin/>
 ḫi-in-n<del_in/>i<corr c="?"/>(-)
