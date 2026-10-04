@@ -934,6 +934,7 @@ verb	alal	-al-a=l	al-INT=3PL.ABS
 verb	al	-a=l	ESS=3PL.ABS
 verb	al	-a=l	INT=3PL.ABS
 verb	alam	-al-a=m	al-INT.IMP=2SG.ABS
+verb	alaštap	-al-ašt-a-b	al-RES-INT-b
 verb	aliman	-al-i=man	al-ANTIP=CON
 verb	ališ	-al-i-ež	al-AG-OPT
 verb	alitin	-al-id-en	al-PL.A-3JUSS
@@ -1101,6 +1102,7 @@ verb	arikkal	-ar-i-kki=l	ITER-ANTIP-NEG=3PL.ABS
 verb	arillum	-ar-ill-o-m	ITER-INGR-TR.PFV-3A.SG
 verb	arinna	-ar-i=nna	ITER-ANTIP=3SG.ABS
 verb	arinna	-ar-i=nna	ITER-TR.IMP=3SG.ABS
+verb	arita	-ar-ed-a	ITER-FUT-3A.SG
 verb	arrai	-ar-i-l-ai	ITER-MOD.AG-l-PURP
 verb	arriš	-ar-i-l-ež	ITER-AG-l-OPT
 verb	arrištam	-ar-išt-a=m	ITER-RES-3A.SG=2SG.ABS
@@ -1580,6 +1582,7 @@ verb	tim	-d-i=m	d-ANTIP=2SG.ABS
 verb	tim	-d-i=m	d-ANTIP=CON
 verb	tim	-d-i=m	d-TR.IMP=2SG.ABS
 verb	tim	-d-i=m	d-TR.IMP=CON
+verb	tinam	-d-i=n=am	d-ANTIP=3SG.ABS=CON
 verb	tin	-d-en	d-3JUSS
 verb	tin	-d-i-en	d-AG-3JUSS
 verb	tip	-d-i-b	d-ANTIP-b

@@ -713,6 +713,23 @@
 		"attributes": {},
 		"children": [
 			{
+				"textContent": "(-)e"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "n-na"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
 				"textContent": "(-)g"
 			},
 			{
@@ -63161,6 +63178,60 @@
 				"attributes": {},
 				"children": [
 					{
+						"textContent": "LUGA"
+					},
+					{
+						"tagName": "del_fin",
+						"attributes": {},
+						"children": []
+					},
+					{
+						"textContent": "L"
+					}
+				]
+			},
+			{
+				"textContent": "-ma-ni-wi"
+			},
+			{
+				"tagName": "subscr",
+				"attributes": {
+					"c": "i"
+				},
+				"children": []
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"tagName": "d",
+				"attributes": {},
+				"children": [
+					{
+						"textContent": "m"
+					}
+				]
+			},
+			{
+				"textContent": "ta-aš-mi-"
+			},
+			{
+				"tagName": "d",
+				"attributes": {},
+				"children": [
+					{
+						"textContent": "D"
+					}
+				]
+			},
+			{
+				"tagName": "sGr",
+				"attributes": {},
+				"children": [
+					{
 						"textContent": "LUGAL"
 					}
 				]
@@ -84256,6 +84327,20 @@
 				"tagName": "del_in",
 				"attributes": {},
 				"children": []
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "-ri-eš"
 			}
 		]
 	},
@@ -167640,6 +167725,25 @@
 				"children": []
 			},
 			{
+				"textContent": "ta-an-ti-na-am"
+			},
+			{
+				"tagName": "laes_fin",
+				"attributes": {},
+				"children": []
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"tagName": "laes_in",
+				"attributes": {},
+				"children": []
+			},
+			{
 				"textContent": "ta-ap-da-ni"
 			},
 			{
@@ -192705,6 +192809,30 @@
 				]
 			},
 			{
+				"tagName": "aGr",
+				"attributes": {},
+				"children": [
+					{
+						"textContent": "-KA"
+					}
+				]
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"tagName": "sGr",
+				"attributes": {},
+				"children": [
+					{
+						"textContent": "ARAD"
+					}
+				]
+			},
+			{
 				"tagName": "d",
 				"attributes": {},
 				"children": [
@@ -201704,6 +201832,54 @@
 						"textContent": "MEŠ"
 					}
 				]
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"tagName": "sGr",
+				"attributes": {},
+				"children": [
+					{
+						"textContent": "KUR.KUR"
+					}
+				]
+			},
+			{
+				"tagName": "d",
+				"attributes": {},
+				"children": [
+					{
+						"textContent": "MEŠ"
+					}
+				]
+			},
+			{
+				"textContent": "(-)na(-)"
+			},
+			{
+				"tagName": "laes_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "ak-ku"
+			},
+			{
+				"tagName": "laes_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "-"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
 			}
 		]
 	},
@@ -218392,6 +218568,28 @@
 		"children": [
 			{
 				"textContent": "a-ku-uš"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "a-ku-uš-"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "ta"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
 			}
 		]
 	},
@@ -247215,6 +247413,23 @@
 				"textContent": "da"
 			},
 			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "-an-ti"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "da"
+			},
+			{
 				"tagName": "del_in",
 				"attributes": {},
 				"children": []
@@ -253665,6 +253880,23 @@
 			},
 			{
 				"textContent": "n-za-ar-ra"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "e-i"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "r-ti"
 			}
 		]
 	},
@@ -261416,6 +261648,44 @@
 			},
 			{
 				"textContent": "-ti"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "ga-"
+			},
+			{
+				"tagName": "ras_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "aš"
+			},
+			{
+				"tagName": "ras_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "-šap-t"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "a-am"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
 			}
 		]
 	},
@@ -269589,6 +269859,39 @@
 		"attributes": {},
 		"children": [
 			{
+				"textContent": "i-š"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "u"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "-l"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "i"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
 				"textContent": "i-ša"
 			}
 		]
@@ -269861,6 +270164,32 @@
 		"children": [
 			{
 				"textContent": "i-ša-ma"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "i-ša-ri"
+			},
+			{
+				"tagName": "corr",
+				"attributes": {
+					"c": "!"
+				},
+				"children": []
+			},
+			{
+				"textContent": "-da"
+			},
+			{
+				"tagName": "note",
+				"attributes": {
+					"c": "Geschrieben AR. Es wäre auch i-ša-ar-da möglich, doch erfordert der Ergativ ein transitives Verb."
+				},
+				"children": []
 			}
 		]
 	},
@@ -279584,6 +279913,31 @@
 			},
 			{
 				"textContent": "-"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "ka-aš-ša"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "p-ta-a"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "m"
 			}
 		]
 	},
@@ -300785,6 +301139,23 @@
 		"attributes": {},
 		"children": [
 			{
+				"textContent": "mu-uš-ta-"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "a-am"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
 				"textContent": "mu-uš-ša-am"
 			}
 		]
@@ -307545,6 +307916,15 @@
 		"attributes": {},
 		"children": [
 			{
+				"textContent": "ni-ga-la-aš-tap"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
 				"textContent": "ni-ga-la"
 			},
 			{
@@ -309192,6 +309572,38 @@
 			},
 			{
 				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "nu-"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "uz"
+			},
+			{
+				"tagName": "corr",
+				"attributes": {
+					"c": "?"
+				},
+				"children": []
+			},
+			{
+				"textContent": "-za-a-i"
+			},
+			{
+				"tagName": "del_fin",
 				"attributes": {},
 				"children": []
 			}
@@ -319076,6 +319488,23 @@
 		"attributes": {},
 		"children": [
 			{
+				"textContent": "pu-nu-ḫu-un-ni-b"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "i"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
 				"textContent": "pu-nu-ḫu-un-zi-ra"
 			}
 		]
@@ -319634,6 +320063,35 @@
 		"attributes": {},
 		"children": [
 			{
+				"textContent": "pu-u-la-aḫ-ḫi(-)"
+			},
+			{
+				"tagName": "laes_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "aš-ḫi-na"
+			},
+			{
+				"tagName": "laes_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"tagName": "note",
+				"attributes": {
+					"c": "Es liegt keine Lücke zwischen ḪI und AŠ vor."
+				},
+				"children": []
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
 				"textContent": "pu-u-lu-x"
 			},
 			{
@@ -319809,6 +320267,15 @@
 		"children": [
 			{
 				"textContent": "pu-u-ri-ia"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "pu-u-ri-ik-ki"
 			}
 		]
 	},
@@ -320513,6 +320980,23 @@
 		"children": [
 			{
 				"textContent": "pu-un-ḫu-na"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "pu-un"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "-ḫu-un-na"
 			}
 		]
 	},
@@ -323574,6 +324058,28 @@
 			},
 			{
 				"textContent": "u-bi-na-šu-uš"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "t"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "u-ni-im-ma"
 			},
 			{
 				"tagName": "del_fin",
@@ -337588,6 +338094,31 @@
 				"textContent": "tu-"
 			},
 			{
+				"tagName": "laes_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "u"
+			},
+			{
+				"tagName": "laes_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "-ru-mu"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "tu-"
+			},
+			{
 				"tagName": "ras_in",
 				"attributes": {},
 				"children": []
@@ -339064,6 +339595,40 @@
 			{
 				"tagName": "del_fin",
 				"attributes": {},
+				"children": []
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "tu-u-ru-up-w"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "a"
+			},
+			{
+				"tagName": "subscr",
+				"attributes": {
+					"c": "a"
+				},
+				"children": []
+			},
+			{
+				"textContent": "-wa"
+			},
+			{
+				"tagName": "subscr",
+				"attributes": {
+					"c": "a"
+				},
 				"children": []
 			}
 		]
@@ -347232,6 +347797,23 @@
 		"attributes": {},
 		"children": [
 			{
+				"textContent": "uš-š"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "i-ni-bi"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
 				"textContent": "uš-ša-la-pa-ú"
 			}
 		]
@@ -351613,6 +352195,33 @@
 				"tagName": "del_in",
 				"attributes": {},
 				"children": []
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "wa"
+			},
+			{
+				"tagName": "subscr",
+				"attributes": {
+					"c": "a"
+				},
+				"children": []
+			},
+			{
+				"textContent": "-aḫ-ni-i-b"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "i"
 			}
 		]
 	},
@@ -383126,6 +383735,15 @@
 		"attributes": {},
 		"children": [
 			{
+				"textContent": "šal-ši"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
 				"textContent": "šal-ḫi-e-du"
 			}
 		]
@@ -384073,6 +384691,23 @@
 			},
 			{
 				"textContent": "-eš"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "šar"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "-ru(-)mu-uš-ša-an"
 			}
 		]
 	},
@@ -395594,6 +396229,23 @@
 		"attributes": {},
 		"children": [
 			{
+				"textContent": "ši-in"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "-za-an-ni-ma"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
 				"textContent": "ši-ip"
 			}
 		]
@@ -397584,6 +398236,53 @@
 				"children": []
 			},
 			{
+				"textContent": "-iḫ"
+			},
+			{
+				"tagName": "corr",
+				"attributes": {
+					"c": "?"
+				},
+				"children": []
+			},
+			{
+				"textContent": "-a"
+			},
+			{
+				"tagName": "corr",
+				"attributes": {
+					"c": "?"
+				},
+				"children": []
+			},
+			{
+				"textContent": "-i"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "l"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "ši"
+			},
+			{
+				"tagName": "corr",
+				"attributes": {
+					"c": "?"
+				},
+				"children": []
+			},
+			{
 				"tagName": "del_fin",
 				"attributes": {},
 				"children": []
@@ -397848,6 +398547,23 @@
 			},
 			{
 				"textContent": "u-ni-ia"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "šu-"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "u-ur-ri"
 			}
 		]
 	},
@@ -404202,6 +404918,23 @@
 			},
 			{
 				"textContent": "-lu-uš"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "šu"
+			},
+			{
+				"tagName": "del_fin",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "-uḫ-a-an-ni-im"
 			}
 		]
 	},
@@ -414054,6 +414787,23 @@
 				"children": []
 			},
 			{
+				"textContent": "n-ni"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "ḫa-pu-ru-u"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
 				"textContent": "n-ni(-)"
 			}
 		]
@@ -414274,6 +415024,37 @@
 		"children": [
 			{
 				"textContent": "ḫa-pur-ni"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "ḫa-pur-ni-"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "wi"
+			},
+			{
+				"tagName": "subscr",
+				"attributes": {
+					"c": "i"
+				},
+				"children": []
+			},
+			{
+				"tagName": "note",
+				"attributes": {
+					"c": "Ein BI als Ergänzung wäre ebenso möglich."
+				},
+				"children": []
 			}
 		]
 	},
@@ -421247,6 +422028,23 @@
 		"children": [
 			{
 				"textContent": "ḫi-im-zi-ḫi"
+			}
+		]
+	},
+	{
+		"tagName": "w",
+		"attributes": {},
+		"children": [
+			{
+				"textContent": "ḫi-in-"
+			},
+			{
+				"tagName": "del_in",
+				"attributes": {},
+				"children": []
+			},
+			{
+				"textContent": "ni"
 			}
 		]
 	},

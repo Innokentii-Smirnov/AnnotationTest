@@ -2922,6 +2922,18 @@
 				"translation": "u.B."
 			}
 		],
+		"ARAD-i": [
+			{
+				"form": "pura+mmi",
+				"translation": "Diener; Sklave"
+			}
+		],
+		"puramm": [
+			{
+				"form": "pura+mmi",
+				"translation": "Diener; Sklave"
+			}
+		],
 		"AḪluki": [
 			{
 				"form": "aġluge",
@@ -8733,12 +8745,6 @@
 			}
 		],
 		"purammi": [
-			{
-				"form": "pura+mmi",
-				"translation": "Diener; Sklave"
-			}
-		],
-		"puramm": [
 			{
 				"form": "pura+mmi",
 				"translation": "Diener; Sklave"
@@ -24103,6 +24109,18 @@
 		"šalḫ": [
 			{
 				"form": "šalġi",
+				"translation": "u.B."
+			}
+		],
+		"šalši": [
+			{
+				"form": "šal+že",
+				"translation": "u.B."
+			}
+		],
+		"šalš": [
+			{
+				"form": "šal+že",
 				"translation": "u.B."
 			}
 		],
