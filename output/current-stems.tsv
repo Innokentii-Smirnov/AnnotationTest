@@ -26,6 +26,8 @@ ADJ	aransiḫi	Aranziġ+ġe	tigritisch
 ADJ	arinnaḫ	arinna+ġe	zu Arinna gehörig
 ADJ	arinnaḫi	arinna+ġe	zu Arinna gehörig
 ADJ	ašimaššuḫḫ	až+i+m+a+šš+o+ḫḫe	u.B.
+ADJ	aškupat	ašk+o+bade	u.B.
+ADJ	aškupati	ašk+o+bade	u.B.
 ADJ	ašnuš	ažn+o+že	u.B.
 ADJ	aštuḫḫ	ašt+o+ḫḫe	weiblich
 ADJ	aštuḫḫi	ašt+o+ḫḫe	weiblich
@@ -38,8 +40,12 @@ ADJ	DAGAL-n	DAGAL.ni	breit
 ADJ	DAGALn	DAGAL.ni	breit
 ADJ	ḫamanḫ	ḫaman+ġe	u.B.
 ADJ	ḫamanḫi	ḫaman+ġe	u.B.
+ADJ	ḫapaḫ	ḫava+ġe	u.B.
+ADJ	ḫapaḫi	ḫava+ġe	u.B.
 ADJ	ḫaruḫḫ	ḫar+o+ḫḫe	u.B.
 ADJ	ḫaruḫḫi	ḫar+o+ḫḫe	u.B.
+ADJ	ḫattarina	Ḫattarina	GN
+ADJ	ḫattarin	Ḫattarina	GN
 ADJ	ḫattuḫ	ḫatt+o+ġe	hethitisch; zu Ḫattuša gehörig
 ADJ	ḫattuḫḫ	ḫatt+o+ḫḫe	hethitisch; zu Ḫattuša gehörig
 ADJ	ḫattuḫḫi	ḫatt+o+ḫḫe	hethitisch; zu Ḫattuša gehörig
@@ -64,8 +70,8 @@ ADJ	ḫuram	ḫorami	u.B.
 ADJ	ḫurami	ḫorami	u.B.
 ADJ	ḫuramm	ḫorammi	u.B.
 ADJ	ḫurammi	ḫorammi	u.B.
-ADJ	ikin	egē+ni	mittlere, innere
-ADJ	ikini	egē+ni	mittlere, innere
+ADJ	ikin	ege+ni	mittlere, innere
+ADJ	ikini	ege+ni	mittlere, innere
 ADJ	ikun	eg+o+ni	rein?; süß?
 ADJ	ikun	eg+o+nni	rein?; süß?
 ADJ	ikuni	eg+o+ni	rein?; süß?
@@ -91,9 +97,12 @@ ADJ	kirašii	ker+a+že	dauerhaft; lang
 ADJ	kiraši	ker+a+že	dauerhaft; lang
 ADJ	kiraš	ker+a+že	dauerhaft; lang
 ADJ	kirašši	ker+a+že	dauerhaft; lang
-ADJ	kulaḫi	kul+a+ġe	genannt
+ADJ	kulaḫḫi	kul+a+ḫḫe	genannt
+ADJ	kulaḫḫ	kul+a+ḫḫe	genannt
+ADJ	kulaḫi	kul+a+ḫḫe	genannt
 ADJ	kulaḫ	kul+a+ġe	genannt
 ADJ	kulai	kul+a+ġe	genannt
+ADJ	kulai	kul+a+ḫḫe	genannt
 ADJ	kulimmaššuḫḫ	kul+i+mm+a+šš+o+ḫḫe	u.B.
 ADJ	kulmuri	kulm+o+re	tief?
 ADJ	kulmur	kulm+o+re	tief?
@@ -119,7 +128,6 @@ ADJ	multupati	muld+o+bade	u.B.
 ADJ	multupat	muld+o+bade	u.B.
 ADJ	naḫḫupati	naḫḫ+o+vade	unbesiedelte
 ADJ	naḫḫupat	naḫḫ+o+vade	unbesiedelte
-ADJ	naḫḫuwati(-)	naḫḫ+o+vade	unbesiedelte
 ADJ	naltupati	nald+o+bade	u.B.
 ADJ	naltupat	nald+o+bade	u.B.
 ADJ	natkaman	natk+amm+a+ni	zerstörerisch?; zerstört?
@@ -162,11 +170,14 @@ ADJ	šarraššiḫi	šarr+a+šše+ġe	zum Königtum gehörig
 ADJ	šarraššiḫ	šarr+a+šše+ġe	zum Königtum gehörig
 ADJ	šauw	šauwe	groß?; hervorragend?
 ADJ	šawi	šauwe	groß?; hervorragend?
+ADJ	šiḫai	šieġa+ġe	u.B
 ADJ	šiḫali	šeġali	rein
 ADJ	šiḫal	šeġali	rein
 ADJ	šiḫalupat	šeġal+o+bade	unrein
 ADJ	šiḫruns	šeġr+o+n+ze	angenehm; großzügig
 ADJ	šiḫruš	šeġr+o+že	u.B.
+ADJ	šiiḫaḫ	šieġa+ġe	u.B
+ADJ	šiiḫai	šieġa+ġe	u.B
 ADJ	sikkuḫ	sikk+o+ġe	zerbrochen
 ADJ	silanti	silande	u.B.
 ADJ	silant	silande	u.B.
@@ -217,6 +228,8 @@ ADJ	talmuḫḫ	talm+oḫḫe	groß
 ADJ	talmuḫ	talm+oḫḫe	groß
 ADJ	tatašši	tad+a+šše	lieblich?
 ADJ	tatašš	tad+a+šše	lieblich?
+ADJ	tatiašši	tad+i+a+šše	liebend
+ADJ	tatiašš	tad+i+a+šše	liebend
 ADJ	tatunušši	tad+on+o+šše	lieblich?
 ADJ	tatunušš	tad+on+o+šše	lieblich?
 ADJ	tatušši	tad+o+šše	lieblich?
@@ -246,6 +259,7 @@ ADJ	turuḫḫi	tor+o+ḫḫe	männlich
 ADJ	turuḫḫi	tur+o+ḫḫe	männlich
 ADJ	turuḫḫ	tor+o+ḫḫe	männlich
 ADJ	turuḫḫ	tur+o+ḫḫe	männlich
+ADJ	turuḫi	tor+o+ḫḫe	männlich
 ADJ	turuḫ	tor+o+ḫḫe	männlich
 ADJ	turui	tur+o+ḫḫe	männlich
 ADJ	ulluḫḫ	oll+o+ḫḫe	niedergedrückt?
@@ -259,6 +273,7 @@ ADJ	upi	ove	töricht
 ADJ	up	ove	töricht
 ADJ	urḫi	urġi	wahr
 ADJ	urḫ	urġi	wahr
+ADJ	uruntali	orundali	hinterer
 ADJ	uruntalli	orundalli	hinterer
 ADJ	uruntall	orundalli	hinterer
 ADJ	uruntal	orundali	hinterer
@@ -305,14 +320,16 @@ ADV	šummin	šummi+n	gänzlich
 ADV	šummi	šummi	gänzlich
 ADV	šummi	šummi+n	gänzlich
 ADV	tamramḫi	tamr+am+ġe	neunfach
-ADV	tanu	tānu	machbar?
+ADV	tanu	tanu	machbar?
 ADV	tarpu	tarbu	u.B.
 ADV	tia	tea	sehr
 ADV	tiia	tea	sehr
+ADV	tii	tei	sehr
 ADV	ti	tei	sehr
 ADV	tiunai	te+o+n+ae	viel
 ADV	turia	turi	unten; hinab
 ADV	turii	turi+e	hinab
+ADV	turi	turi	hinab; unten
 ADV	turi	turi	unten; hinab
 ADV	ukku	ukku	u.B.
 ADV	ummu	ummu	u.B.
@@ -338,6 +355,8 @@ CONJ	m	ma	folgendermaßen
 INTJ	au	ao	Siehe!
 INTJ	ḫuwi	ḫuwe	u.B.
 INTJ	ui	ue	nein
+NF	kat	kad	sagen; sprechen
+NF	šin	šin	u.B.
 noun	10-pa	Teššob	DN
 noun	10-p	Teššob	DN
 noun	10-šup	Teššob	DN
@@ -400,6 +419,7 @@ noun	aiw	Ayu	DN
 noun	aka	aga	(Ort) diesseits
 noun	ak	aga	(Ort) diesseits
 noun	ak	agi	u.B.
+noun	akai	agaʾe	u.B.
 noun	akam	agami	u.B.
 noun	akami	agami	u.B.
 noun	akamman	ag+amm+a+ni	u.B.
@@ -411,6 +431,7 @@ noun	akašš	ag+a+šše	u.B.
 noun	akašši	ag+a+šše	u.B.
 noun	akat	Agadi	GN
 noun	akati	Agadi	GN
+noun	akaʾ	agaʾe	u.B.
 noun	aki	agi	u.B.
 noun	akir	ageri	u.B.
 noun	akiš	ag+i+že	u.B.
@@ -421,7 +442,7 @@ noun	akuli	aguli	u.B.
 noun	akullir	Agulliri	GN
 noun	akulliri	Agulliri	GN
 noun	akur	aguri	u.B.
-noun	akurn	ag+ūr+ni	Verzierung
+noun	akurn	ag+ur+ni	Verzierung
 noun	alal	alali	ein Gewand
 noun	alal	Alalu	DN
 noun	al	ali	u.B.
@@ -430,6 +451,8 @@ noun	alam	alami	u.B.
 noun	ALAM	ALAM	Statue
 noun	alampass	alamba+ssi	u.B.
 noun	alampassi	alamba+ssi	u.B.
+noun	alan	alla+ni	Königin
+noun	alani	alla+ni	Königin
 noun	alap	alabi	u.B.
 noun	alapi	alabi	u.B.
 noun	alapinn	alab+i+nni	u.B.
@@ -438,8 +461,6 @@ noun	alaš	al+a+že	u.B.
 noun	alaši	al+a+že	u.B.
 noun	alḫ	alġi	u.B.
 noun	alḫi	alġi	u.B.
-noun	alḫišuw	Alġižuwi	DN
-noun	alḫišuwi	Alġižuwi	DN
 noun	ali	ali	u.B.
 noun	alim	alime	u.B.
 noun	alimii	alime	u.B.
@@ -463,8 +484,11 @@ noun	allani	Allani	DN
 noun	allani	alla+ni	Königin
 noun	allans	Allanzo	DN
 noun	allansu	Allanzo	DN
+noun	allar	allari	u.B.
+noun	allari	allari	u.B.
 noun	allaš	all+a+šše	Herrinnentum
 noun	allašš	all+a+šše	Herrinnentum
+noun	allašši	all+a+šše	Herrinnentum
 noun	alliḫ	Alli+ġe	DN
 noun	alliḫ	all+i+ġe	u.B.
 noun	alliḫi	Alli+ġe	DN
@@ -492,6 +516,8 @@ noun	alulp	alulbi	u.B.
 noun	alulpi	alulbi	u.B.
 noun	alumpasḫ	al+u+mb+a+sḫe	u.B.
 noun	alumpasḫi	al+u+mb+a+sḫe	u.B.
+noun	alupasḫ	alubasḫi	u.B.
+noun	alupasḫi	alubasḫi	u.B.
 noun	alupasḫi	al+u+mb+a+sḫe	u.B.
 noun	alupat	al+o+bade	u.B.
 noun	alupati	al+o+bade	u.B.
@@ -538,8 +564,10 @@ noun	ampaš	amb+a+šše	Brandopfer
 noun	ampašš	amb+a+šše	Brandopfer
 noun	ampašši	amb+a+šše	Brandopfer
 noun	amum	am+o+mi	Botschaft
+noun	amum	amomi	Botschaft, Anweisung
 noun	amumi	am+u+mmi	Administrator
 noun	amumm	am+u+mmi	Administrator
+noun	amumm	amummi	Verwalter
 noun	amummin	am+u+mmi+ni	Verwalter
 noun	amummini	am+u+mmi+ni	Verwalter
 noun	amunki	Ammungi	DN
@@ -571,6 +599,8 @@ noun	ani	ani	u.B.
 noun	anitumt	anedumdi	u.B.
 noun	ankun	anguni	u.B.
 noun	ankuni	anguni	u.B.
+noun	ankuwa	Anguwa	GN
+noun	ankuw	Anguwa	GN
 noun	ann	anni	u.B.
 noun	anni	anni	u.B.
 noun	annip	annivi	u.B.
@@ -600,7 +630,11 @@ noun	apalḫi	av+al+ġe	u.B.
 noun	apali	av+al+i	Feld
 noun	apant	avandi	u.B.
 noun	apanti	avandi	u.B.
+noun	apap	ababi	u.B.
 noun	apapš	ab+a+pše	u.B.
+noun	apapul	ababuli	u.B.
+noun	apapuli	ababuli	u.B.
+noun	apa(-)pulli	pulli	u.B.
 noun	apar	abari	Blei?
 noun	apar	avari	offenes Land
 noun	apari	abari	Blei?
@@ -612,6 +646,8 @@ noun	aparul	av+ar+oli	u.B.
 noun	aparuli	av+ar+oli	u.B.
 noun	aparull	avarulli	u.B.
 noun	aparulli	avarulli	u.B.
+noun	apašta	Abašta	DN
+noun	apašt	Abašta	DN
 noun	ap	ave	u.B.
 noun	ap	avi	Gesicht
 noun	ap	avi	u.B.
@@ -644,6 +680,8 @@ noun	appupi	appubi	u.B.
 noun	appupi	tuppubi	u.B.
 noun	appupi	umbubi	u.B.
 noun	apr	abri	u.B.
+noun	apraḫi	abraʾe	u.B.
+noun	apraʾ	abraʾe	u.B.
 noun	apri	abri	u.B.
 noun	apš	apše	Schlange
 noun	aps	apsi	u.B.
@@ -706,6 +744,8 @@ noun	arn	arni	u.B.
 noun	arni	arni	Sünde
 noun	arnilam	arnilam	Epithet von Šavoška
 noun	arnilamm	arnilam	Epithet von Šavoška
+noun	arniš	arn+i+že	u.B.
+noun	arniši	arn+i+že	u.B.
 noun	arnunn	arn+o+nni	u.B.
 noun	arnunni	arn+o+nni	u.B.
 noun	arnup	arnubi	u.B.
@@ -720,6 +760,10 @@ noun	arrapḫi	Arrapḫa	GN
 noun	arr	arri	u.B.
 noun	arrulutḫ	arr+ol+o+tḫe	u.B.
 noun	arrulutḫi	arr+ol+o+tḫe	u.B.
+noun	arrum	arrumi	u.B
+noun	arrumi	arrumi	u.B
+noun	arrunn	arrunni	u.B.
+noun	arrunni	arrunni	u.B.
 noun	aršappa	Iržappa	DN
 noun	art	arde	Stadt
 noun	arti	arde	Stadt
@@ -729,6 +773,8 @@ noun	artur	arduri	u.B.
 noun	arturi	arduri	u.B.
 noun	arul	aruli	u.B.
 noun	aruli	aruli	u.B.
+noun	arull	arulli	u.B.
+noun	arulli	arulli	u.B.
 noun	arur	aruri	u.B.
 noun	aruwalla	aruwallae	u.B.
 noun	aruwallai	aruwallae	u.B.
@@ -746,7 +792,9 @@ noun	asamm	azammi	Figur
 noun	asammi	azammi	Figur
 noun	ašamr	ažamri	u.B.
 noun	ašamri	ažamri	u.B.
+noun	ašarpašš	až+ar+b+a+šše	u.B.
 noun	ašarpašš	až+arb+a+šše	u.B.
+noun	ašarpašši	až+ar+b+a+šše	u.B.
 noun	ašarpašši	až+arb+a+šše	u.B.
 noun	asasḫ	azasḫi	u.B.
 noun	asasḫi	azasḫi	u.B.
@@ -768,18 +816,23 @@ noun	ašḫitḫi	ašḫ+i+tḫe	u.B.
 noun	ašḫu	ašḫo	Oberseite
 noun	ašḫuma	ašḫ+o+m+ai	opfernd
 noun	ašḫumai	ašḫ+o+m+ai	opfernd
+noun	ašḫumann	ašḫ+um+a+nni	u.B.
+noun	ašḫumanni	ašḫ+um+a+nni	u.B.
+noun	ašḫummann	ašḫ+umm+a+nni	u.B.
+noun	ašḫummanni	ašḫ+umm+a+nni	u.B.
 noun	ašḫušikkun	ašḫ+ož+i+kk+o+nni	Ritualherr(in)
 noun	ašḫušikkuni	ašḫ+ož+i+kk+o+nni	Ritualherr(in)
 noun	ašḫušikkunn	ašḫ+ož+i+kk+o+nni	Ritualherr(in)
 noun	ašḫušikkunni	ašḫ+ož+i+kk+o+nni	Ritualherr(in)
 noun	ašḫušikunni	ašḫ+ož+i+kk+o+nni	Ritualherr(in)
 noun	aši	aže	Fett
-noun	aši	aži	u.B.
 noun	ašiḫ	až+i+ġe	u.B.
 noun	ašiḫi	až+i+ġe	u.B.
 noun	asir	aziri	u.B.
 noun	asiri	assiri	Gefangener
 noun	asiri	aziri	u.B.
+noun	asišš	azi+šši	u.B
+noun	asišši	azi+šši	u.B
 noun	ašiul	ažiuli	u.B.
 noun	ašiwl	ažiuli	u.B.
 noun	aškulišš	ašk+ol+i+šše	u.B.
@@ -796,9 +849,12 @@ noun	ašni	ažne	Gallenblase
 noun	ašrat	ažradi	u.B.
 noun	ašr	ažri	u.B.
 noun	ašri	ažri	u.B.
+noun	ašša	Ašša	DN
+noun	assalli	azalli	Schleier (?)
 noun	aššan	aššani	u.B.
 noun	aššani	aššani	u.B.
 noun	assaruḫḫ	ass+ar+o+ḫḫe	u.B.
+noun	ašš	Ašša	DN
 noun	ašš	ašši	u.B.
 noun	assir	assiri	Gefangener
 noun	assiri	assiri	Gefangener
@@ -825,6 +881,7 @@ noun	aštararrašši	aštari	u.B.
 noun	aštararrašši	šena	Bruder
 noun	aštar	aštari	u.B.
 noun	aštari	aštari	u.B.
+noun	aštaš	ašt+a+že	u.B.
 noun	aštašḫ	ašt+a+šḫe	weibliche Attribute
 noun	aštašḫi	ašt+a+šḫe	weibliche Attribute
 noun	ašt	ašte	(Ehe)frau
@@ -847,6 +904,8 @@ noun	asur	az+o+re	u.B.
 noun	asuri	az+o+re	u.B.
 noun	asusḫ	azusḫi	u.B.
 noun	asusḫi	azusḫi	u.B.
+noun	asussiḫ	azussiġi	u.B.
+noun	asussiḫi	azussiġi	u.B.
 noun	ata	atta	Vater?
 noun	at	ade	u.B.
 noun	atal	adal	stark; der Starke
@@ -884,7 +943,9 @@ noun	attai	atta+i	Vater
 noun	attan	atta+ni	Vater
 noun	attani	atta+ni	Vater
 noun	attanunn	atta+n+o+nni	Patriarch
+noun	attašš	att+a+šše	Vaterschaft
 noun	attašš	att+ašše	Vaterschaft
+noun	attašši	att+a+šše	Vaterschaft
 noun	attašši	att+ašše	Vaterschaft
 noun	att	atta	Vater?
 noun	att	atti	u.B.
@@ -919,6 +980,7 @@ noun	BADniri	BAD.niri	u.B.
 noun	BADtural	pattorali	u.B.
 noun	BADtural	pedorali	u.B.
 noun	BADtural	pittorali	u.B.
+noun	DINGIR	eni	Gottheit
 noun	DINGIR-	eni	Gottheit
 noun	DINGIR-n	eni	Gottheit
 noun	DUB.SAR	DUB.SAR	Schreiber
@@ -947,10 +1009,12 @@ noun	GEŠTU-i	noi	Ohr
 noun	GEŠTU-	noi	Ohr
 noun	GE-ti	GE6.te	Nacht
 noun	GE-ti	mide	u.B.
+noun	GIDRU-	Ḫatti	GN
 noun	GI-	fari	Pfeil
 noun	GIG-ḫuli	GIG+o+ġ+o+li	Kranker
 noun	GIG-š	maroži	Krankheit
 noun	GIGuḫul	GIG+o+ġ+o+li	Kranker
+noun	GI-ri	fari	Pfeil
 noun	GÍR-ri	ḫari	Weg
 noun	GIŠ.GIM.MAŠ-	Kalgamiž	Gilgamesh (PN; DN)
 noun	GIŠ-	tale	Baum; Holz
@@ -979,8 +1043,12 @@ noun	ḫalant	ḫalandi	u.B
 noun	ḫalanti	ḫalandi	u.B
 noun	ḫalikkul	ḫalikkuli	u.B.
 noun	ḫalikkuli	ḫalikkuli	u.B.
+noun	ḫalištarn	ḫalištar+ni	u.B
+noun	ḫalištarni	ḫalištar+ni	u.B
 noun	ḫalk	ḫalgi	u.B.
 noun	ḫalki	ḫalgi	u.B.
+noun	ḫallimk	ḫallimgi	u.B.
+noun	ḫallimki	ḫallimgi	u.B.
 noun	ḫalm	ḫal+mi	Sänger
 noun	ḫalmi	ḫal+mi	Sänger
 noun	ḫalmink	ḫalmingi	u.B.
@@ -992,7 +1060,7 @@ noun	ḫalpataḫ	Ḫalba.taġe	PN
 noun	ḫalp	Ḫalba	GN
 noun	ḫals	ḫalze	Distrikt
 noun	ḫalsi	ḫalze	Distrikt
-noun	ḫalsuḫl	ḫalz+ō+ġ+li	Distriktverwalter
+noun	ḫalsuḫl	ḫalz+o+ġ+li	Distriktverwalter
 noun	ḫalul	ḫaloli	Weintrauben
 noun	ḫaluli	ḫaloli	Weintrauben
 noun	ḫamar	ḫam+ar+i	u.B.
@@ -1027,8 +1095,9 @@ noun	ḫanišḫar	ḫan+e+šḫ+ar+i	u.B.
 noun	ḫanišḫari	ḫan+e+šḫ+ar+i	u.B.
 noun	ḫann	ḫanni	u.B.
 noun	ḫanni	ḫanni	u.B.
-noun	ḫanumašš	ḫan+o+m+a+šše	u.B.
-noun	ḫanumašši	ḫan+o+m+a+šše	u.B.
+noun	ḫanumanš	ḫan+o+m+an+še	u.B.
+noun	ḫanumansi	ḫan+o+m+an+še	u.B.
+noun	ḫanumašši	ḫan+o+m+an+še	u.B.
 noun	ḫanumpasḫ	ḫan+u+mb+a+sḫe	Fruchtbarkeit
 noun	ḫanumpasḫi	ḫan+u+mb+a+sḫe	Fruchtbarkeit
 noun	ḫanupasḫi	ḫan+u+mb+a+sḫe	Fruchtbarkeit
@@ -1036,12 +1105,15 @@ noun	ḫapaḫḫupat	ḫab+aḫḫ+o+bade	u.B.
 noun	ḫapaḫḫupat	ḫav+aḫḫ+o+bade	u.B.
 noun	ḫapalk	ḫabalgi	Eisen?
 noun	ḫapalki	ḫabalgi	Eisen?
+noun	ḫapapul	ḫababoli	u.B.
+noun	ḫapapuli	ḫababoli	u.B.
 noun	ḫapar	ḫav+ar+i	u.B.
 noun	ḫapari	ḫav+ar+i	u.B.
 noun	ḫapašḫ	ḫab+a+šḫe	u.B.
 noun	ḫapašḫi	ḫab+a+šḫe	u.B.
 noun	ḫapirn	ḫaver+ni	Lamm
 noun	ḫapirni	ḫaver+ni	Lamm
+noun	ḫappištimun	ḫappištimuni	u.B.
 noun	ḫapr	ḫabri	u.B.
 noun	ḫapri	ḫabri	u.B.
 noun	ḫapsur	ḫapsori	Speichel
@@ -1101,10 +1173,10 @@ noun	ḫarr	ḫarri	u.B.
 noun	ḪARr	ḫarri	u.B.
 noun	ḪARr	ḫurri	u.B.
 noun	ḪARr	morri	u.B.
+noun	ḫarš	ḫarže	u.B.
+noun	ḫarši	ḫarže	u.B.
 noun	ḫaruḫl	ḫar+o+ġ+li	Reisender?
 noun	ḫaruḫli	ḫar+o+ġ+li	Reisender?
-noun	ḫarunn	ḫar+o+nni	u.B.
-noun	ḫarunni	ḫar+o+nni	u.B.
 noun	ḫarunun	ḫarun+o+ni	u.B.
 noun	ḫarununi	ḫarun+o+ni	u.B.
 noun	ḫaruw	ḫaruwi	u.B.
@@ -1127,6 +1199,7 @@ noun	ḫasian	ḫaziani	Bürgermeister
 noun	ḫašiann	ḫažianni	u.B.
 noun	ḫašianni	ḫažianni	u.B.
 noun	ḫašiat	ḫažiadi	Bogen?
+noun	ḫašiati	ḫažiadi	Bogen?
 noun	ḫasi	Ḫassi	GN
 noun	ḫasi	ḫazi	u.B.
 noun	ḫaši	ḫaži	u.B.
@@ -1157,6 +1230,7 @@ noun	ḫašrimpu(-)i	ḫažrimbuwi	u.B.
 noun	ḫašrimpu(-)ip	ibi	u.B.
 noun	ḫašrimpuw	ḫažrimbuwi	u.B.
 noun	ḫašrimpuwi	ḫažrimbuwi	u.B.
+noun	ḫaššari	ḫaž+ar+i	Öl
 noun	ḫass	Ḫassi	GN
 noun	ḫass	ḫassi	u.B.
 noun	ḫašš	ḫašši	u.B.
@@ -1212,8 +1286,6 @@ noun	ḫiḫuš	ḫeġ+o+že	u.B.
 noun	ḫiḫuši	ḫeġ+o+že	u.B.
 noun	ḫiiaruḫḫi	ḫiar+o+ḫḫe	Gold; Goldenes; golden
 noun	ḫik	ḫegi	u.B.
-noun	ḫilamm	ḫilammi	u.B.
-noun	ḫilammi	ḫilammi	u.B.
 noun	ḫilana	ḫil+ana	u.B.
 noun	ḫilanan	ḫil+an+a+ni	u.B.
 noun	ḫilanani	ḫil+an+a+ni	u.B.
@@ -1223,6 +1295,7 @@ noun	ḫilatimpamašš	ḫil+ad+i+mb+am+a+šše	u.B.
 noun	ḫilatimpamašši	ḫil+ad+i+mb+am+a+šše	u.B.
 noun	ḫil	ḫeli	Ruhm
 noun	ḫil	ḫili	u.B.
+noun	ḫil	ḫil	u.B.
 noun	ḫiliḫ	ḫil+i+ġe	u.B.
 noun	ḫiliḫi	ḫil+i+ġe	u.B.
 noun	ḫilišt	ḫilešti	u.B.
@@ -1244,15 +1317,17 @@ noun	ḫilt	ḫelde	u.B.
 noun	ḫilt	ḫilde	u.B.
 noun	ḫilti	ḫelde	u.B.
 noun	ḫilti	ḫilde	u.B.
-noun	ḫilup	ḫelōvi	Ruhm
+noun	ḫilup	ḫelovi	Ruhm
 noun	ḫimsa	ḫemzi	Bindung?
-noun	ḫimsatḫuš	ḫimz+atḫ+ō+že	gegürtet
-noun	ḫimsatḫuši	ḫimz+atḫ+ō+že	gegürtet
+noun	ḫimsatḫuš	ḫimz+atḫ+o+že	gegürtet
+noun	ḫimsatḫuši	ḫimz+atḫ+o+že	gegürtet
 noun	ḫims	ḫemzi	Bindung?
+noun	ḫims	ḫimzi	u.B.
 noun	ḫimsiḫ	ḫimz+i+ġe	u.B.
 noun	ḫimsiḫi	ḫimz+i+ġe	u.B.
 noun	ḫinnar	ḫinnari	u.B.
 noun	ḫinnari	ḫinnari	u.B.
+noun	ḫinnil	ḫinnili	u.B.
 noun	ḫins	ḫenzi	Schuld?
 noun	ḫinsukar	ḫinz+ugar+i	u.B.
 noun	ḫinsur	ḫinzori	Apfel
@@ -1260,13 +1335,15 @@ noun	ḫinsuri	ḫinzori	Apfel
 noun	ḫinsurukan	ḫinzurug+a+ni	u.B.
 noun	ḫinsurukann	ḫinzurug+a+nni	u.B.
 noun	ḫinsuruk	ḫinzurugi	u.B.
-noun	ḫiparan	ḫeb+ar+ni	Anhänger?
+noun	ḫiparan	ḫeb+ar+ni	Begleiter?
 noun	ḫiparans	ḫevaran+zi	u.B.
 noun	ḫiparansi	ḫevaran+zi	u.B.
 noun	ḫipar	ḫeb+ar+i	u.B.
 noun	ḫipari	ḫeb+ar+i	u.B.
-noun	ḫiparn	ḫeb+ar+ni	Anhänger?
-noun	ḫiparni	ḫeb+ar+ni	Anhänger?
+noun	ḫiparn	ḫeb+ar+ni	Begleiter?
+noun	ḫiparni	ḫeb+ar+ni	Begleiter?
+noun	ḫiparp	ḫebarve	u.B.
+noun	ḫiparpi	ḫebarve	u.B.
 noun	ḫiparul	ḫebaroli	u.B.
 noun	ḫiparuli	ḫebaroli	u.B.
 noun	ḫipat	Ḫebad	DN
@@ -1279,6 +1356,8 @@ noun	ḫipiḫi	ḫib+i+ġe	u.B.
 noun	ḫipratann	ḫebr+ad+a+nni	Gefolge?
 noun	ḫipratanni	ḫebr+ad+a+nni	Gefolge?
 noun	ḫipratun	ḫebr+ad+o+ni	u.B.
+noun	ḫipulan	Ḫebulani	DN
+noun	ḫipulani	Ḫebulani	DN
 noun	ḫipullat	ḫiv+oll+ade	u.B.
 noun	ḫiraḫ	ḫeraġi	Oberarm
 noun	ḫiraḫ	ḫiraġe	u.B.
@@ -1298,8 +1377,8 @@ noun	ḫiripat	ḫir+i+bade	u.B.
 noun	ḫiripati	ḫerb+ade	u.B.
 noun	ḫiripati	ḫirb+adi	Gebundener?; Angepflockter?
 noun	ḫiripati	ḫir+i+bade	u.B.
-noun	ḫirit	ḫir+īdi	Baugrube?
-noun	ḫiriti	ḫir+īdi	Baugrube?
+noun	ḫirit	ḫir+idi	Baugrube?
+noun	ḫiriti	ḫir+idi	Baugrube?
 noun	ḫirpat	ḫerb+ade	u.B.
 noun	ḫirpat	ḫirb+adi	Gebundener?; Angepflockter?
 noun	ḫirp	ḫerbi	Bindung?
@@ -1318,6 +1397,7 @@ noun	ḫišartuḫul	ḫiž+ar+d+o+ġ+o+li	u.B.
 noun	ḫišartuḫuli	ḫiž+ar+d+o+ġ+o+li	u.B.
 noun	ḫiš	ḫeži	u.B.
 noun	ḫiši	ḫeži	u.B.
+noun	ḫišint	ḫižindi	u.B.
 noun	ḫišmaš	ḫižm+a+že	Glanz?
 noun	ḫišmaši	ḫižm+a+že	Glanz?
 noun	ḫišm	ḫižmi	Glanz, glänzend
@@ -1396,9 +1476,7 @@ noun	ḫumn	ḫomni	; Asche; Staub
 noun	ḫumni	ḫomni	Asche?; Altar?
 noun	ḫumni	ḫomni	; Asche; Staub
 noun	ḫumparš	ḫomb+ar+ži	u.B.
-noun	ḫumparš	ḫomv+ar+ži	u.B.
 noun	ḫumparši	ḫomb+ar+ži	u.B.
-noun	ḫumparši	ḫomv+ar+ži	u.B.
 noun	ḫuni	ḫouni	u.B.
 noun	ḫunš	ḫonži	u.B.
 noun	ḫunši	ḫonži	u.B.
@@ -1431,12 +1509,20 @@ noun	ḫupši	ḫopši	u.B.
 noun	ḫupši	ḫupši	u.B.
 noun	ḫupt	ḫopte	u.B.
 noun	ḫupti	ḫopte	u.B.
+noun	ḫupuliašš	ḫub+ol+i+a+šše	u.B.
+noun	ḫupuliašši	ḫub+ol+i+a+šše	u.B.
 noun	ḫupur	ḫovori	u.B.
 noun	ḫupuri	ḫovori	u.B.
+noun	ḫupurn	ḫubur+ni	u.B.
+noun	ḫupurni	ḫubur+ni	u.B.
 noun	ḫupušat	ḫubož+adi	u.B.
+noun	ḫupuštukarra	Ḫubuštugarra	DN
+noun	ḫupuštukarr	Ḫubuštugarra	DN
 noun	ḫupuwašš	ḫub+uwa+šše	ein Gefäß
 noun	ḫupuwašši	ḫub+uwa+šše	ein Gefäß
 noun	ḫura	ḫora	Schoß
+noun	ḫuran	ḫurani	u.B.
+noun	ḫurani	ḫurani	u.B.
 noun	ḫurapitḫ	ḫurabi+tḫi	u.B.
 noun	ḫurapitḫi	ḫurabi+tḫi	u.B.
 noun	ḫurarišk	ḫor+ar+i+ški	u.B.
@@ -1457,10 +1543,10 @@ noun	ḫurparḫ	ḫurb+ar+ġe	u.B.
 noun	ḫurparḫi	ḫurb+ar+ġe	u.B.
 noun	ḫurpat	ḫorv+ade	u.B.
 noun	ḫurpati	ḫorv+ade	u.B.
-noun	ḫurp	ḫōrvi	u.B.
+noun	ḫurp	ḫorvi	u.B.
 noun	ḫurp	ḫurbi	u.B.
 noun	ḫurp	Ḫurvi	DN
-noun	ḫurpi	ḫōrvi	u.B.
+noun	ḫurpi	ḫorvi	u.B.
 noun	ḫurr	Ḫorri	DN
 noun	ḫurr	ḫurri	u.B.
 noun	ḫurri	Ḫorri	DN
@@ -1477,6 +1563,7 @@ noun	ḫurti	ḫordi	Fenster?
 noun	ḫuruman	ḫorum+ni	u.B.
 noun	ḫurumn	ḫorum+ni	u.B.
 noun	ḫurumu	ḫorum+ni	u.B.
+noun	ḫurumun	ḫorum+ni	u.B.
 noun	ḫurun	ḫoruni	u.B.
 noun	ḫurunn	ḫor+o+nni	u.B.
 noun	ḫurupat	ḫor+o+vade	u.B.
@@ -1487,7 +1574,7 @@ noun	ḫurušš	ḫur+o+šše	u.B.
 noun	ḫurušši	ḫur+o+šše	u.B.
 noun	ḫuruwat	ḫor+o+vade	u.B.
 noun	ḫuš	ḫoži	u.B.
-noun	ḫuš	ḫūži	u.B.
+noun	ḫuš	ḫuži	u.B.
 noun	ḫuši	ḫoži	u.B.
 noun	ḫušimmašš	ḫuž+i+mm+a+šše	u.B.
 noun	ḫušitui	ḫužiduwi	u.B.
@@ -1531,14 +1618,8 @@ noun	ḫut	Ḫode	DN
 noun	ḫut	ḫode	u.B.
 noun	ḫuti	Ḫode	DN
 noun	ḫuti	ḫode	u.B.
-noun	ḫutillura	Ḫodellora	DN
-noun	ḫutillur	Ḫodellora	DN
 noun	ḫutillur	Ḫodellori	DN
 noun	ḫutilluri	Ḫodellori	DN
-noun	ḫutina	Ḫodena	DN, GN
-noun	ḫutin	Ḫodena	DN, GN
-noun	ḫutin	Ḫodeni	DN, GN
-noun	ḫutini	Ḫodeni	DN, GN
 noun	ḫutir	ḫod+i+re	u.B.
 noun	ḫutiri	ḫod+i+re	u.B.
 noun	ḫutirna	ḫoder+na	u.B.
@@ -1576,6 +1657,7 @@ noun	ia	Ea	DN
 noun	ian	iani	u.B.
 noun	iant	Iandu	DN
 noun	iantu	Iandu	DN
+noun	iarḫ	iar+ġe	u.B.
 noun	iar	iari	u.B.
 noun	iari	eyari	Löwe
 noun	iari	iari	u.B.
@@ -1635,6 +1717,8 @@ noun	ik	igi	u.B.
 noun	iki	igi	u.B.
 noun	ikin	egi	Inneres; Mitte; innere
 noun	ikinkališ	Igingališ	GN
+noun	ikinna	eginnae	u.B.
+noun	ikinnai	eginnae	u.B.
 noun	ikinn	ege+nni	Inneres, innere
 noun	ikinni	ege+nni	Inneres, innere
 noun	ikir	egiri	u.B.
@@ -1665,6 +1749,8 @@ noun	ilamiḫurr	Ilamiġorra	PN
 noun	ilamirḫi	elm+ir+ġe	Eidgemäßer(?)
 noun	ilamtuḫi	Ilamd+o+ġe	GN
 noun	ilamtuḫ	Ilamd+o+ġe	GN
+noun	ilanš	elan+ži	u.B.
+noun	ilanši	elan+ži	u.B.
 noun	ilapa	Ilava	GN
 noun	ilap	elabi	u.B.
 noun	ilapi	elabi	u.B.
@@ -1685,9 +1771,13 @@ noun	ili	ili	u.B.
 noun	ilil	elili	Fest
 noun	ilili	elili	Fest
 noun	il	ili	u.B.
+noun	ilišk	el+i+ški	u.B.
 noun	ilišk	eliški	u.B.
+noun	iliški	el+i+ški	u.B.
 noun	iliški	il+e+ški	u.B.
+noun	iliški	il+i+ški	u.B.
 noun	ilišk	il+e+ški	u.B.
+noun	ilišk	il+i+ški	u.B.
 noun	ilišt	ilešti	u.B.
 noun	ilit	el+idi	u.B.
 noun	iliti	el+idi	u.B.
@@ -1706,6 +1796,8 @@ noun	illi	Elli	GN
 noun	ill	Illa	GN
 noun	illuḫullašš	elluġ+ull+a+šše	u.B.
 noun	illuḫullašši	elluġ+ull+a+šše	u.B.
+noun	illuita	Elluida	u.B.
+noun	illuit	Elluida	u.B.
 noun	illul	ill+uli	u.B.
 noun	ilm	elmi	Eid; Schwur
 noun	ilmi	elmi	Eid; Schwur
@@ -1722,11 +1814,15 @@ noun	iltara	Ildara	DN
 noun	iltar	Ildara	DN
 noun	ilt	elde	u.B.
 noun	ilti	elde	u.B.
+noun	ilulišk	el+ol+i+ški	u.B.
+noun	iluliški	el+ol+i+ški	u.B.
 noun	ilullan	ilollani	u.B.
 noun	iluntar	il+und+ar+i	u.B.
 noun	ilurul	eloruli	u.B.
 noun	iluruwašši	iluruwa+šše	u.B.
 noun	iluruwašš	iluruwa+šše	u.B.
+noun	im	emi	u.B.
+noun	imi	emi	u.B.
 noun	imi	ime	u.B.
 noun	im	ime	u.B.
 noun	immanti	immande	u.B.
@@ -1778,11 +1874,15 @@ noun	inni	inni	u.B.
 noun	innikalt	ennigaldi	u.B.
 noun	innikalti	ennigaldi	u.B.
 noun	inn	inni	u.B.
+noun	innipš	enn+i+pše	u.B.
+noun	innipši	enn+i+pše	u.B.
 noun	innuni	inn+o+ni	u.B.
 noun	innun	inn+o+ni	u.B.
 noun	insar	en+zari	Götterschaft
 noun	insari	en+zari	Götterschaft
 noun	insarri	en+zari	Götterschaft
+noun	intan	endani	u.B.
+noun	intani	endani	u.B.
 noun	intani	ind+a+ni	u.B.
 noun	intan	ind+a+ni	u.B.
 noun	intanni	ind+a+nni	u.B.
@@ -1819,6 +1919,8 @@ noun	ipiršiḫ	ever+že+ġe	das zum Herrentum gehörige
 noun	ip	ivi	u.B.
 noun	ipla	Ebla	GN
 noun	ipl	Ebla	GN
+noun	ippi	ippi	u.B.
+noun	ipp	ippi	u.B.
 noun	ippir	epp+i+re	u.B.
 noun	ippiri	epp+i+re	u.B.
 noun	iprat	ibradi	u.B.
@@ -1853,7 +1955,6 @@ noun	iran	er+ani	Abgabe
 noun	irani	er+ani	Abgabe
 noun	irat	erade	Vogel
 noun	irati	erade	Vogel
-noun	irati(-)	erade	Vogel
 noun	irḫari	irġari	u.B.
 noun	irḫar	irġari	u.B.
 noun	irḫ	erġi	u.B.
@@ -1873,6 +1974,8 @@ noun	irir	iriri	u.B.
 noun	ir	iri	u.B.
 noun	irirri	iriri	u.B.
 noun	irišank	erižangi	u.B.
+noun	irki	irgi	u.B.
+noun	irk	irgi	u.B.
 noun	irn	erni	u.B.
 noun	irni	erni	u.B.
 noun	irni	irni	das Gleiche?
@@ -1891,7 +1994,9 @@ noun	irpir	erbiri	u.B.
 noun	irpiri	erbiri	u.B.
 noun	irpitak	Erbidag	DN
 noun	iršappa	Iržappa	DN
+noun	iršappi	Iržappi	DN
 noun	iršapp	Iržappa	DN
+noun	iršapp	Iržappi	DN
 noun	irš	erži	u.B.
 noun	irši	erži	u.B.
 noun	irširi	Iržiri	DN
@@ -1910,7 +2015,6 @@ noun	išari	iž+ar+i	u.B.
 noun	išar	iž+ar+i	u.B.
 noun	iš	eže	Erde
 noun	išḫara	Išḫara	DN
-noun	išḫara(-)	Išḫara	DN
 noun	išḫar	Išḫara	DN
 noun	išḫ	ešḫi	u.B.
 noun	išḫi	ešḫi	u.B.
@@ -1925,15 +2029,16 @@ noun	išimirši	ižimir+že	u.B.
 noun	išimirš	ižimir+že	u.B.
 noun	išipap	Ežeb.Ābu	PN
 noun	išipapu	Ežeb.Ābu	PN
-noun	išipapu(-)	Ežeb.Ābu	PN
 noun	išiš	ežeži	u.B.
 noun	išit	ežidi	u.B.
 noun	iš	iža	(Ort) jenseits
 noun	iš	iže	Regen
 noun	iš	iži	Regen?
 noun	iš	iži	u.B.
-noun	iškalli	iškalli	Epithet von Uršui
-noun	iškall	iškalli	Epithet von Uršui
+noun	iškalli	Iškalli	DN
+noun	iškalli	Iškalli	GN
+noun	iškall	Iškalli	DN
+noun	iškall	Iškalli	GN
 noun	iškap	eškave	u.B.
 noun	iškapi	eškave	u.B.
 noun	iškar	ešk+ar+i	u.B.
@@ -1961,12 +2066,16 @@ noun	išš	ešši	Schild?
 noun	išši	ešše	u.B.
 noun	išši	ešši	Pferd?
 noun	išši	ešši	Schild?
+noun	issi	issi	u.B.
+noun	iss	issi	u.B.
 noun	išš	išši	u.B.
 noun	ištani	ištani	Inneres
 noun	ištan	ištani	Inneres
 noun	IŠTAR-a	Šavoška	DN
+noun	IŠTAR-ka	IŠTAR	Ištar
 noun	IŠTAR-ka	Šavoška	DN
 noun	IŠTAR-k	Šavoška	DN
+noun	IŠTAR-puška	Šavoška	DN
 noun	IŠTAR	Šavoška	DN
 noun	IŠTAR-	Šavoška	DN
 noun	ištarši	išt+ar+že	u.B.
@@ -1984,15 +2093,18 @@ noun	isusi	izuzi	Emmer
 noun	isus	izuzi	Emmer
 noun	itḫi	itḫi	u.B.
 noun	itḫ	itḫi	u.B.
+noun	it	idi	Bezug?; Körper?
 noun	it	idi	Körper; Bezug
 noun	it	idi	Körper?; Bezug?
 noun	it	idi	u.B.
 noun	it	iedi	u.B.
 noun	itiḫl	edeġli	Prinz?
 noun	itiḫli	edeġli	Prinz?
+noun	iti	idi	Bezug?; Körper?
 noun	iti	idi	Körper; Bezug
 noun	iti	idi	Körper?; Bezug?
 noun	iti	idi	u.B.
+noun	iti	ite	u.B.
 noun	itin	edini	u.B.
 noun	itinna	idenna	Baumeister
 noun	itinn	edinni	u.B.
@@ -2000,6 +2112,7 @@ noun	itinn	idenna	Baumeister
 noun	itinn	idenni	Baumeister
 noun	itinni	edinni	u.B.
 noun	itinni	idenni	Baumeister
+noun	it	ite	u.B.
 noun	itit	id+idi	u.B.
 noun	itkalsi	itkal+zi	Reinheit, Reinigung
 noun	itkals	itkal+zi	Reinheit, Reinigung
@@ -2062,6 +2175,7 @@ noun	kamal	kamali	u.B.
 noun	kamask	kammaski	u.B.
 noun	kami	kamme	ein Tier
 noun	kamirši	kammir+že	u.B.
+noun	kamkati	kangadi	eine Pflanze
 noun	kammask	kammaski	u.B.
 noun	kammi	kamme	ein Tier
 noun	kammirši	kammir+že	u.B.
@@ -2076,6 +2190,8 @@ noun	kanakitḫ	kanag+i+tḫe	eine Pflanze?
 noun	kani	kani	u.B.
 noun	kankalp	kangalvi	u.B.
 noun	kan	kani	u.B.
+noun	kankati	kangadi	eine Pflanze
+noun	kankatiniš	kangadi	eine Pflanze
 noun	kankat	kangadi	eine Pflanze
 noun	kankatuḫḫini	kangad+o+ḫḫi+ni	gangati-Suppe
 noun	kankatuḫḫin	kangad+o+ḫḫi+ni	gangati-Suppe
@@ -2101,6 +2217,7 @@ noun	karapt	karapte	u.B.
 noun	KARAŠ-	KARAŠ	Heer
 noun	kari	kare	Vogelfänger
 noun	kari	kari	u.B.
+noun	kariši	kariži	u.B.
 noun	kariš	kariži	u.B.
 noun	karkani	karg+a+ni	u.B.
 noun	karkan	karg+a+ni	u.B.
@@ -2140,6 +2257,8 @@ noun	kaššapp	kaššabi	Behexung?
 noun	kaššapti	kaššap+te	Behexung?
 noun	kaššapt	kaššap+te	Behexung?
 noun	kaššaptumt	kaššap+te	Behexung?
+noun	kaššapušri	kaššavožri	u.B.
+noun	kaššapušr	kaššavožri	u.B.
 noun	kassi	kasse	Becher?
 noun	kassi	kaze	Becher
 noun	kass	kasse	Becher?
@@ -2159,6 +2278,8 @@ noun	katikkunn	kad+i+kk+o+nni	Sprecher?; Denunziant?
 noun	katikkuʾ	kad+i+kk+o+ʾe	u.B.
 noun	katimmašš	kad+imm+a+šše	u.B.
 noun	katir	kaderi	u.B.
+noun	katiša(-)amummi	amomi	Botschaft, Anweisung
+noun	katiša(-)amummi	amummi	Verwalter
 noun	katital	kaderi	u.B.
 noun	kat	kade	Gerste
 noun	kat	kade	u.B.
@@ -2168,13 +2289,19 @@ noun	katk	kat+ki	Spruch
 noun	katt	katti	u.B.
 noun	katukarni	kad+ugar+ni	Zwist
 noun	katukarn	kad+ugar+ni	Zwist
+noun	kaup	kaubi	eine Waffe
 noun	kaut	kaudi	u.B.
+noun	kawpi	kaubi	eine Waffe
 noun	kiaši	kiaže	Meer
 noun	kiaš	kiaže	Meer
 noun	KI.GUB-ḫi	šindaġe	ein Leberteil
 noun	kiḫi	kiġe	u.B.
 noun	kiḫi	kiʾe	u.B.
 noun	kiḫ	kiġe	u.B.
+noun	kiḫrisi	kiġri+zi	u.B.
+noun	kiḫris	kiġri+zi	u.B.
+noun	kiki	kigi	u.B.
+noun	kik	kigi	u.B.
 noun	kikkuni	kikk+o+ni	u.B.
 noun	kikkun	kikk+o+ni	u.B.
 noun	kiklipatalli	Kiglibadalli	PN
@@ -2206,8 +2333,14 @@ noun	kilti	kel+di	Wohl(befinden)
 noun	kilt	kel+di	Wohl(befinden)
 noun	kiltuwi	kelduwi	u.B.
 noun	kiltuw	kelduwi	u.B.
+noun	kiluliašši	kel+ol+i+a+šše	u.B.
+noun	kiluliašš	kel+ol+i+a+šše	u.B.
 noun	kiluliš	kel+ol+i+že	u.B.
 noun	kilul	kiluli	u.B.
+noun	kilupasḫi	kel+o+b+a+sḫe	u.B.
+noun	kilupasḫ	kel+o+b+a+sḫe	u.B.
+noun	kimali	kimali	u.B.
+noun	kimal	kimali	u.B.
 noun	kimi	kemi	Fundament?
 noun	kim	kemi	Fundament?
 noun	kini	keni	u.B.
@@ -2220,6 +2353,7 @@ noun	kinnar	kenn+ar+i	u.B.
 noun	kinnar	kinn+ar+i	u.B.
 noun	kinnat	kennadi	u.B.
 noun	kinnat	kenn+ar+i	u.B.
+noun	kinniti	kin+idi	u.B.
 noun	kinn	kenni	u.B.
 noun	kipan	kiv+a+ni	u.B.
 noun	kipašši	kev+a+šše	u.B.
@@ -2228,13 +2362,21 @@ noun	kipi	kebi	u.B.
 noun	kipi	kevi	u.B.
 noun	kipi	kibi	u.B.
 noun	kipi	kippe	u.B.
+noun	kipi	kive	u.B.
+noun	kipilsi	kebel+zi	u.B.
+noun	kipils	kebel+zi	u.B.
 noun	kipini	kibini	u.B.
 noun	kipin	kibini	u.B.
 noun	kipiri	kiviri	u.B.
 noun	kipir	kiviri	u.B.
+noun	kipišši	kib+i+šše	u.B.
+noun	kipišš	kib+i+šše	u.B.
+noun	kipittui	kibitt+o+ʾe	u.B.
+noun	kipittuʾ	kibitt+o+ʾe	u.B.
 noun	kip	kebi	u.B.
 noun	kip	kevi	u.B.
 noun	kip	kibi	u.B.
+noun	kip	kive	u.B.
 noun	kiplii	keb+li	Jäger
 noun	kipli	keb+li	Jäger
 noun	kipl	keb+li	Jäger
@@ -2256,6 +2398,8 @@ noun	kipriti	kibridi	Sulfur?
 noun	kiprit	kibridi	Sulfur?
 noun	kipr	kebri	u.B.
 noun	kipr	kevri	Ältester
+noun	kipš	kep+še	u.B.
+noun	kipš	kipši	u.B.
 noun	kipurḫi	kiv+or+ġe	u.B.
 noun	kipurḫ	kiv+or+ġe	u.B.
 noun	kipuri	kev+o+re	u.B.
@@ -2284,8 +2428,8 @@ noun	kirinni	kir+i+nni	u.B.
 noun	kirinn	kir+i+nni	u.B.
 noun	kirinsi	kire+n+ze	Freilassung
 noun	kirins	kire+n+ze	Freilassung
-noun	kiritti	kirētte	lang?
-noun	kiritt	kirētte	lang?
+noun	kiritti	kirette	lang?
+noun	kiritt	kirette	lang?
 noun	kir	kere	u.B.
 noun	kir	keri	u.B.
 noun	kir	kire	u.B.
@@ -2330,6 +2474,8 @@ noun	kišši(-)tamašši	tam+a+šše	u.B.
 noun	kišš	Kešše	PN
 noun	kiss	kissi	u.B.
 noun	kišš	kišši	u.B.
+noun	kissuwatna	Kissuwadna	GN
+noun	kissuwatn	Kissuwadna	GN
 noun	kitapi	kidabi	ein Gewand
 noun	kitap	kidabi	ein Gewand
 noun	kitatuši	ked+ad+o+že	u.B.
@@ -2344,6 +2490,7 @@ noun	kiwli	keuli	u.B.
 noun	kiʾ	kiʾe	u.B.
 noun	kuḫari	kuġ+ar+i	u.B.
 noun	kuḫar	kuġ+ar+i	u.B.
+noun	kuḫi	kuʾe	u.B.
 noun	kuḫmuri	kuġmuri	u.B.
 noun	kuḫmur	kuġmuri	u.B.
 noun	kuḫri	kuġri	u.B.
@@ -2362,6 +2509,10 @@ noun	kulamurši	kul+am+or+že	u.B.
 noun	kulamurš	kul+am+or+že	u.B.
 noun	kulamututki	kul+am+ud+ut+ki	Verleumdung
 noun	kulamututk	kul+am+ud+ut+ki	Verleumdung
+noun	kulaši	kul+a+že	u.B.
+noun	kulaš	kul+a+že	u.B.
+noun	kulia alli	kulialli	Sprecher?
+noun	kuliall	kulialli	Sprecher?
 noun	kuliḫ	kul+i+ġe	Ausspruch?; das Sprechen?
 noun	kuli	kuli	u.B.
 noun	kulimašši	kul+i+m+a+šše	u.B.
@@ -2370,6 +2521,8 @@ noun	kuliri	kol+i+re	u.B.
 noun	kulir	kol+i+re	u.B.
 noun	kulitta	Kulitta	DN
 noun	kulitt	Kulitta	DN
+noun	kuliušna	Kuliužna	GN
+noun	kuliušn	Kuliužna	GN
 noun	kul	kuli	u.B.
 noun	kulli	kulli	u.B.
 noun	kull	kulli	u.B.
@@ -2394,8 +2547,10 @@ noun	kumarpi	Kumarbi	DN
 noun	kumarp	Kumarbi	DN
 noun	kummarpi	Kumarbi	DN
 noun	kummi	Kumme	GN
+noun	kummi	kummi	u.B.
 noun	kummini	Kumme	GN
 noun	kumm	Kumme	GN
+noun	kumm	kummi	u.B.
 noun	kumri	kumri	ein Priester
 noun	kumri	kumri	ein Priester?
 noun	kumr	kumri	ein Priester
@@ -2405,10 +2560,12 @@ noun	kumti	kum+de	Turm
 noun	kumt	kum+de	Turm
 noun	kumuḫš	kumuḫši	u.B.
 noun	kumur	komuri	u.B.
+noun	kuni	koni	u.B.
 noun	kuni	kune	u.B.
 noun	kuni	kuni	u.B.
-noun	kunkalli	kungallē	Fettschwanzschaf
-noun	kunkall	kungallē	Fettschwanzschaf
+noun	kunkalli	kungalle	Fettschwanzschaf
+noun	kunkall	kungalle	Fettschwanzschaf
+noun	kun	koni	u.B.
 noun	kun	kune	u.B.
 noun	kun	kuni	u.B.
 noun	kunsiḫ	kunz+i+ġe	Verbeugung?; das Verbeugen?
@@ -2451,6 +2608,7 @@ noun	KUR-ni	omini	Land
 noun	KUR-n	omini	Land
 noun	KUR-	omini	Land
 noun	kurrinn	kurr+i+nni	u.B.
+noun	kurs	kor+ze	u.B.
 noun	KÚR-	torove	Feind
 noun	kuruppi	koruppi	u.B.
 noun	kurupp	koruppi	u.B.
@@ -2490,6 +2648,7 @@ noun	kuttip	kuttive	u.B.
 noun	kutt	kutte	u.B.
 noun	kutturi	kutturi	u.B.
 noun	kuttur	kutturi	u.B.
+noun	kuttuwašš	kuttuw+a+šše	u.B.
 noun	kutuni	kudoni	Nacken?
 noun	kutun	kudoni	Nacken?
 noun	kuturi	kud+o+re	das Gefallene?
@@ -2500,15 +2659,20 @@ noun	kuturri	kud+o+re	das Gefallene?
 noun	kuwaḫi	kovaġi	eine Kopfbedeckung
 noun	kuwari	kuw+ar+i	u.B.
 noun	kuwar	kuw+ar+i	u.B.
+noun	kuʾ	kuʾe	u.B.
 noun	laḫlaḫḫi	Laġlaḫḫi	GN
 noun	laḫlaḫḫ	Laġlaḫḫi	GN
 noun	lallari	lallari	Klagepriester
 noun	lallar	lallari	Klagepriester
 noun	lampi	lambe	u.B.
 noun	lamp	lambe	u.B.
+noun	 (-)lapiški	lab+e+ški	u.B.
+noun	lapišk	lab+e+ški	u.B.
 noun	lassi	lassi	u.B.
 noun	lass	lassi	u.B.
 noun	lilar	lilari	u.B.
+noun	lilḫui	lilġue	u.B.
+noun	lilḫu	lilġue	u.B.
 noun	lili	leli	Hönig?
 noun	lili	leli	u.B.
 noun	lil	leli	Hönig?
@@ -2526,6 +2690,8 @@ noun	LÚ-k	taġ+akka	Mann
 noun	lullimpar	lull+i+mb+ar+i	u.B.
 noun	lullui	Lullue	GN
 noun	lullu	Lullue	GN
+noun	lullupinni	Lullub+i+nni	GN
+noun	lullupinn	Lullub+i+nni	GN
 noun	lušturi	lošt+o+re	u.B.
 noun	luštur	lošt+o+re	u.B.
 noun	maḫart	maġardi	u.B.
@@ -2540,6 +2706,7 @@ noun	maḫr	maġri	eine Pinienart?
 noun	maḫr	maġri	u.B.
 noun	maḫuri	maġori	u.B.
 noun	maḫur	maġori	u.B.
+noun	maḫuw	maġuwi	u.B.
 noun	maittan	maetta+ni	u.B.
 noun	makalti	magaldi	ein Brot
 noun	makalt	magaldi	ein Brot
@@ -2553,7 +2720,7 @@ noun	malpaš	malvaži	u.B.
 noun	malp	malvi	u.B.
 noun	maluši	mal+o+že	u.B.
 noun	maluš	mal+o+že	u.B.
-noun	mammuri(-)	mam+o+re	u.B.
+noun	mammuri	mam+o+re	u.B.
 noun	mamuri	mam+o+re	u.B.
 noun	mamur	mam+o+re	u.B.
 noun	manḫi	man+ġe	u.B.
@@ -2603,6 +2770,7 @@ noun	maršan	marž+a+ni	u.B.
 noun	maršuwa	Maržuwa	GN
 noun	maršuw	Maržuwa	GN
 noun	martamani	mardam+a+ni	u.B.
+noun	martaman	Mardaman	GN
 noun	martaman	mardam+a+ni	u.B.
 noun	martaman	Mardamanni	GN
 noun	martamanni	Mardamanni	GN
@@ -2673,10 +2841,14 @@ noun	mirišḫ	mir+e+šḫi	u.B.
 noun	mir	meri	u.B.
 noun	mir	miri	u.B.
 noun	mirša	mirži	u.B.
+noun	mirši	merži	u.B.
 noun	mirsi	mirzi	u.B.
+noun	mirš	merži	u.B.
 noun	mirs	mirzi	u.B.
 noun	mirš	mirži	u.B.
 noun	mirulap	mir+ul+avi	u.B.
+noun	mitaḫi	medaġi	u.B.
+noun	mitaḫ	medaġi	u.B.
 noun	mitkitt	mitkitti	u.B.
 noun	mit	mide	u.B.
 noun	muir	mu+i+re	u.B.
@@ -2700,8 +2872,10 @@ noun	munuš	mun+o+že	u.B.
 noun	MUNUS-ti	ašte	(Ehe)frau
 noun	murḫulišt	murġulišti	u.B.
 noun	muri	mori	u.B.
+noun	muri	muri	u.B.
 noun	murm	murmi	u.B.
 noun	mur	mori	u.B.
+noun	mur	muri	u.B.
 noun	murni	murni	u.B.
 noun	murn	murni	u.B.
 noun	murp	murbi	u.B.
@@ -2709,6 +2883,8 @@ noun	murri	morri	u.B.
 noun	murr	morri	u.B.
 noun	muršili	Muržili	PN
 noun	muršil	Muržili	PN
+noun	murti	murdi	u.B.
+noun	murt	murdi	u.B.
 noun	muši	muži	u.B.
 noun	mušipat	muž+i+bade	u.B.
 noun	muš	mušši	u.B.
@@ -2753,12 +2929,15 @@ noun	naḫit	naġidi	u.B.
 noun	naḫliš	naġl+i+že	u.B.
 noun	naḫmasuli	Naġmazuli	DN
 noun	naḫmasul	Naġmazuli	DN
+noun	naḫnas	Naġnazu	DN
+noun	naḫnasu	Naġnazu	DN
 noun	naḫulin	naġ+oll+i+nni	u.B.
 noun	naḫullinn	naġ+oll+i+nni	u.B.
 noun	naḫulliš	naġ+oll+i+že	u.B.
 noun	naia	naya	u.B.
-noun	naiḫi	na+i+ġē	Weide
-noun	naiḫ	na+i+ġē	Weide
+noun	naiḫi	na+i+ġe	Weide
+noun	naiḫ	na+i+ġe	Weide
+noun	nai	naie	u.B.
 noun	nai	naye	u.B.
 noun	nakati	nag+adi	u.B.
 noun	nakat	nag+adi	u.B.
@@ -2786,7 +2965,9 @@ noun	naltir	naldiri	u.B.
 noun	naluiri	naloeri	u.B.
 noun	naluir	naloeri	u.B.
 noun	nalun	nal+o+ni	u.B.
+noun	namali	nammali	Bett
 noun	namalli	nammali	Bett
+noun	namal	nammali	Bett
 noun	namli	namli	Bett
 noun	naml	namli	Bett
 noun	nammali	nammali	Bett
@@ -2817,6 +2998,10 @@ noun	napar	nab+ar+i	u.B.
 noun	napar	Navari	GN
 noun	naparpi	Nabarbi	DN
 noun	naparp	Nabarbi	DN
+noun	napaši	nab+a+že	u.B.
+noun	napaši	nabaži	u.B.
+noun	napaš	nab+a+že	u.B.
+noun	napaš	nabaži	u.B.
 noun	napati	nabadi	u.B.
 noun	napat	nabadi	u.B.
 noun	napi	nabi	(Todes)schicksal
@@ -2845,8 +3030,8 @@ noun	nar	Nara	DN
 noun	nar	nari	u.B.
 noun	našaki	nažagi	u.B.
 noun	našak	nažagi	u.B.
-noun	našarni	nāž+ar+ni	u.B.
-noun	našarn	nāž+ar+ni	u.B.
+noun	našarni	naž+ar+ni	u.B.
+noun	našarn	naž+ar+ni	u.B.
 noun	našp	našpi	u.B.
 noun	našši	nešše	Gabe
 noun	naštapi	naštabi	u.B.
@@ -2883,6 +3068,7 @@ noun	niḫirn	neġer+ni	Brust
 noun	niḫ	niġe	u.B.
 noun	niḫriaši	niġr+i+a+že	u.B.
 noun	niḫriaš	niġr+i+a+že	u.B.
+noun	niḫri	neġer+ni	Brust
 noun	niḫri	niġri	u.B.
 noun	niḫr	niġri	u.B.
 noun	niḫrussi	neġrussi	u.B.
@@ -2891,10 +3077,8 @@ noun	nikall	Nigallu	DN
 noun	nikallu	Nigallu	DN
 noun	nikal	Nigalo	DN
 noun	nikalu	Nigalo	DN
-noun	niki	negi	u.B.
 noun	nikkal	Nikkal	DN
 noun	nikkalu	Nikkal	DN
-noun	nik	negi	u.B.
 noun	nik	nigi	u.B.
 noun	nikri	negri	Schutz, Beschützer
 noun	nikr	negri	Schutz, Beschützer
@@ -2962,6 +3146,7 @@ noun	nirš	nir+že	guter Zustand; Güte
 noun	nirut	nir+ud+i	u.B.
 noun	nišḫi	nešḫi	u.B.
 noun	nišḫ	nešḫi	u.B.
+noun	niš	neži	u.B.
 noun	nišši	nešše	Gabe
 noun	nišš	nešše	Gabe
 noun	nituḫi	ned+o+ġe	u.B.
@@ -3005,6 +3190,8 @@ noun	nurašši	nur+a+šše	u.B.
 noun	nurašš	nur+a+šše	u.B.
 noun	nuriḫi	nor+i+ġe	u.B.
 noun	nuriḫ	nor+i+ġe	u.B.
+noun	nuri	nori	u.B.
+noun	nur	nori	u.B.
 noun	nurpi	nurbi	u.B.
 noun	nurp	nurbi	u.B.
 noun	nurpuw	nurvuwi	u.B.
@@ -3042,6 +3229,7 @@ noun	paḫati	faġadi	u.B.
 noun	paḫ	faġi	u.B.
 noun	paḫḫiri	paḫḫiri	u.B.
 noun	paḫḫir	paḫḫiri	u.B.
+noun	paḫi	faġi	u.B.
 noun	paḫii	paġi	Kopf
 noun	paḫilai	paġilae	u.B.
 noun	paḫila	paġilae	u.B.
@@ -3050,6 +3238,7 @@ noun	paḫi	paġi	u.B.
 noun	paḫi	paʾe	Kopf?
 noun	paḫiri	paġ+i+ri	u.B.
 noun	paḫir	paġ+i+ri	u.B.
+noun	paḫiš	paġ+i+že	u.B.
 noun	paḫiw	paġi	Kopf
 noun	paḫli	paġli	u.B.
 noun	paḫl	paġli	u.B.
@@ -3085,13 +3274,15 @@ noun	painn	pa+i+nni	u.B.
 noun	pain	paeni	u.B.
 noun	pain	paini	Tamariske?
 noun	pain	paini	u.B.
+noun	pai	pae	u.B.
 noun	paipipla	Paib.Ebla	PN
-noun	paipipla(-)	Paib.Ebla	PN
 noun	paipipl	Paib.Ebla	PN
 noun	pairi	pa+i+re	Erbauer
 noun	pairi	paire	u.B.
+noun	pairi	Pairi	DN
 noun	pair	pa+i+re	Erbauer
 noun	pair	paire	u.B.
+noun	pair	Pairi	DN
 noun	pait	faide	u.B.
 noun	paiti	faide	u.B.
 noun	pakami	pag+a+mme	u.B.
@@ -3113,12 +3304,16 @@ noun	palsumašš	falzuma+šše	u.B.
 noun	palsumašši	falzuma+šše	u.B.
 noun	palul	paloli	u.B.
 noun	pamurr	pamurri	u.B.
+noun	panaḫni	panaġni	u.B.
+noun	panaḫn	panaġni	u.B.
 noun	PAN-	išpadi	Köcher
 noun	panniri	panneri	u.B.
 noun	pannir	panneri	u.B.
 noun	pansarḫi	panz+ar+ġe	u.B.
 noun	pansarḫ	panz+ar+ġe	u.B.
+noun	pansi	panze	u.B.
 noun	pansi	panzi	u.B.
+noun	pans	panze	u.B.
 noun	pans	panzi	u.B.
 noun	pantan	fand+a+ni	recht, rechte Seite
 noun	pantani	fand+a+ni	recht, rechte Seite
@@ -3131,6 +3326,8 @@ noun	pantar	pand+ar+i	u.B.
 noun	pant	fandi	recht, rechte Seite
 noun	pant	fandi	u.B.
 noun	panti	fandi	recht, rechte Seite
+noun	PAN-ti	ḫaššiadi	Bogen?
+noun	pa	pae	u.B.
 noun	papani	paba+ni	Berg
 noun	papanni	paba+ni	Berg
 noun	papann	paba+ni	Berg
@@ -3144,6 +3341,8 @@ noun	papšar	fapš+ar+i	u.B.
 noun	papšari	fapš+ar+i	u.B.
 noun	papti	papti	u.B.
 noun	papt	papti	u.B.
+noun	parakan	faragani	u.B.
+noun	parakann	farag+a+nni	u.B.
 noun	parali	parali	u.B.
 noun	paral	parali	u.B.
 noun	par	fare	u.B.
@@ -3174,6 +3373,8 @@ noun	parissati	pariss+ade	ein halbes Kor
 noun	parissat	pariss+ade	ein halbes Kor
 noun	pariuni	parioni	u.B.
 noun	pariun	parioni	u.B.
+noun	pariun	pariuni	u.B.
+noun	pariwni	pariuni	u.B.
 noun	parkamsi	parg+am+zi	u.B.
 noun	parkams	parg+am+zi	u.B.
 noun	park	pargi	u.B.
@@ -3215,6 +3416,7 @@ noun	paši	paže	u.B.
 noun	pašit	faž+idi	u.B.
 noun	pašiti	faž+idi	u.B.
 noun	paš	paže	u.B.
+noun	paš	paži	u.B.
 noun	paššaḫḫi	pašš+aḫḫ+i	Bote?
 noun	paššaḫḫ	pašš+aḫḫ+i	Bote?
 noun	paššar	fašš+ar+i	u.B.
@@ -3235,9 +3437,11 @@ noun	pašti	pašte	u.B.
 noun	pašt	pašte	u.B.
 noun	pašul	faž+uli	u.B.
 noun	pašuli	faž+uli	u.B.
+noun	pašuppašš	faž+upp+a+šše	u.B.
+noun	pašuppašši	faž+upp+a+šše	u.B.
 noun	pasurann	faz+ur+a+nni	Orator
 noun	pasuranni	faz+ur+a+nni	Orator
-noun	pasuranni(-)	faz+ur+a+nni	Orator
+noun	patani	fand+a+ni	recht, rechte Seite
 noun	patarni	padar+ni	Wut
 noun	patarn	padar+ni	Wut
 noun	patiḫ	fadeġi	u.B.
@@ -3250,6 +3454,7 @@ noun	patpir	patpiri	u.B.
 noun	patran	padar+ni	Wut
 noun	pattari	pattari	u.B.
 noun	pattar	pattari	u.B.
+noun	pattinni	patt+i+nni	u.B.
 noun	pattinn	patt+i+nni	u.B.
 noun	patti	patte	u.B.
 noun	pattipuri	pattivori	u.B.
@@ -3268,7 +3473,6 @@ noun	piar	fiyari	u.B.
 noun	piari	fiyari	u.B.
 noun	piari	piari	u.B.
 noun	piar	piari	u.B.
-noun	piḫ	feġ	u.B.
 noun	piḫḫ	feḫḫi	u.B.
 noun	piḫḫi	feḫḫi	u.B.
 noun	piḫi	peġi	u.B.
@@ -3287,6 +3491,7 @@ noun	pilli	pille	Kanal
 noun	pill	pilla	Kanal
 noun	pill	pille	Kanal
 noun	pil	pili	u.B.
+noun	pilut	piludi	u.B.
 noun	pinan	fen+a+ni	u.B.
 noun	piniašši	pin+i+a+šše	u.B.
 noun	piniašš	pin+i+a+šše	u.B.
@@ -3295,7 +3500,9 @@ noun	pintaianni	pindaia+nni	u.B.
 noun	pintaiann	pindaia+nni	u.B.
 noun	pintaian	pindaia+ni	u.B.
 noun	pint	fendi	u.B.
+noun	pintiḫi	pend+i+ġe	u.B.
 noun	pintiḫi	pind+i+ġe	u.B.
+noun	pintiḫ	pend+i+ġe	u.B.
 noun	pintiḫ	pind+i+ġe	u.B.
 noun	pinti	pindi	u.B.
 noun	pintiš	fendeži	u.B.
@@ -3314,6 +3521,7 @@ noun	pirḫin	Perġeni	GN
 noun	pirḫup	perġubi	u.B.
 noun	piri	feri	u.B.
 noun	piri	firi	u.B.
+noun	pirinkar	Piringir	DN
 noun	pirinkir	Piringir	DN
 noun	piri	peri	u.B.
 noun	piri	piri	u.B.
@@ -3368,11 +3576,14 @@ noun	pitušš	pid+o+šše	u.B.
 noun	piyar	fiyari	u.B.
 noun	puḫḫ	foḫḫi	Nase
 noun	puḫḫi	foḫḫi	Nase
+noun	puḫḫi	puḫḫi	Nase?
+noun	puḫḫ	puḫḫi	Nase?
 noun	puḫḫ	puḫḫi	u.B.
 noun	puḫi	poġi	Ersatz; Tausch
 noun	puḫi	puḫḫi	u.B.
 noun	puḫi	puʾi	u.B.
 noun	puḫ	poġi	Ersatz; Tausch
+noun	puḫ	puḫḫi	Nase?
 noun	puḫuiri	puġuiri	u.B.
 noun	puḫuir	puġuiri	u.B.
 noun	puḫukari	poġ+ugar+i	Substitut
@@ -3399,10 +3610,13 @@ noun	pulaḫḫi(-)ašḫi	polaḫḫi+a+šḫe	u.B.
 noun	pulaḫḫiašḫ	polaḫḫi+a+šḫe	u.B.
 noun	pulaḫḫ	polaḫḫi	u.B.
 noun	puli	poli	u.B.
+noun	puli	pule	u.B.
 noun	puli	puli	u.B.
 noun	puliti	pul+idi	u.B.
 noun	pulit	pul+idi	u.B.
+noun	pull	pulli	u.B.
 noun	pul	poli	u.B.
+noun	pul	pule	u.B.
 noun	pul	puli	u.B.
 noun	pulul	Fololi	GN
 noun	pululi	Fololi	GN
@@ -3461,7 +3675,7 @@ noun	purikkunni	for+i+kk+o+nni	Sehender?
 noun	puripat	for+i+bade	u.B.
 noun	puri	pori	u.B.
 noun	purir	for+i+re	u.B.
-noun	puririnn	pur+i+rē+nni	u.B.
+noun	puririnn	pur+i+re+nni	u.B.
 noun	purital	foridali	u.B.
 noun	puritali	foridali	u.B.
 noun	purit	for+idi	u.B.
@@ -3474,7 +3688,7 @@ noun	purpurn	pur+bur+ni	u.B.
 noun	purra	Purra	PN
 noun	purriḫi	purr+i+ġe	u.B.
 noun	purriḫ	purr+i+ġe	u.B.
-noun	purrinni	pur+i+rē+nni	u.B.
+noun	purrinni	pur+i+re+nni	u.B.
 noun	purr	Purra	PN
 noun	purš	alži	u.B.
 noun	purši	purži	u.B.
@@ -3499,7 +3713,9 @@ noun	pušk	fuški	u.B.
 noun	puški	fuški	u.B.
 noun	pušš	fošši	u.B.
 noun	pušš	fušše	u.B.
+noun	pušši	fuššei	u.B.
 noun	pušši	fušše	u.B.
+noun	puššii	fuššei	u.B.
 noun	puššinni	pošš+i+nni	u.B.
 noun	puššinn	pošš+i+nni	u.B.
 noun	pušši	pošši	u.B.
@@ -3519,8 +3735,6 @@ noun	putiḫ	fod+i+ġe	u.B.
 noun	putiḫi	fod+i+ġe	u.B.
 noun	putk	fut+ki	Sohn
 noun	putki	fut+ki	Sohn
-noun	putki(-)	fut+ki	Sohn
-noun	putki(-)ḫi	fut+ki	Sohn
 noun	puttiḫi	put+t+i+ġe	u.B.
 noun	puttiḫ	put+t+i+ġe	u.B.
 noun	putulimašš	fud+ol+i+m+a+šše	u.B.
@@ -3536,6 +3750,8 @@ noun	puw	powe	u.B.
 noun	puʾ	puʾi	u.B.
 noun	šaaitt	ša+aitti	u.B.
 noun	SAG-ḫi	paġi	Kopf
+noun	šaḫapati	šaġabadi	uB.
+noun	šaḫapat	šaġabadi	uB.
 noun	šaḫari	šaġ+ar+i	Ziegenbock
 noun	šaḫar	šaġ+ar+i	Ziegenbock
 noun	šaḫatnati	šaġad+n+adi	Hälfte
@@ -3551,6 +3767,8 @@ noun	šaḫli	šaġle	u.B.
 noun	šaḫl	šaġle	u.B.
 noun	šaḫ	šaġi	u.B.
 noun	šaḫuri	šaġuri	u.B.
+noun	šaḫurni	šaġor+ni	u.B.
+noun	šaḫurn	šaġor+ni	u.B.
 noun	šaḫur	šaġuri	u.B.
 noun	šaḫurunuwa	Šaġurunuwa	PN
 noun	šaḫurunuw	Šaġurunuwa	PN
@@ -3560,15 +3778,18 @@ noun	šaišḫi	ša+i+šḫe	u.B.
 noun	šaišḫ	ša+i+šḫe	u.B.
 noun	saiš	sa+i+že	u.B.
 noun	šaitt	ša+aitti	u.B.
+noun	šakal	šagali	u.B.
 noun	sakap	sagabu	u.B.
 noun	sakapu	sagabu	u.B.
 noun	šakar	šag+ar+i	u.B.
 noun	šakarupai	šagarubai	u.B.
 noun	šakarupa	šagarubai	u.B.
+noun	šaki	šagi	u.B.
 noun	sakkanti	sakkandi	u.B.
 noun	sakkant	sakkandi	u.B.
 noun	sakmi	sag+me	u.B.
 noun	sakm	sag+me	u.B.
+noun	šak	šagi	u.B.
 noun	šakumši	šag+um+že	u.B.
 noun	šakumš	šag+um+že	u.B.
 noun	šalani	šal+a+nni	u.B.
@@ -3578,6 +3799,8 @@ noun	šalann	šal+a+nni	u.B.
 noun	šalapnir	šalabniri	u.B.
 noun	šalapni	šalab+ni	u.B.
 noun	šalapn	šalab+ni	u.B.
+noun	salaptara	Salaptara	GN
+noun	salaptar	Salaptara	GN
 noun	šala	šala	Tochter
 noun	šalaš	Šalaž	DN
 noun	šalati	šalade	u.B.
@@ -3598,8 +3821,10 @@ noun	šallurḫ	šallur+ġe	u.B.
 noun	salmatḫi	salmatḫi	Epithet von Nubadig
 noun	salmatḫ	salmatḫi	Epithet von Nubadig
 noun	salmi	salmi	Bild; Statue
+noun	salmi	Salmi	DN
 noun	salmišḫ	salm+i+šḫi	u.B.
 noun	salm	salmi	Bild; Statue
+noun	salm	Salmi	DN
 noun	šal	šala	Tochter
 noun	sal	sali	u.B.
 noun	šal	šali	u.B.
@@ -3608,18 +3833,28 @@ noun	šalši	šal+že	u.B.
 noun	šalš	šal+že	u.B.
 noun	šalt	šaldi	u.B.
 noun	šaluš	Šalož	DN
+noun	šamaiani	šamaiani	u.B.
+noun	šamaian	šamaiani	u.B.
 noun	šamani	šamani	u.B.
 noun	šamanni	šamanni	u.B.
 noun	šamann	šamanni	u.B.
 noun	šaman	šamani	u.B.
+noun	šamini	šameni	u.B.
+noun	šamin	šameni	u.B.
+noun	šami	šame	u.B.
 noun	sami	Sami	DN
 noun	sammin	sammi	u.B.
 noun	sammi	sammi	u.B.
 noun	samm	sammi	u.B.
 noun	šamm	šammi	u.B.
+noun	šam	šame	u.B.
 noun	sam	Sami	DN
 noun	šamšati	šamž+adi	Sonnenscheibe?
 noun	šamšat	šamž+adi	Sonnenscheibe?
+noun	šamuḫa	šamoġa	GN
+noun	šamuḫa	Šamoġa	GN
+noun	šamuḫ	šamoġa	GN
+noun	šamuḫ	Šamoġa	GN
 noun	šamura	Šamura	GN
 noun	šamur	Šamura	GN
 noun	šamur	Šamur	GN
@@ -3633,6 +3868,8 @@ noun	šann	šanni	u.B.
 noun	sansami	sanzami	u.B.
 noun	sansam	sanzami	u.B.
 noun	šan	šani	u.B.
+noun	šantalluka	Šandaluga	DN
+noun	šantaluk	Šandaluga	DN
 noun	šanuḫ	šanuġi	u.B.
 noun	sanukar	san+ugar+i	u.B.
 noun	šapalani	šab+al+a+ni	u.B.
@@ -3665,6 +3902,8 @@ noun	šapl	šabli	u.B.
 noun	šapl	šavli	Jahr
 noun	saplunki	sabl+ung+i	u.B.
 noun	saplunk	sabl+ung+i	u.B.
+noun	sappi	sappi	u.B.
+noun	sapp	sappi	u.B.
 noun	šappuši	šapp+o+že	u.B.
 noun	šappuš	šapp+o+že	u.B.
 noun	sapri	sabri	böse
@@ -3679,15 +3918,17 @@ noun	šapti	šapti	u.B.
 noun	šapt	šapti	u.B.
 noun	šapui	šav+o+ʾe	u.B.
 noun	šapurn	šabur+ni	u.B.
-noun	šapuši	šav+ō+že	erhaben
+noun	šapuši	šav+o+že	erhaben
 noun	šapuška	Šavoška	DN
 noun	šapušk	Šavoška	DN
-noun	šapuš	šav+ō+že	erhaben
+noun	šapuš	šav+o+že	erhaben
 noun	šapuʾ	šav+o+ʾe	u.B.
 noun	šarammi	šaramme	u.B.
 noun	šaramm	šaramme	u.B.
 noun	šararmi	šararmi	u.B.
 noun	šararm	šararmi	u.B.
+noun	šariani	šaria+ni	Panzer
+noun	šarian	šaria+ni	Panzer
 noun	šarimmati	Šarimmadi	DN
 noun	šarimmat	Šarimmadi	DN
 noun	šari	šari	u.B.
@@ -3724,6 +3965,8 @@ noun	šaršara	Šaržarai	DN
 noun	sar	sari	u.B.
 noun	šar	šari	u.B.
 noun	šar	šari	Wunsch
+noun	šarši	šar+že	u.B.
+noun	šarš	šar+že	u.B.
 noun	šarš	šarže	u.B.
 noun	šarti	šarde	u.B.
 noun	šart	šarde	u.B.
@@ -3756,6 +3999,8 @@ noun	sass	sassi	u.B.
 noun	sasult	saz+ul+di	u.B.
 noun	šataḫi	šadaġi	u.B.
 noun	šataḫ	šadaġi	u.B.
+noun	šatalsi	šad+al+zi	u.B.
+noun	šatals	šad+al+zi	u.B.
 noun	šatani	šadani	u.B.
 noun	šatani	tadani	u.B.
 noun	šatan	šadani	u.B.
@@ -3767,9 +4012,11 @@ noun	satil	sadeli	u.B.
 noun	šatiri	šaderi	u.B.
 noun	šatir	šaderi	u.B.
 noun	šati	šade	u.B.
+noun	šatki	šat+ki	Stellvertreter?
+noun	šatk	šat+ki	Stellvertreter?
 noun	šatn	šadni	u.B.
 noun	šat	šade	u.B.
-noun	šattaḫamur	šattaġamōri	u.B.
+noun	šattaḫamur	šattaġamori	u.B.
 noun	šattiḫi	šatteġi	u.B.
 noun	šattiḫ	šatteġi	u.B.
 noun	šauri	šauri	Waffe
@@ -3783,18 +4030,18 @@ noun	šayu	šayu	u.B.
 noun	šiaiašši	šiaiašše	u.B.
 noun	šiaiašš	šiaiašše	u.B.
 noun	šiai	šiae	u.B.
-noun	šialii	šialie	u.B.
 noun	šiali	šiale	u.B.
-noun	šiali	šialie	u.B.
 noun	šial	šiale	u.B.
-noun	siani	siani	u.B.
 noun	šiani	šiani	u.B.
-noun	sian	siani	u.B.
 noun	šian	šiani	u.B.
 noun	šia	šiae	u.B.
+noun	šiašiaša(-)api	šia+žia+žavi	u.B.
+noun	šiašiašap	šia+žia+žavi	u.B.
+noun	šiaši	šiaži	u.B.
 noun	šia	šiya	Wasser; Fluss
 noun	šia	šiya	Wasser?; Fluss?
 noun	šia	šiye	Wasser; Fluss
+noun	šiaš	šiaži	u.B.
 noun	šiati	šiadi	u.B.
 noun	šiat	šiadi	u.B.
 noun	SI.GAR-r	SI.GAR.ri	Halszwinge
@@ -3805,6 +4052,8 @@ noun	šiḫalaššiḫ	šeġal+a+šše+ġe	u.B.
 noun	šiḫal	šeġala	rein; Reinheit
 noun	šiḫampi	šeġambi	u.B.
 noun	šiḫamp	šeġambi	u.B.
+noun	šiḫapi	Šiġabi	DN
+noun	šiḫap	Šiġabi	DN
 noun	šiḫa	šeġa	Tor
 noun	šiḫatt	šiġ+atti	u.B.
 noun	šiḫatulimašši	šeġ+ad+ul+i+m+a+šše	u.B.
@@ -3818,6 +4067,7 @@ noun	šiḫils	šeġel+zi	u.B.
 noun	šiḫir	šeġiri	u.B.
 noun	siḫi	seġi	u.B.
 noun	šiḫi	šeġi	u.B.
+noun	šiḫi	šiġi	u.B.
 noun	šiḫi	šiʾe	Auge
 noun	šiḫli	šeġli	rein; Reinheit
 noun	šiḫl	šeġli	rein; Reinheit
@@ -3890,6 +4140,8 @@ noun	šilanni	šel+a+nni	u.B.
 noun	šilann	šel+a+nni	u.B.
 noun	šilap	šelabi	u.B.
 noun	šilap	šilavi	u.B.
+noun	sillantiḫi	sillande+ġe	u.B.
+noun	sillantiḫ	sillande+ġe	u.B.
 noun	šillatar	šill+ad+ar+i	u.B.
 noun	sillišann	selliž+a+nni	u.B.
 noun	sillišan	selliž+a+ni	u.B.
@@ -3919,12 +4171,15 @@ noun	šimikai	Šimiga+i	DN
 noun	šimikanni	Šimeganni	DN?
 noun	šimikann	Šimeganni	DN?
 noun	šimikan	Šimegani	DN?
+noun	šimika	Šimiga	DN
 noun	šimika	Šimiga+i	DN
 noun	šimiki	Šimige	DN
 noun	simiki	simigi	u.B.
 noun	šimik	Šimiga	DN
 noun	šimik	Šimige	DN
 noun	simik	simigi	u.B.
+noun	simikuti	simegudi	u.B.
+noun	simikut	simegudi	u.B.
 noun	šimir	šemiri	u.B.
 noun	šimi	šimi	u.B.
 noun	šimišši	šim+i+šše	u.B.
@@ -3996,6 +4251,10 @@ noun	šin	šini	u.B.
 noun	šinsuw	šen+z+uwi	zweiter
 noun	šintaḫi	šindaġe	ein Leberteil
 noun	šintaḫ	šindaġe	ein Leberteil
+noun	šintalirti	Šinda+l+irde	Siebenzunge
+noun	šintalirt	Šinda+l+irde	Siebenzunge
+noun	šintalpuri	Šinda+l+vori	Siebenblick
+noun	šintalpur	Šinda+l+vori	Siebenblick
 noun	šintaminni	Šendamenni	PN
 noun	šintaminn	Šendamenni	PN
 noun	šintat	šind+ade	siebener Gruppe
@@ -4037,7 +4296,9 @@ noun	sipsiḫḫ	sips+i+ḫḫe	u.B.
 noun	šipši	šepše	u.B.
 noun	šipš	šepše	u.B.
 noun	širammi	šerammi	Norden
+noun	širammi	šerammi	u.B.
 noun	širamm	šerammi	Norden
+noun	širamm	šerammi	u.B.
 noun	širank	šer+ang+i	u.B.
 noun	širḫ	šerġi	u.B.
 noun	širin	Šir+ni	DN
@@ -4046,6 +4307,7 @@ noun	širi	šeri	u.B.
 noun	širi	šire	u.B.
 noun	širi	širi	u.B.
 noun	širi	širi	Zahl
+noun	širi	širre	u.B.
 noun	širiš	Šerižu	DN
 noun	širišu	Šerižu	DN
 noun	širmiḫi	šermin+ġe	Zypresse?
@@ -4061,6 +4323,7 @@ noun	širp	šervi	u.B.
 noun	širri	Šeri	DN
 noun	sirri	serre	Esel
 noun	sirr	serre	Esel
+noun	širr	širre	u.B.
 noun	šir	Šeri	DN
 noun	šir	šeri	u.B.
 noun	šir	šire	u.B.
@@ -4111,10 +4374,12 @@ noun	šitarp	Šidarbu	GN
 noun	šitarpu	Šidarbu	GN
 noun	šitaruwa	Šidaruwa	GN
 noun	šitaruw	Šidaruwa	GN
-noun	šituilia	šēd+oʾ+ilia	fett_gemachte
+noun	šitḫi	šetḫi	u.B.
+noun	šitḫ	šetḫi	u.B.
+noun	šituilia	šed+oʾ+ilia	fett_gemachte
 noun	šituri	šidori	Mädchen; junge Frau
 noun	šitur	šidori	Mädchen; junge Frau
-noun	šituʾili	šēd+oʾ+ilia	fett_gemachte
+noun	šituʾili	šed+oʾ+ilia	fett_gemachte
 noun	šiuḫ	šiuġi	u.B.
 noun	šiwḫ	šiuġi	u.B.
 noun	šiw	šiwi	u.B.
@@ -4160,15 +4425,16 @@ noun	šuḫraš	šoġr+a+že	u.B.
 noun	suḫri	suġri	Gras
 noun	suḫr	suġri	Gras
 noun	šuḫ	šuʾi	u.B.
+noun	šuḫui	šuġuʾe	u.B.
 noun	šuḫuni	šoġoni	Mauer
 noun	šuḫun	šoġoni	Mauer
 noun	šuḫuri	šoġori	Leben
-noun	šuḫuri(-)	šoġori	Leben
 noun	šuḫuri	šoġuri	u.B.
 noun	šuḫuri	šuġori	u.B.
 noun	šuḫur	šoġori	Leben
 noun	šuḫur	šoġuri	u.B.
 noun	šuḫur	šuġori	u.B.
+noun	šuḫuʾ	šuġuʾe	u.B.
 noun	šuilti	šueldi	u.B.
 noun	šuilt	šueldi	u.B.
 noun	šui	šoe	u.B.
@@ -4202,14 +4468,14 @@ noun	šuk	šuge	u.B.
 noun	šuk	šugi	Dach?
 noun	suk	sugi	u.B.
 noun	šukui	šukkue	u.B.
+noun	sukurkuri	Sugurguri	u.B.
+noun	sukurkur	Sugurguri	u.B.
 noun	šuku	šugue	u.B.
 noun	šukuwi	šugue	u.B.
 noun	šukuwi	šuguwe	u.B.
 noun	šukuwi	šukkue	u.B.
 noun	šukuw	šuguwe	u.B.
 noun	sula	soli	Bindung
-noun	sulḫinita	Sulġineda	DN
-noun	sulḫinit	Sulġineda	DN
 noun	šulišḫi	šol+i+šḫe	u.B.
 noun	šulišḫ	šol+i+šḫe	u.B.
 noun	sulišk	sul+eški	u.B.
@@ -4243,8 +4509,6 @@ noun	sumḫarra	sumġarra	u.B.
 noun	sumḫarr	sumġarra	u.B.
 noun	sumḫar	sumġari	u.B.
 noun	sumḫar	sumġar	u.B.
-noun	sumipa	Sumeva	DN
-noun	sumip	Sumeva	DN
 noun	šumki	šumgi	u.B.
 noun	šumk	šumgi	u.B.
 noun	šummani	šomm+a+ni	u.B.
@@ -4265,6 +4529,7 @@ noun	šummu(-)unturi	šomm+und+o+re	der durch sie ausgehändigte?; der der sich 
 noun	šumniški	šumni+ški	Lehrling?
 noun	šumnišk	šumni+ški	Lehrling?
 noun	šumni	šumni	Hand
+noun	šumn	šomni	u.B.
 noun	šumn	šumni	Hand
 noun	šumn	šumni	u.B.
 noun	šumri	šomri	u.B.
@@ -4288,7 +4553,10 @@ noun	sun	soni	u.B.
 noun	šuns	šunzi	u.B.
 noun	sunsumaki	sussumagi	u.B.
 noun	šuntin	šundi+ni	u.B.
-noun	šupala	šowala	Wein
+noun	šupala	Šovala	DN
+noun	šupala	šovala	Wein
+noun	šupal	Šovala	DN
+noun	šupal	šovala	Wein
 noun	supari	subari	u.B.
 noun	supar	sobari	u.B.
 noun	šuparš	šub+ar+že	u.B.
@@ -4297,12 +4565,16 @@ noun	šupa	šowa	Tag
 noun	supḫur	sopḫori	u.B.
 noun	supi	sove	u.B.
 noun	šupi	šubi	u.B.
+noun	šupi	šuppe	u.B.
 noun	supitt	subitti	u.B.
 noun	supn	subni	u.B.
 noun	šuppašši	šupp+a+šše	u.B.
 noun	šuppašš	šupp+a+šše	u.B.
 noun	suppi	suppi	u.B.
+noun	šupp	šuppe	u.B.
 noun	supp	suppi	u.B.
+noun	šuprakunušši	šubragun+o+šše	u.B.
+noun	šuprakunušš	šubragun+o+šše	u.B.
 noun	šupriana	šubri+ana	u.B.
 noun	šuprian	šubri+ana	u.B.
 noun	šupri	šovri	u.B.
@@ -4391,11 +4663,13 @@ noun	susunni	suss+o+nni	u.B.
 noun	sutaḫi	sudaʾe	u.B.
 noun	sutaʾ	sudaʾe	u.B.
 noun	sut	sudi	u.B.
+noun	šutti(-)šumuin	šutti	u.B.
+noun	šutt	šutti	u.B.
+noun	šutt	šutt	u.B.
 noun	suwaḫḫ	Suwaḫḫu	GN
 noun	suwaḫḫu	Suwaḫḫu	GN
-noun	šuwala	šowala	Wein
-noun	šuwal	šowala	Wein
 noun	šuwani	šuw+a+ni	alle?, gesamt?
+noun	šuwann	šuw+a+nni	u.B.
 noun	šuwan	šuw+a+ni	alle?, gesamt?
 noun	šuwari	šuwari	u.B.
 noun	šuwarrišt	šuwarrišti	u.B.
@@ -4430,7 +4704,6 @@ noun	taḫaš	taġ+a+že	Mannhaftigkeit
 noun	taḫḫi	taġe	Mann
 noun	taḫḫi	taḫḫe	u.B.
 noun	taḫḫ	taḫḫe	u.B.
-noun	(-)taḫi	taġe	Mann
 noun	taḫi	taġe	Mann
 noun	taḫi	taġe	u.B.
 noun	taḫni	taġ+ni	Mann
@@ -4484,6 +4757,8 @@ noun	tamari	tam+ar+i	u.B.
 noun	tamar	tam+ar+i	u.B.
 noun	tamašši	tam+a+šše	u.B.
 noun	tamašš	tam+a+šše	u.B.
+noun	taminika	Tameniga	GN
+noun	taminik	Tameniga	GN
 noun	tamkari	tamgari	Händler
 noun	tamkar	tamgari	Händler
 noun	tamkina	Tamgina	DN
@@ -4532,6 +4807,7 @@ noun	tapirinn	tab+i+re+nni	Schmied
 noun	tapiri	tab+i+re	Gießer
 noun	tapir	tab+i+re	Gießer
 noun	tapkinna	Tamgina	DN
+noun	tappiḫ	tapp+i+ġe	u.B.
 noun	tappuši	šapp+o+že	u.B.
 noun	tappuši	tapp+o+že	u.B.
 noun	tappuš	tapp+o+že	u.B.
@@ -4562,6 +4838,7 @@ noun	taptani	tapt+a+ni	u.B.
 noun	taptan	tapt+a+ni	u.B.
 noun	tapti	tapti	u.B.
 noun	tapt	tapti	u.B.
+noun	taptušš	tapt+o+šše	u.B.
 noun	tapušḫi	tav+o+šḫe	u.B.
 noun	tapušḫ	tav+o+šḫe	u.B.
 noun	tarali	tarali	u.B.
@@ -4594,6 +4871,7 @@ noun	tarpi	tarve	u.B.
 noun	tarp	tarve	u.B.
 noun	tarraḫi	tarraġi	u.B.
 noun	tarraḫ	tarraġi	u.B.
+noun	tarri	tarri	u.B.
 noun	tarr	tarri	u.B.
 noun	taršaš	tarž+a+že	u.B.
 noun	tarši	tarže	u.B.
@@ -4624,8 +4902,10 @@ noun	taši	taži	u.B.
 noun	taškarḫi	taškar+ġe	Buchsbaum?
 noun	taškarḫ	taškar+ġe	Buchsbaum?
 noun	tašmi-LUGAL-i	Tažmi.šarri	PN
+noun	tašmi-LUGAL-ma	Tažmi.Šarruma	PN
 noun	tašmišarri	Tažmi.šarri	PN
 noun	tašmišarr	Tažmi.šarri	PN
+noun	tašmišarrum	Tažmi.Šarruma	PN
 noun	tašmiš	Tažmiž	DN
 noun	taššami	taššami	u.B.
 noun	taššammi	taššami	u.B.
@@ -4680,11 +4960,13 @@ noun	TI-	fari	Pfeil
 noun	tiḫḫi	tiḫḫi	u.B.
 noun	tiḫḫit	tiḫḫidi	u.B.
 noun	tiḫḫ	tiḫḫi	u.B.
+noun	tiḫi	teġe	u.B.
 noun	tiḫi	teġi	u.B.
 noun	tiḫit	teġidi	u.B.
 noun	tiḫp	teḫpi	u.B.
 noun	tiḫri	teġri	u.B.
 noun	tiḫr	teġri	u.B.
+noun	tiḫ	teġe	u.B.
 noun	tiḫ	teġi	u.B.
 noun	tiḫuli	teġ+ol+i	u.B.
 noun	tiḫul	teġ+ol+i	u.B.
@@ -4696,6 +4978,7 @@ noun	tiia	teia	u.B.
 noun	tiiat	tei+ade	u.B.
 noun	tii	teia	u.B.
 noun	tii	te	Wort; Sache; Name?
+noun	tii	tive	Wort; Sache
 noun	tii	tiye	Wort; Sache
 noun	tilaḫi	telaʾe	u.B.
 noun	tilaʾ	telaʾe	u.B.
@@ -4735,6 +5018,7 @@ noun	tipat	tibade	u.B.
 noun	tipin	tive	Wort; Sache
 noun	tipin	tivini	Stroh
 noun	tipi	tebe	u.B.
+noun	tipi	tebi	u.B.
 noun	tipi	tive	Sache; Wort
 noun	tipi	tive	Wort; Sache
 noun	tippi	teffe	u.B.
@@ -4742,6 +5026,7 @@ noun	tipp	teffe	u.B.
 noun	tipšari	tip+šari	Rede, Angelegenheit
 noun	tipšar	tip+šari	Rede, Angelegenheit
 noun	tip	tebe	u.B.
+noun	tip	tebi	u.B.
 noun	tip	tibi	u.B.
 noun	tip	tive	Sache; Wort
 noun	tip	tive	Wort; Sache
@@ -4749,6 +5034,8 @@ noun	tipuli	tivoli	u.B.
 noun	tipul	tivoli	u.B.
 noun	tipušḫi	tiv+o+šḫi	Rede
 noun	tipušḫ	tiv+o+šḫi	Rede
+noun	tiri	teri	u.B.
+noun	tir	teri	u.B.
 noun	tir	tiri	u.B.
 noun	tiša	tiža	Herz
 noun	tišat	težadi	u.B.
@@ -4783,7 +5070,6 @@ noun	titipi	tedebi	u.B.
 noun	titip	tedebi	u.B.
 noun	titir	tederi	u.B.
 noun	titi	tidi	u.B.
-noun	ti	tive	Wort; Sache
 noun	ti	tiye	Sache; Wort
 noun	ti	tiye	Wort; Sache
 noun	tit	tidi	u.B.
@@ -4807,10 +5093,14 @@ noun	tuḫatumani	toġ+ad+om+a+ni	u.B.
 noun	tuḫatumanni	toġ+ad+om+a+nni	u.B.
 noun	tuḫatumann	toġ+ad+om+a+nni	u.B.
 noun	tuḫatuman	toġ+ad+om+a+ni	u.B.
+noun	tuḫḫini	toḫḫ+i+ni	u.B.
+noun	tuḫḫin	toḫḫ+i+ni	u.B.
 noun	tuḫmaši	tuġm+a+že	u.B.
 noun	tuḫmaš	tuġm+a+že	u.B.
 noun	tuḫuli	toġuli	u.B.
 noun	tuḫul	toġuli	u.B.
+noun	tuḫuni	tuġuni	u.B.
+noun	tuḫun	tuġuni	u.B.
 noun	tuḫuši	toġ+o+že	u.B.
 noun	tuḫuši	tuġ+o+že	u.B.
 noun	tuḫuš	toġ+o+že	u.B.
@@ -4847,7 +5137,10 @@ noun	tulussi	tulusse	u.B.
 noun	tuluss	tulusse	u.B.
 noun	tumamirni	tumamer+ni	u.B.
 noun	tumamirn	tumamer+ni	u.B.
+noun	tumansi	tomman+zi	u.B.
 noun	tumans	toman+ze	u.B.
+noun	tummansi	tomman+zi	u.B.
+noun	tummans	tomman+zi	u.B.
 noun	tummi	tummi	u.B.
 noun	tumm	tummi	u.B.
 noun	tumnati	tomn+adi	Vierergruppe
@@ -4868,6 +5161,7 @@ noun	tuni	toni	Fußschemel
 noun	tuni	toni	u.B.
 noun	tunki	tungi	u.B.
 noun	tunk	tungi	u.B.
+noun	tunni	tunni	u.B.
 noun	tunn	tunni	u.B.
 noun	tun	toni	Fußschemel
 noun	tun	toni	u.B.
@@ -4905,6 +5199,8 @@ noun	tupšikk	tupšikki	u.B.
 noun	tupši	topši	u.B.
 noun	tupš	topši	u.B.
 noun	tup	tobi	Beschwörung
+noun	turaḫi	turaġi	u.B.
+noun	turaḫ	turaġi	u.B.
 noun	turia	turea	u.B.
 noun	turišḫi	turišḫi	u.B.
 noun	turišḫ	turišḫi	u.B.
@@ -4913,8 +5209,6 @@ noun	turpi	torbe	Feind
 noun	turp	torbe	Feind
 noun	turp	torove	Feind
 noun	turpunn	torvonni	Feind
-noun	turpuri	turb+o+re	u.B.
-noun	turpur	turb+o+re	u.B.
 noun	turši	turže	Lunge
 noun	turš	turže	Lunge
 noun	tur	tori	u.B.
@@ -4940,6 +5234,8 @@ noun	tuwarn	tuw+ar+ni	u.B.
 noun	tuwašši	tuw+a+šše	u.B.
 noun	tuwašš	tuw+a+šše	u.B.
 noun	tuwa	Tuwa	PN
+noun	tuwiari	tuwiari	u.B.
+noun	tuwiar	tuwiari	u.B.
 noun	tuwiškarḫi	tuišk+arġe	u.B.
 noun	tuwi	tui	u.B.
 noun	tuw	tui	u.B.
@@ -4968,6 +5264,7 @@ noun	uḫušamašš	oġ+ož+a+ma+šše	u.B.
 noun	uḫušamašš	uġ+ož+am+a+šše	u.B.
 noun	uḫušš	oġ+o+šše	u.B.
 noun	uikki	uwekki	u.B.
+noun	uili	uweli	u.B.
 noun	uimašši	uw+i+mm+a+šše	Esstisch?
 noun	uimmašši	uw+i+mm+a+šše	Esstisch?
 noun	uimmašš	uw+i+mm+a+šše	Esstisch?
@@ -4982,6 +5279,7 @@ noun	uittani	uw+ett+a+ni	u.B.
 noun	uitt	uwetti	hungrig
 noun	ui	uwi	Brot
 noun	ukil	kili	u.B.
+noun	ukk	ukki	u.B.
 noun	ukri	ugri	Fuß (eines Stuhles)
 noun	ukr	ugri	Fuß (eines Stuhles)
 noun	ukulsiḫ	ug+ol+z+i+ġe	das Niederknien?
@@ -4995,14 +5293,17 @@ noun	ulli	olli	u.B.
 noun	ull	olli	u.B.
 noun	ulluḫuši	oll+uġ+o+že	u.B.
 noun	ulluḫuš	oll+uġ+o+že	u.B.
+noun	ulluḫušši	oll+uġ+o+šše	Entfernte?
+noun	ulluḫušš	oll+uġ+o+šše	Entfernte?
 noun	ull	Ullu	PN
 noun	ullu	Ullu	PN
 noun	ulmi	ol+mi	Waffe
 noun	ulmi	ulme	Skalvin; Dienerin
-noun	ulmi(-)	ulme	Skalvin; Dienerin
 noun	ulm	ol+mi	Waffe
 noun	ulm	ulme	Skalvin; Dienerin
 noun	ul	oli	u.B.
+noun	ulši	olži	u.B.
+noun	ulš	olži	u.B.
 noun	ul	ula	Essen?
 noun	ul	uli	u.B.
 noun	ulutt	olutti	u.B.
@@ -5024,12 +5325,13 @@ noun	umpašši	tupp+a+šše	u.B.
 noun	umpašši	umb+a+šše	u.B.
 noun	umpašš	umb+a+šše	u.B.
 noun	umpa	Umba	DN
+noun	umpi	ombi	u.B.
 noun	umpišḫi	umb+i+šḫe	u.B.
 noun	umpišḫ	umb+i+šḫe	u.B.
 noun	umpiš	umb+i+že	u.B.
 noun	umpi	umbe	u.B.
-noun	umpi(-)	umbe	u.B.
 noun	umpi	umve	u.B.
+noun	ump	ombi	u.B.
 noun	umppu	Umbu	DN
 noun	ump	Umba	DN
 noun	ump	umbe	u.B.
@@ -5069,12 +5371,15 @@ noun	upi	ubi	u.B.
 noun	up	obi	Gerste
 noun	up	obi	Gerste?
 noun	up	obi	u.B.
+noun	uppiti	upp+idi	u.B.
+noun	uppit	upp+idi	u.B.
 noun	uppul	oppuli	u.B.
 noun	upri	ubri	u.B.
 noun	upr	ubri	u.B.
 noun	up	ubi	u.B.
 noun	upukarši	ub+ugar+že	Schlacht
 noun	upukarš	ub+ugar+že	Schlacht
+noun	upušimašš	ob+ož+im+a+šše	u.B.
 noun	urai	urae	u.B.
 noun	uraššini	ur+a+šše+ni	u.B.
 noun	uraššin	ur+a+šše+ni	u.B.
@@ -5108,8 +5413,8 @@ noun	urri	urri	u.B.
 noun	urruki	urrugi	u.B.
 noun	urruk	urrugi	u.B.
 noun	urr	urri	u.B.
-noun	uršui	Uržoi	DN
-noun	uršu	Uržoi	DN
+noun	urš	Uržo	GN
+noun	uršu	Uržo	GN
 noun	urtašši	urd+a+šše	u.B.
 noun	urtašš	urd+a+šše	u.B.
 noun	URU-	arde	Stadt
@@ -5154,6 +5459,7 @@ noun	uššann	ošš+a+nni	u.B.
 noun	uššan	ošš+a+ni	u.B.
 noun	uššiḫi	ušš+i+ġe	u.B.
 noun	uššiḫ	ušš+i+ġe	u.B.
+noun	 (-)ušši	ošši	u.B.
 noun	ušši	ošši	u.B.
 noun	uššišši	ušš+e+šše	u.B.
 noun	uššišš	ušš+e+šše	u.B.
@@ -5175,13 +5481,15 @@ noun	ušš	ušši	u.B.
 noun	uštanni	ošt+a+nni	Held
 noun	uštann	ošt+a+nni	Held
 noun	uštannuḫ	ošt+a+nn+o+ġe	Held, heldenhaft
-noun	uštašši	ošt+a+šše	Heldentum
-noun	uštašš	ošt+a+šše	Heldentum
+noun	uštansi	ošt+an+še	Heldentum
+noun	uštanš	ošt+an+še	Heldentum
+noun	uštašši	ošt+an+še	Heldentum
 noun	uštiḫi	ošt+i+ġe	Erhebung?
 noun	uštiḫ	ošt+i+ġe	Erhebung?
 noun	uštit	uštedi	u.B.
 noun	ušti	ušte	u.B.
 noun	ušt	ušte	u.B.
+noun	ušt	ušti	u.B.
 noun	ušumi	užumi	u.B.
 noun	ušum	užumi	u.B.
 noun	ušuni	Ož+o+ni	DN
@@ -5198,11 +5506,13 @@ noun	ušuri	užuri	u.B.
 noun	ušur	užuri	u.B.
 noun	usuwakkuri	uzuwakkuri	u.B.
 noun	usuwakkur	uzuwakkuri	u.B.
+noun	usuwakuri	uzuwakkuri	u.B.
 noun	uš	uw+o+že	u.B.
 noun	uš	uže	Fleisch?
 noun	us	uzi	Fleisch
 noun	uš	uži	u.B.
 noun	utatil	udadeli	u.B.
+noun	uta	Uda	GN
 noun	utḫari	utḫari	Zeichen?
 noun	utḫar	utḫari	Zeichen?
 noun	utḫišin	utḫižini	u.B.
@@ -5222,10 +5532,13 @@ noun	utmuri	utmuri	u.B.
 noun	utmur	utmuri	u.B.
 noun	utni	udni	u.B.
 noun	utn	udni	u.B.
+noun	ut	Uda	GN
 noun	UTU-i	Šimige	DN
 noun	UTU-kai	Šimiga+i	DN
 noun	UTU-ka	Šimiga	DN
 noun	UTU-ki	Šimige	DN
+noun	utukki	Odukki	DN
+noun	utukk	Odukki	DN
 noun	UTU-k	Šimige	DN
 noun	UTU-mika	Šimiga	DN
 noun	UTU	Šimige	DN
@@ -5241,6 +5554,7 @@ noun	uwal	uwali	DN
 noun	uwal	uwali	Notlage
 noun	uwarinn	uw+ar+i+nni	Bäcker
 noun	uwikk	uwekki	u.B.
+noun	uwil	uweli	u.B.
 noun	uwimmašš	uw+i+mm+a+šše	Esstisch?
 noun	uwimušši	uw+i+m+o+šše	u.B.
 noun	uwimušš	uw+i+m+o+šše	u.B.
@@ -5286,16 +5600,19 @@ NUM	imani	emani	zehn
 NUM	imanši	eman+že	zehnter
 NUM	imašši	eman+že	zehnter
 NUM	immansi	eman+že	zehnter
+NUM	kikii	kige	drei
+NUM	kiki	kige	; drei
 NUM	kiki	kige	drei
 NUM	kik	kige	drei
 NUM	kirman	kir+man	achtzehn
-NUM	kirmansi	kir+mān+ze	achtzehnter
+NUM	kirmansi	kir+man+ze	achtzehnter
 NUM	kiški	kiški	dritter
 NUM	narišši	nari+šše	fünfter
 NUM	nupi	nubi	zehntausend
 NUM	šiinta	šindi	sieben
 NUM	šiinti	šindi	sieben
 NUM	šiint	šindi	sieben
+NUM	šina	šina	zwei
 NUM	šini	šine	zwei
 NUM	šin	šine	zwei
 NUM	šinsi	šin+že	zweiter
@@ -5307,8 +5624,10 @@ NUM	šintimmanni	šind+emanni	siebzehn?; siebzig?
 NUM	šinti	šindi	sieben
 NUM	šintišši	šende+šše	siebter
 NUM	šintišši	šindi+šše	siebter
-NUM	šintišuw	šindi+ž+ūwi	siebter
+NUM	šintišuw	šindi+ž+uwi	siebter
 NUM	šint	šindi	sieben
+NUM	širi	šine	zwei
+NUM	šišii	šeže	sechs
 NUM	šiši	šeže	sechs
 NUM	šiš	šeže	sechs
 NUM	šišši	šeš+še	sechster
@@ -5324,10 +5643,12 @@ NUM	tummušši	tommo+šše	vierter
 NUM	tumni	tomni	vier
 NUM	tumn	tomni	vier
 NUM	tumunni	tomni+ni	vier
+NUM	tumun	tomni	vier
 POST	api	avi	vor
 POST	iki	egi	mitten
 POST	ištani	ištani	in
 POST	puri	fori	angesichts
+POST	šiašiaša(-)api	avi	vor
 PREP	api	avi	vor
 PREP	appi	avi	vor
 PREP	iki	egi	in
@@ -5341,6 +5662,7 @@ PRON	ak	agi	PRON.ALT
 PRON	aki	agi	PRON.ALT
 PRON	akki	akki	PRON.ALT
 PRON	aku	ago	PRON.ALT
+PRON	aku	agu	PRON.ALT
 PRON	an	an	PRON.DEM
 PRON	ani	ane	PRON.ANAPH?
 PRON	anni	anni	PRON.DEM
@@ -5349,6 +5671,7 @@ PRON	annu	anno	PRON.DEM?
 PRON	antia	andea	PRON.ANAPH?
 PRON	anti	andi	PRON.ANAPH
 PRON	anu	anu	PRON.DEM
+PRON	api	ave	jeder; wer
 PRON	api	ave	wer; jeder
 PRON	apii	ave	wer; jeder
 PRON	awuni	aunni	was
@@ -5368,50 +5691,52 @@ PRON	širi	šeri	jeder
 PRON	širi	šeri	jeder?
 PRON	šir	šeri	jeder?
 PRON	š	šo	1PRON.SG
-PRON	šui	šoe	alle; ganz
+PRON	šui	šue	alle; ganz
+PRON	šui	šue	ganz
 PRON	šuka(-)pi	fe	2PRON
 PRON	šu	šo	1PRON.SG
+PRON	šuwi	šue	alle; ganz
 PRON	uli	oli	anderer
+PRON	ulli	ulli	u.B.
 PRON	ul	oli	anderer
 unclear	aḫas	aġaz	u.B.
 unclear	akull	agulli	u.B.
 unclear	am	am	u.B.
-unclear	ašḫinpalla	ašḫ+inballa	opfern
 unclear	ašria	ažrea	u.B.
 unclear	atattirun	adatterun	u.B.
 unclear	ḫapištamuna	ḫabištamuna	u.B.
+unclear	ḫapištamun	ḫabištamuni	u.B.
 unclear	ḫappištimuna	ḫappištimuna	u.B.
 unclear	ḫatia	ḫadea	u.B.
 unclear	ḫiir	ḫer	u.B.
+unclear	ia	ea	u.B.
 unclear	iani	iani	u.B.
 unclear	iar	iar	u.B.
-unclear	ilul	el+ol	u.B.
 unclear	in	en	u.B.
 unclear	ipimi	ibime	u.B.
 unclear	ippiraš	eppiraž	u.B.
 unclear	itipaškiš	idevaškež	u.B.
 unclear	kaššui	kaššui	u.B.
+unclear	katiapa	kadiava	u.B.
+unclear	KI.4	KI.4	dito
 unclear	KI.MIN	KI.MIN	dito
 unclear	kisAḪ	kizAḪ	u.B.
 unclear	mikun	migun	u.B.
 unclear	nia	neia	u.B.
 unclear	ni	neia	u.B.
 unclear	PAP	PAP	(Zeichen für zerstörte Textvorlage)
-unclear	pirš	pirž	u.B.
 unclear	piršuniana	piržuniana	u.B.
 unclear	piwtai	feudai	u.B.
+unclear	šaḫur	šaġur	u.B.
 unclear	šaiun	šaion	u.B.
 unclear	šaiuWAi	šaioWA	u.B.
 unclear	šakammu	šagammo	u.B.
 unclear	sarrutiataš	sarrudiadaž	u.B.
 unclear	šattirun	šatterun	u.B.
-unclear	širš	šerž	u.B.
-unclear	suss	suss	u.B.
 unclear	šuwanilam	šuwanilam	u.B.
 unclear	šuwanulam	šuwanolam	u.B.
 unclear	takmiašun	tagmiažun	u.B.
 unclear	tilur	tilur	u.B.
-unclear	tipa	tiba	u.B.
 unclear	ti	te	u.B.
 unclear	ti	ti	u.B.
 unclear	turuppapa	toruffava	u.B.
@@ -5434,6 +5759,7 @@ verb	aḫurš	aġurž	u.B.
 verb	ak	ag	aufnehmen; aufrichten; erheben; heraufkommen
 verb	ak	ag	aufnehmen?; aufrichten?; erheben?; heraufkommen?
 verb	ak	ag	u.B.
+verb	akap	agab	u.B.
 verb	akarḫ	ag+ar+ġ	u.B.
 verb	akk	akk	u.B.
 verb	akum	agumi	u.B.
@@ -5458,11 +5784,15 @@ verb	am	am	ansehen
 verb	am	am	u.B.
 verb	am	am	verbrennen
 verb	amm	amm	erreichen; gelangen lassen
+verb	ammatt	ammatt	u.B.
 verb	amp	amb	brennen; verbrennen
 verb	amurš	amurž	u.B.
 verb	ana	ana	erfreuen?; sich freuen?
 verb	ana	ana	sich freuen; erfreuen
+verb	anan	an+an	erfreuen; freuen
+verb	anan	an+an	freuen
 verb	anan	an+an	freuen; erfreuen
+verb	an	an	erfreuen; sich freuen
 verb	an	an	sich freuen; erfreuen
 verb	an	an	u.B.
 verb	ann	ann	u.B.
@@ -5481,6 +5811,7 @@ verb	arn	arn	u.B.
 verb	arp	arb	u.B.
 verb	arr	arr	u.B.
 verb	art	ard	u.B.
+verb	ašarp	až+ar+b	u.B.
 verb	aš	až	abwischen, reinigen
 verb	as	az	u.B.
 verb	aš	až	u.B.
@@ -5510,7 +5841,7 @@ verb	ḫa	ḫa	nehmen
 verb	ḫaḫm	ḫaġm	u.B.
 verb	ḫai	ḫa	nehmen
 verb	ḫal	ḫal	u.B.
-verb	ḫal	ḫāl	wegtragen
+verb	ḫal	ḫal	wegtragen
 verb	ḫals	ḫalz	u.B.
 verb	ḫamas	ḫamaz	bedrücken?
 verb	ḫam	ḫam	u.B.
@@ -5523,6 +5854,7 @@ verb	ḫan	ḫan	gebären; schwängern?
 verb	ḫan	ḫan	u.B.
 verb	ḫann	ḫann	u.B.
 verb	ḫapan	ḫaban	gehen
+verb	ḫapap	ḫabab	u.B.
 verb	ḫap	ḫab	u.B.
 verb	ḫapš	ḫapš	u.B.
 verb	ḫapš	ḫapš	werfen?
@@ -5566,6 +5898,7 @@ verb	ḫins	ḫenz	schulden?
 verb	ḫins	ḫenz	u.B.
 verb	ḫins	ḫinz	u.B.
 verb	ḫip	ḫeb	u.B.
+verb	ḫip	ḫib	u.B.
 verb	ḫip	ḫiv	u.B.
 verb	ḫipr	ḫibr	u.B.
 verb	ḫir	ḫer	u.B.
@@ -5576,6 +5909,7 @@ verb	ḫirukk	ḫir+ukk	u.B.
 verb	ḫišal	ḫež+al	nackt sein
 verb	ḫiš	ḫež	u.B.
 verb	ḫiš	ḫiž	u.B.
+verb	ḫišint	ḫiž+ind	u.B.
 verb	ḫišm	ḫižm	glänzen
 verb	ḫišn	ḫežn	u.B.
 verb	ḫišš	ḫešš	u.B.
@@ -5618,7 +5952,7 @@ verb	ḫuš	ḫouž	u.B.
 verb	ḫuš	ḫož	binden
 verb	ḫuš	ḫož	binden?
 verb	ḫuš	ḫož	u.B.
-verb	ḫuš	ḫūž	binden?
+verb	ḫuš	ḫuž	binden?
 verb	ḫuš	ḫuž	u.B.
 verb	ḫuši	ḫož	binden?
 verb	ḫušr	ḫožr	u.B.
@@ -5647,6 +5981,7 @@ verb	ikunn	eg+o+nn	u.B.
 verb	ikušš	eg+o+šš	rein sein / machen
 verb	il	el	u.B.
 verb	il	il	u.B.
+verb	ilišk	il+išk	u.B.
 verb	ill	ell	u.B.
 verb	ill	ill	u.B.
 verb	ilm	elm	schwören; vereidigen
@@ -5691,7 +6026,9 @@ verb	iš	iž	jammern; klagen
 verb	is	iz	u.B.
 verb	iš	iž	u.B.
 verb	išk	išk	u.B.
+verb	išpanti	išpandi	Köcher
 verb	iss	iss	u.B.
+verb	issummi	Issumme	DN
 verb	išt	ešt	u.B.
 verb	išt	išt	u.B.
 verb	it	ed	u.B.
@@ -5710,6 +6047,7 @@ verb	kals	kalz	u.B.
 verb	kalsuni	kalz+on+e	u.B.
 verb	kamp	kamv	u.B.
 verb	kanak	kan+ag	u.B.
+verb	kankat	kangad	u.B.
 verb	kans	kanz	u.B.
 verb	kap	kab	u.B.
 verb	kap	kav	u.B.
@@ -5750,17 +6088,20 @@ verb	kil	kil	sich erheben?
 verb	kil	kil	u.B.
 verb	kilm	kelm	u.B.
 verb	kilt	kild	u.B.
+verb	kiluliašši	kel+ol+i+a+šše	Wohlmachender
 verb	kilun	kil+on	sich erheben?
 verb	kinar	kin+ar+i	u.B.
 verb	kin	ken	u.B.
 verb	kin	kin	u.B.
 verb	kinn	kenn	u.B.
 verb	kinn	kinn	u.B.
+verb	kipan	kev+an	schicken
 verb	kip	kev	legen; setzen; stellen
 verb	kip	kev	setzen; stellen; legen
 verb	kip	kib	u.B.
 verb	kipr	kebr	u.B.
 verb	kiprus	kibruz	u.B.
+verb	kipš	kipš	u.B.
 verb	kipt	kip+d	u.B.
 verb	kipt	kipt	u.B.
 verb	kipu	kev	setzen; stellen; legen
@@ -5792,6 +6133,7 @@ verb	kulm	kulm	tief sein?
 verb	kulm	kulm	u.B.
 verb	kulump	kul+o+mb	u.B.
 verb	kum	kom	u.B.
+verb	kun	kon	u.B.
 verb	kun	kun	u.B.
 verb	kuns	kunz	verbeugen
 verb	kunt	kund	u.B.
@@ -5799,6 +6141,7 @@ verb	kup	kub	u.B.
 verb	kur	kor	u.B.
 verb	kur	kur	erwidern
 verb	kur	kur	u.B.
+verb	kurpiši	kurbiže	Schuppenpanzer?
 verb	kus	kuz	u.B.
 verb	kušš	kušš	u.B.
 verb	kutk	kutk	u.B.
@@ -5806,6 +6149,8 @@ verb	kut	kod	u.B.
 verb	kut	kud	fallen; niederwerfen
 verb	kutkut	kut+kud	u.B.
 verb	kut	mad	weise sein / machen
+verb	 (-)lapišk	lab+e+šk	u.B.
+verb	lipparuma	Lipparuma	DN
 verb	maḫar	maġar	u.B.
 verb	maḫ	maġ	u.B.
 verb	maḫr	maġr	u.B.
@@ -5820,9 +6165,11 @@ verb	mar	mar	erkranken?
 verb	mar	mar	u.B.
 verb	marr	marr	u.B.
 verb	marut	marudi	u.B.
+verb	mašk	mašk	u.B.
 verb	mas	maz	helfen
 verb	maš	maž	u.B.
 verb	mass	mass	u.B.
+verb	mašš	mašš	u.B.
 verb	matl	madl	u.B.
 verb	mat	mad	u.B.
 verb	mat	mad	weise sein / machen
@@ -5836,10 +6183,13 @@ verb	min	min	u.B.
 verb	mip	meb	u.B.
 verb	mir	mer	u.B.
 verb	mir	mir	u.B.
+verb	mirš	merž	u.B.
 verb	mirš	mirž	u.B.
+verb	miš	mež	u.B.
 verb	mitimt	mid+im+d	u.B.
 verb	mitk	mitk	u.B.
 verb	mit	mid	u.B.
+verb	mukišanu	Mugižanu	DN
 verb	mul	mol	u.B.
 verb	munḫ	munġ	u.B.
 verb	mun	mon	u.B.
@@ -5853,9 +6203,11 @@ verb	muš	muž	bereiten; ordnen
 verb	mušp	mušp	u.B.
 verb	mušš	mušš	u.B.
 verb	mut	mod	u.B.
+verb	naḫḫiti	naḫḫidi	Sitz
 verb	naḫḫ	naḫḫ	sich setzen; sitzen; einsetzen
 verb	naḫl	naġl	u.B.
 verb	naḫ	naġ	u.B.
+verb	naḫ	naḫḫ	einsetzen; sich setzen; sitzen
 verb	naḫ	naḫḫ	sich setzen; sitzen; einsetzen
 verb	naḫull	naġ+oll	u.B.
 verb	nakk	nakk	freilassen; gewähren
@@ -5888,6 +6240,7 @@ verb	nirḫ	nirġ	u.B.
 verb	nir	ner	gut sein; gut machen
 verb	nir	ner	u.B.
 verb	nir	nir	u.B.
+verb	niš	než	u.B.
 verb	n	na	weiden
 verb	n	nu	u.B.
 verb	NU.GÁL-	NU.GÁL	nicht sein
@@ -5895,6 +6248,7 @@ verb	nul	nol	u.B.
 verb	nul	nul	u.B.
 verb	num	num	u.B.
 verb	nu	nu	u.B.
+verb	nur	nor	u.B.
 verb	nur	nur	u.B.
 verb	nurp	nurv	u.B.
 verb	nus	nuz	u.B.
@@ -5923,6 +6277,8 @@ verb	pa	pa	bauen
 verb	papš	fapš	u.B.
 verb	par	far	einziehen; losgehen
 verb	par	far	u.B.
+verb	parḫ	parġ	u.B.
+verb	parimašši	parima+šše	u.B.
 verb	park	parg	u.B.
 verb	parm	parm	u.B.
 verb	parn	parn	reinigen?
@@ -5933,6 +6289,7 @@ verb	parš	parž	u.B.
 verb	pašanḫur	pažan+ġor	u.B.
 verb	paš	faž	eintreten; eintreten lassen
 verb	paš	faž	u.B.
+verb	pasiapani	paziabani	u.B.
 verb	paš	paš	u.B.
 verb	paš	paž	u.B.
 verb	pašš	fašš	schicken
@@ -5944,6 +6301,7 @@ verb	pašt	pašt	u.B.
 verb	pat	fad	u.B.
 verb	patk	patk	u.B.
 verb	patn	padn	u.B.
+verb	pattaraši	mattara+že	u.B.
 verb	patt	patt	u.B.
 verb	piar	piar	u.B.
 verb	pi	fi	u.B.
@@ -5955,6 +6313,7 @@ verb	pikk	fikk	u.B.
 verb	pik	pig	u.B.
 verb	pil	fel	u.B.
 verb	pill	fell	u.B.
+verb	pil	pil	u.B.
 verb	pils	felz	u.B.
 verb	pin	fen	u.B.
 verb	pin	fin	u.B.
@@ -5972,6 +6331,7 @@ verb	pirš	firž	u.B.
 verb	pirš	perž	u.B.
 verb	pirš	pirž	lösen?
 verb	pišḫ	pišḫ	u.B.
+verb	pisir	fizer	u.B.
 verb	pišišḫ	piž+ešḫ	ausspeien
 verb	piš	pež	u.B.
 verb	pit	fed	u.B.
@@ -5996,7 +6356,7 @@ verb	pukul	fogl	versammeln
 verb	pukul	pugl	versammeln
 verb	pul	pol	u.B.
 verb	pur	for	sehen
-verb	pur	fūr	sehen?
+verb	pur	fur	sehen?
 verb	purḫ	purġ	u.B.
 verb	purr	purr	u.B.
 verb	purumt	por+umd	u.B.
@@ -6025,6 +6385,7 @@ verb	sanak	sanag	u.B.
 verb	san	san	u.B.
 verb	šan	šan	u.B.
 verb	šapal	šav+al	einsteigen?
+verb	sapimuwamu	sabimuwamu	u.B.
 verb	sapl	sabl	u.B.
 verb	šapl	šabl	u.B.
 verb	šapp	šapp	u.B.
@@ -6033,6 +6394,7 @@ verb	šap	šav	betreten, eintreten?
 verb	sap	sav	u.B.
 verb	šapt	šap+t	u.B.
 verb	šapt	šapt	u.B.
+verb	šarianni	šarianni	Panzer
 verb	šarr	šarr	u.B.
 verb	šarru(-)mušš	mušš	u.B.
 verb	sarru	sarruw	u.B.
@@ -6086,6 +6448,7 @@ verb	šil	šel	u.B.
 verb	šil	šil	u.B.
 verb	šilt	šild	u.B.
 verb	šilumutḫ	šil+um+o+tḫ	u.B.
+verb	šim	šem	u.B.
 verb	šim	šim	u.B.
 verb	šinamḫ	šen+am+ġ	verdoppeln?
 verb	sinis	sinez	u.B.
@@ -6109,7 +6472,9 @@ verb	šir	šer	zugrunde richten
 verb	šir	šir	entsprechen; genügen
 verb	šir	šir	genügen; entsprechen
 verb	šir	šir	u.B.
+verb	širš	šerž	u.B.
 verb	sirt	serd	u.B.
+verb	širt	šerd	u.B.
 verb	širt	šird	u.B.
 verb	ši	še	u.B.
 verb	ši	ši	beobachten
@@ -6126,10 +6491,12 @@ verb	šiuiš	šioež	u.B.
 verb	šiw	ši	beobachten
 verb	šiw	ši	u.B.
 verb	šiw	šiw	u.B.
+verb	šiwuḫpanani	šiuḫpanani	u.B.
 verb	š	ši	beobachten
 verb	š	ši	trinken
 verb	š	ši	u.B.
 verb	š	šu	u.B.
+verb	šuḫanti	šuġandi	u.B.
 verb	šuḫḫ	šoḫḫ	u.B.
 verb	šuḫḫ	šuḫḫ	u.B.
 verb	šuḫ	šoġ	u.B.
@@ -6140,6 +6507,7 @@ verb	šuḫurt	šoġor+d	lebendig machen?
 verb	šuka(-)pip	šug	eins sein
 verb	šukart	šug+ard	vereinen?
 verb	sukasuk	suga+zug	u.B.
+verb	šukkalli	šukkalli	Wesir
 verb	šukk	šokk	eins sein
 verb	sukk	sukk	u.B.
 verb	šukk	šukk	u.B.
@@ -6148,6 +6516,7 @@ verb	sukm	sugm	hereinkommen
 verb	šuk	šug	eins sein
 verb	suk	sug	klein sein?
 verb	suk	sug	u.B.
+verb	šukututi	šugududi	Epithet von Ḫebat
 verb	sulk	sulg	u.B.
 verb	šull	šull	u.B.
 verb	sul	sol	binden
@@ -6187,6 +6556,7 @@ verb	šu	šu	u.B.
 verb	ŠÚ	ŠÚ	umwölken
 verb	šut	šod	u.B.
 verb	ŠÚ-t	ŠÚ	umwölken
+verb	šutti(-)šum	šum	u.B.
 verb	šuw	šu	u.B.
 verb	šuw	šuw	u.B.
 verb	taḫam	taġam	u.B.
@@ -6236,6 +6606,7 @@ verb	ta	ta	u.B.
 verb	tat	tad	lieben
 verb	tatt	tatt	u.B.
 verb	taw	ta	u.B.
+verb	tiapinti	Tiabindi	DN
 verb	tiḫḫ	teḫḫ	u.B.
 verb	tiḫḫ	tiḫḫ	u.B.
 verb	tiḫp	teḫp	u.B.
@@ -6244,6 +6615,7 @@ verb	tiḫ	teġ	heranwachsen
 verb	tiḫ	teḫ	u.B.
 verb	tiḫt	teḫ+t	u.B.
 verb	tii	te	sprechen
+verb	tik	teg	u.B.
 verb	til	tel	u.B.
 verb	til	tel	vermehren
 verb	til	til	u.B.
@@ -6288,7 +6660,9 @@ verb	tupp	tupp	bleiben; versammeln
 verb	tupš	topš	beschwören?
 verb	tupš	topš	u.B.
 verb	tup	tob	beschwören
+verb	turp	torb	feindlich sein
 verb	turp	torv	feindlich sein?
+verb	turp	turb	feindlich sein
 verb	tur	tor	u.B.
 verb	tur	tur	hinabgehen
 verb	tur	tur	u.B.
@@ -6314,15 +6688,18 @@ verb	ull	oll	niederdrücken?; zurückhalten?
 verb	ulluḫ	oll+uġ	abwischen; niederdrücken
 verb	ulm	olm	u.B.
 verb	ul	ol	u.B.
+verb	ulš	olž	u.B.
 verb	ul	ul	essen?
 verb	ul	ul	u.B.
 verb	ulutt	ol+utt	u.B.
 verb	umm	umm	stehen
 verb	umm	umm	u.B.
 verb	ump	app	u.B.
+verb	ump	omb	u.B.
 verb	ump	tupp	bleiben; versammeln
 verb	ump	umb	u.B.
 verb	unt	ond	u.B.
+verb	unturumman	Undurumman	DN
 verb	un	un	bringen; kommen
 verb	un	un	kommen; bringen
 verb	upp	opp	u.B.
@@ -6340,12 +6717,14 @@ verb	ur	ur	wünschen
 verb	ur	ur	zeigen
 verb	ušḫ	ušḫ	u.B.
 verb	ušp	ošp	u.B.
+verb	 (-)ušš	ošš	gehen
 verb	ušš	ošš	gehen
 verb	ušš	ošš	u.B.
 verb	uššun	Uššunni	DN
 verb	ušš	ušš	u.B.
 verb	uštann	ošt+ann	heldenhaft machen?
 verb	ušt	ošt	aufstehen; erheben; fortbringen; herausgehen
+verb	ušuntanni	užund+anni	u.B.
 verb	uš	uw+ož	u.B.
 verb	uš	už	u.B.
 verb	ut	ud	u.B.

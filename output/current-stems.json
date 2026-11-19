@@ -192,6 +192,18 @@
 				"translation": "vorderer"
 			}
 		],
+		"aškupati": [
+			{
+				"form": "ašk+o+bade",
+				"translation": "u.B."
+			}
+		],
+		"aškupat": [
+			{
+				"form": "ašk+o+bade",
+				"translation": "u.B."
+			}
+		],
 		"aštuwi": [
 			{
 				"form": "ašt+o+ḫḫe",
@@ -258,13 +270,13 @@
 		],
 		"ikini": [
 			{
-				"form": "egē+ni",
+				"form": "ege+ni",
 				"translation": "mittlere, innere"
 			}
 		],
 		"ikin": [
 			{
-				"form": "egē+ni",
+				"form": "ege+ni",
 				"translation": "mittlere, innere"
 			}
 		],
@@ -478,15 +490,37 @@
 				"translation": "kublaisch"
 			}
 		],
-		"kulaḫi": [
+		"kulai": [
 			{
 				"form": "kul+a+ġe",
+				"translation": "genannt"
+			},
+			{
+				"form": "kul+a+ḫḫe",
 				"translation": "genannt"
 			}
 		],
 		"kulaḫ": [
 			{
 				"form": "kul+a+ġe",
+				"translation": "genannt"
+			}
+		],
+		"kulaḫi": [
+			{
+				"form": "kul+a+ḫḫe",
+				"translation": "genannt"
+			}
+		],
+		"kulaḫḫ": [
+			{
+				"form": "kul+a+ḫḫe",
+				"translation": "genannt"
+			}
+		],
+		"kulaḫḫi": [
+			{
+				"form": "kul+a+ḫḫe",
 				"translation": "genannt"
 			}
 		],
@@ -506,12 +540,6 @@
 			{
 				"form": "kulm+o+re",
 				"translation": "tief?"
-			}
-		],
-		"kulai": [
-			{
-				"form": "kul+a+ġe",
-				"translation": "genannt"
 			}
 		],
 		"kummuḫi": [
@@ -665,12 +693,6 @@
 			}
 		],
 		"naḫḫupat": [
-			{
-				"form": "naḫḫ+o+vade",
-				"translation": "unbesiedelte"
-			}
-		],
-		"naḫḫuwati(-)": [
 			{
 				"form": "naḫḫ+o+vade",
 				"translation": "unbesiedelte"
@@ -990,7 +1012,19 @@
 				"translation": "u.B."
 			}
 		],
-		"turuḫ": [
+		"turi": [
+			{
+				"form": "turi",
+				"translation": "untere"
+			}
+		],
+		"tur": [
+			{
+				"form": "turi",
+				"translation": "untere"
+			}
+		],
+		"turuḫi": [
 			{
 				"form": "tor+o+ḫḫe",
 				"translation": "männlich"
@@ -1003,6 +1037,12 @@
 			},
 			{
 				"form": "tur+o+ḫḫe",
+				"translation": "männlich"
+			}
+		],
+		"turuḫ": [
+			{
+				"form": "tor+o+ḫḫe",
 				"translation": "männlich"
 			}
 		],
@@ -1022,22 +1062,22 @@
 				"translation": "männlich"
 			}
 		],
-		"turi": [
-			{
-				"form": "turi",
-				"translation": "untere"
-			}
-		],
-		"tur": [
-			{
-				"form": "turi",
-				"translation": "untere"
-			}
-		],
 		"turui": [
 			{
 				"form": "tur+o+ḫḫe",
 				"translation": "männlich"
+			}
+		],
+		"tatiašši": [
+			{
+				"form": "tad+i+a+šše",
+				"translation": "liebend"
+			}
+		],
+		"tatiašš": [
+			{
+				"form": "tad+i+a+šše",
+				"translation": "liebend"
 			}
 		],
 		"tatunušši": [
@@ -1101,6 +1141,12 @@
 			}
 		],
 		"uruntal": [
+			{
+				"form": "orundali",
+				"translation": "hinterer"
+			}
+		],
+		"uruntali": [
 			{
 				"form": "orundali",
 				"translation": "hinterer"
@@ -1400,6 +1446,24 @@
 				"translation": "unrein"
 			}
 		],
+		"šiiḫai": [
+			{
+				"form": "šieġa+ġe",
+				"translation": "u.B"
+			}
+		],
+		"šiiḫaḫ": [
+			{
+				"form": "šieġa+ġe",
+				"translation": "u.B"
+			}
+		],
+		"šiḫai": [
+			{
+				"form": "šieġa+ġe",
+				"translation": "u.B"
+			}
+		],
 		"šupi": [
 			{
 				"form": "šobi",
@@ -1442,6 +1506,18 @@
 				"translation": "u.B."
 			}
 		],
+		"ḫattarina": [
+			{
+				"form": "Ḫattarina",
+				"translation": "GN"
+			}
+		],
+		"ḫattarin": [
+			{
+				"form": "Ḫattarina",
+				"translation": "GN"
+			}
+		],
 		"ḫattuḫi": [
 			{
 				"form": "ḫatt+o+ġe",
@@ -1464,6 +1540,18 @@
 			{
 				"form": "ḫatt+o+ḫḫe",
 				"translation": "hethitisch; zu Ḫattuša gehörig"
+			}
+		],
+		"ḫapaḫi": [
+			{
+				"form": "ḫava+ġe",
+				"translation": "u.B."
+			}
+		],
+		"ḫapaḫ": [
+			{
+				"form": "ḫava+ġe",
+				"translation": "u.B."
 			}
 		],
 		"ḫiiaru": [
@@ -1720,15 +1808,15 @@
 				"translation": "u.B."
 			}
 		],
-		"ti": [
-			{
-				"form": "tei",
-				"translation": "sehr"
-			}
-		],
 		"tiia": [
 			{
 				"form": "tea",
+				"translation": "sehr"
+			}
+		],
+		"tii": [
+			{
+				"form": "tei",
 				"translation": "sehr"
 			}
 		],
@@ -1744,16 +1832,26 @@
 				"translation": "sehr"
 			}
 		],
-		"tanu": [
-			{
-				"form": "tānu",
-				"translation": "machbar?"
-			}
-		],
 		"turi": [
 			{
 				"form": "turi",
+				"translation": "hinab; unten"
+			},
+			{
+				"form": "turi",
 				"translation": "unten; hinab"
+			}
+		],
+		"tanu": [
+			{
+				"form": "tanu",
+				"translation": "machbar?"
+			}
+		],
+		"ti": [
+			{
+				"form": "tei",
+				"translation": "sehr"
 			}
 		],
 		"turia": [
@@ -2033,6 +2131,20 @@
 			}
 		]
 	},
+	"NF": {
+		"kat": [
+			{
+				"form": "kad",
+				"translation": "sagen; sprechen"
+			}
+		],
+		"šin": [
+			{
+				"form": "šin",
+				"translation": "u.B."
+			}
+		]
+	},
 	"NUM": {
 		"2": [
 			{
@@ -2120,7 +2232,7 @@
 		],
 		"kirmansi": [
 			{
-				"form": "kir+mān+ze",
+				"form": "kir+man+ze",
 				"translation": "achtzehnter"
 			}
 		],
@@ -2131,6 +2243,16 @@
 			}
 		],
 		"kiki": [
+			{
+				"form": "kige",
+				"translation": "; drei"
+			},
+			{
+				"form": "kige",
+				"translation": "drei"
+			}
+		],
+		"kikii": [
 			{
 				"form": "kige",
 				"translation": "drei"
@@ -2179,6 +2301,12 @@
 			}
 		],
 		"tumni": [
+			{
+				"form": "tomni",
+				"translation": "vier"
+			}
+		],
+		"tumun": [
 			{
 				"form": "tomni",
 				"translation": "vier"
@@ -2250,7 +2378,7 @@
 		],
 		"šintišuw": [
 			{
-				"form": "šindi+ž+ūwi",
+				"form": "šindi+ž+uwi",
 				"translation": "siebter"
 			}
 		],
@@ -2267,6 +2395,18 @@
 			}
 		],
 		"šin": [
+			{
+				"form": "šine",
+				"translation": "zwei"
+			}
+		],
+		"šina": [
+			{
+				"form": "šina",
+				"translation": "zwei"
+			}
+		],
+		"širi": [
 			{
 				"form": "šine",
 				"translation": "zwei"
@@ -2307,6 +2447,12 @@
 			}
 		],
 		"šiši": [
+			{
+				"form": "šeže",
+				"translation": "sechs"
+			}
+		],
+		"šišii": [
 			{
 				"form": "šeže",
 				"translation": "sechs"
@@ -2366,6 +2512,12 @@
 			{
 				"form": "ištani",
 				"translation": "in"
+			}
+		],
+		"šiašiaša(-)api": [
+			{
+				"form": "avi",
+				"translation": "vor"
 			}
 		]
 	},
@@ -2429,6 +2581,10 @@
 		"api": [
 			{
 				"form": "ave",
+				"translation": "jeder; wer"
+			},
+			{
+				"form": "ave",
 				"translation": "wer; jeder"
 			}
 		],
@@ -2447,6 +2603,10 @@
 		"aku": [
 			{
 				"form": "ago",
+				"translation": "PRON.ALT"
+			},
+			{
+				"form": "agu",
 				"translation": "PRON.ALT"
 			}
 		],
@@ -2590,6 +2750,12 @@
 				"translation": "anderer"
 			}
 		],
+		"ulli": [
+			{
+				"form": "ulli",
+				"translation": "u.B."
+			}
+		],
 		"šatti": [
 			{
 				"form": "šatti",
@@ -2612,10 +2778,20 @@
 				"translation": "1PRON.SG"
 			}
 		],
+		"šuwi": [
+			{
+				"form": "šue",
+				"translation": "alle; ganz"
+			}
+		],
 		"šui": [
 			{
-				"form": "šoe",
+				"form": "šue",
 				"translation": "alle; ganz"
+			},
+			{
+				"form": "šue",
+				"translation": "ganz"
 			}
 		],
 		"š": [
@@ -2650,23 +2826,31 @@
 				"translation": "DN"
 			}
 		],
-		"aši": [
+		" (-)lapiški": [
 			{
-				"form": "aže",
-				"translation": "Fett"
-			},
-			{
-				"form": "aži",
+				"form": "lab+e+ški",
 				"translation": "u.B."
 			}
 		],
-		"aš": [
+		"lapišk": [
 			{
-				"form": "aže",
-				"translation": "Fett"
+				"form": "lab+e+ški",
+				"translation": "u.B."
+			}
+		],
+		" (-)ušši": [
+			{
+				"form": "ošši",
+				"translation": "u.B."
+			}
+		],
+		"ušš": [
+			{
+				"form": "ošši",
+				"translation": "u.B."
 			},
 			{
-				"form": "aži",
+				"form": "ušši",
 				"translation": "u.B."
 			}
 		],
@@ -2692,35 +2876,9 @@
 			{
 				"form": "paže",
 				"translation": "u.B."
-			}
-		],
-		"piḫ": [
-			{
-				"form": "feġ",
-				"translation": "u.B."
 			},
 			{
-				"form": "peġi",
-				"translation": "u.B."
-			},
-			{
-				"form": "piġi",
-				"translation": "u.B."
-			}
-		],
-		"(-)taḫi": [
-			{
-				"form": "taġe",
-				"translation": "Mann"
-			}
-		],
-		"taḫ": [
-			{
-				"form": "taġe",
-				"translation": "Mann"
-			},
-			{
-				"form": "taġe",
+				"form": "paži",
 				"translation": "u.B."
 			}
 		],
@@ -3154,6 +3312,12 @@
 				"translation": "Götterschaft"
 			}
 		],
+		"DINGIR": [
+			{
+				"form": "eni",
+				"translation": "Gottheit"
+			}
+		],
 		"DUB.SAR": [
 			{
 				"form": "DUB.SAR",
@@ -3230,6 +3394,12 @@
 				"translation": "DN"
 			}
 		],
+		"GAŠAN-": [
+			{
+				"form": "Šavoška",
+				"translation": "DN"
+			}
+		],
 		"GAŠAN-ka": [
 			{
 				"form": "Šavoška",
@@ -3243,12 +3413,6 @@
 			}
 		],
 		"GAŠAN-k": [
-			{
-				"form": "Šavoška",
-				"translation": "DN"
-			}
-		],
-		"GAŠAN-": [
 			{
 				"form": "Šavoška",
 				"translation": "DN"
@@ -3326,6 +3490,24 @@
 			{
 				"form": "pari",
 				"translation": "u.B."
+			}
+		],
+		"GI-ri": [
+			{
+				"form": "fari",
+				"translation": "Pfeil"
+			}
+		],
+		"GIDRU-": [
+			{
+				"form": "Ḫatti",
+				"translation": "GN"
+			}
+		],
+		"ḫatt": [
+			{
+				"form": "Ḫatti",
+				"translation": "GN"
 			}
 		],
 		"GIG-š": [
@@ -3582,11 +3764,21 @@
 		],
 		"IŠTAR-ka": [
 			{
+				"form": "IŠTAR",
+				"translation": "Ištar"
+			},
+			{
 				"form": "Šavoška",
 				"translation": "DN"
 			}
 		],
 		"IŠTAR-k": [
+			{
+				"form": "Šavoška",
+				"translation": "DN"
+			}
+		],
+		"IŠTAR-puška": [
 			{
 				"form": "Šavoška",
 				"translation": "DN"
@@ -3810,6 +4002,16 @@
 				"translation": "Mann"
 			}
 		],
+		"taḫ": [
+			{
+				"form": "taġe",
+				"translation": "Mann"
+			},
+			{
+				"form": "taġe",
+				"translation": "u.B."
+			}
+		],
 		"LÚ-ka": [
 			{
 				"form": "taġ+akka",
@@ -3926,6 +4128,18 @@
 				"translation": "Köcher"
 			}
 		],
+		"PAN-ti": [
+			{
+				"form": "ḫaššiadi",
+				"translation": "Bogen?"
+			}
+		],
+		"ḫaššiat": [
+			{
+				"form": "ḫaššiadi",
+				"translation": "Bogen?"
+			}
+		],
 		"SAG-ḫi": [
 			{
 				"form": "paġi",
@@ -3947,6 +4161,10 @@
 			}
 		],
 		"paḫi": [
+			{
+				"form": "faġi",
+				"translation": "u.B."
+			},
 			{
 				"form": "paġi",
 				"translation": "Kopf"
@@ -4078,6 +4296,12 @@
 				"translation": "DN"
 			}
 		],
+		"UTU-": [
+			{
+				"form": "Šimige",
+				"translation": "DN"
+			}
+		],
 		"UTU-ka": [
 			{
 				"form": "Šimiga",
@@ -4100,6 +4324,10 @@
 			{
 				"form": "Šimiga+i",
 				"translation": "DN"
+			},
+			{
+				"form": "Šimiga",
+				"translation": "DN"
 			}
 		],
 		"UTU-ki": [
@@ -4117,12 +4345,6 @@
 		"UTU-mika": [
 			{
 				"form": "Šimiga",
-				"translation": "DN"
-			}
-		],
-		"UTU-": [
-			{
-				"form": "Šimige",
 				"translation": "DN"
 			}
 		],
@@ -4256,18 +4478,6 @@
 				"translation": "u.B."
 			}
 		],
-		"aparti": [
-			{
-				"form": "abardi",
-				"translation": "u.B."
-			}
-		],
-		"apart": [
-			{
-				"form": "abardi",
-				"translation": "u.B."
-			}
-		],
 		"apari": [
 			{
 				"form": "abari",
@@ -4286,6 +4496,30 @@
 			{
 				"form": "avari",
 				"translation": "offenes Land"
+			}
+		],
+		"aparti": [
+			{
+				"form": "abardi",
+				"translation": "u.B."
+			}
+		],
+		"apart": [
+			{
+				"form": "abardi",
+				"translation": "u.B."
+			}
+		],
+		"apašta": [
+			{
+				"form": "Abašta",
+				"translation": "DN"
+			}
+		],
+		"apašt": [
+			{
+				"form": "Abašta",
+				"translation": "DN"
 			}
 		],
 		"apinnan": [
@@ -4388,6 +4622,18 @@
 				"translation": "u.B."
 			}
 		],
+		"apraḫi": [
+			{
+				"form": "abraʾe",
+				"translation": "u.B."
+			}
+		],
+		"apraʾ": [
+			{
+				"form": "abraʾe",
+				"translation": "u.B."
+			}
+		],
 		"apri": [
 			{
 				"form": "abri",
@@ -4415,6 +4661,12 @@
 		"apur": [
 			{
 				"form": "ab+o+re",
+				"translation": "u.B."
+			}
+		],
+		"apap": [
+			{
+				"form": "ababi",
 				"translation": "u.B."
 			}
 		],
@@ -4666,6 +4918,18 @@
 				"translation": "u.B."
 			}
 		],
+		"akai": [
+			{
+				"form": "agaʾe",
+				"translation": "u.B."
+			}
+		],
+		"akaʾ": [
+			{
+				"form": "agaʾe",
+				"translation": "u.B."
+			}
+		],
 		"akašši": [
 			{
 				"form": "ag+a+šše",
@@ -4728,7 +4992,7 @@
 		],
 		"akurn": [
 			{
-				"form": "ag+ūr+ni",
+				"form": "ag+ur+ni",
 				"translation": "Verzierung"
 			}
 		],
@@ -5002,6 +5266,30 @@
 				"translation": "DN"
 			}
 		],
+		"allar": [
+			{
+				"form": "allari",
+				"translation": "u.B."
+			}
+		],
+		"allari": [
+			{
+				"form": "allari",
+				"translation": "u.B."
+			}
+		],
+		"allašši": [
+			{
+				"form": "all+a+šše",
+				"translation": "Herrinnentum"
+			}
+		],
+		"allašš": [
+			{
+				"form": "all+a+šše",
+				"translation": "Herrinnentum"
+			}
+		],
 		"alliḫi": [
 			{
 				"form": "Alli+ġe",
@@ -5078,12 +5366,6 @@
 				"translation": "Herrinnentum"
 			}
 		],
-		"allašš": [
-			{
-				"form": "all+a+šše",
-				"translation": "Herrinnentum"
-			}
-		],
 		"alupati": [
 			{
 				"form": "al+o+bade",
@@ -5100,6 +5382,10 @@
 			{
 				"form": "al+u+mb+a+sḫe",
 				"translation": "u.B."
+			},
+			{
+				"form": "alubasḫi",
+				"translation": "u.B."
 			}
 		],
 		"alumpasḫ": [
@@ -5111,6 +5397,12 @@
 		"alumpasḫi": [
 			{
 				"form": "al+u+mb+a+sḫe",
+				"translation": "u.B."
+			}
+		],
+		"alupasḫ": [
+			{
+				"form": "alubasḫi",
 				"translation": "u.B."
 			}
 		],
@@ -5174,6 +5466,18 @@
 				"translation": "u.B."
 			}
 		],
+		"alani": [
+			{
+				"form": "alla+ni",
+				"translation": "Königin"
+			}
+		],
+		"alan": [
+			{
+				"form": "alla+ni",
+				"translation": "Königin"
+			}
+		],
 		"alaši": [
 			{
 				"form": "al+a+že",
@@ -5196,18 +5500,6 @@
 			{
 				"form": "alġi",
 				"translation": "u.B."
-			}
-		],
-		"alḫišuwi": [
-			{
-				"form": "Alġižuwi",
-				"translation": "DN"
-			}
-		],
-		"alḫišuw": [
-			{
-				"form": "Alġižuwi",
-				"translation": "DN"
 			}
 		],
 		"alimii": [
@@ -5346,6 +5638,10 @@
 			{
 				"form": "am+u+mmi",
 				"translation": "Administrator"
+			},
+			{
+				"form": "amummi",
+				"translation": "Verwalter"
 			}
 		],
 		"ammunki": [
@@ -5412,6 +5708,10 @@
 			{
 				"form": "am+o+mi",
 				"translation": "Botschaft"
+			},
+			{
+				"form": "amomi",
+				"translation": "Botschaft, Anweisung"
 			}
 		],
 		"amunki": [
@@ -5574,6 +5874,18 @@
 			{
 				"form": "anedumdi",
 				"translation": "u.B."
+			}
+		],
+		"ankuwa": [
+			{
+				"form": "Anguwa",
+				"translation": "GN"
+			}
+		],
+		"ankuw": [
+			{
+				"form": "Anguwa",
+				"translation": "GN"
 			}
 		],
 		"ani": [
@@ -5998,6 +6310,18 @@
 				"translation": "Epithet von Šavoška"
 			}
 		],
+		"arniši": [
+			{
+				"form": "arn+i+že",
+				"translation": "u.B."
+			}
+		],
+		"arniš": [
+			{
+				"form": "arn+i+že",
+				"translation": "u.B."
+			}
+		],
 		"arnupat": [
 			{
 				"form": "arn+o+bade",
@@ -6049,6 +6373,18 @@
 		"arul": [
 			{
 				"form": "aruli",
+				"translation": "u.B."
+			}
+		],
+		"arulli": [
+			{
+				"form": "arulli",
+				"translation": "u.B."
+			}
+		],
+		"arull": [
+			{
+				"form": "arulli",
 				"translation": "u.B."
 			}
 		],
@@ -6116,6 +6452,10 @@
 			{
 				"form": "Iržappa",
 				"translation": "DN"
+			},
+			{
+				"form": "Iržappi",
+				"translation": "DN"
 			}
 		],
 		"assusḫ": [
@@ -6178,11 +6518,19 @@
 		],
 		"attašši": [
 			{
+				"form": "att+a+šše",
+				"translation": "Vaterschaft"
+			},
+			{
 				"form": "att+ašše",
 				"translation": "Vaterschaft"
 			}
 		],
 		"attašš": [
+			{
+				"form": "att+a+šše",
+				"translation": "Vaterschaft"
+			},
 			{
 				"form": "att+ašše",
 				"translation": "Vaterschaft"
@@ -6484,6 +6832,18 @@
 				"translation": "u.B."
 			}
 		],
+		"asišši": [
+			{
+				"form": "azi+šši",
+				"translation": "u.B"
+			}
+		],
+		"asišš": [
+			{
+				"form": "azi+šši",
+				"translation": "u.B"
+			}
+		],
 		"asuri": [
 			{
 				"form": "az+o+re",
@@ -6493,6 +6853,18 @@
 		"asur": [
 			{
 				"form": "az+o+re",
+				"translation": "u.B."
+			}
+		],
+		"asussiḫi": [
+			{
+				"form": "azussiġi",
+				"translation": "u.B."
+			}
+		],
+		"asussiḫ": [
+			{
+				"form": "azussiġi",
 				"translation": "u.B."
 			}
 		],
@@ -6788,6 +7160,30 @@
 				"translation": "opfernd"
 			}
 		],
+		"ašḫumanni": [
+			{
+				"form": "ašḫ+um+a+nni",
+				"translation": "u.B."
+			}
+		],
+		"ašḫumann": [
+			{
+				"form": "ašḫ+um+a+nni",
+				"translation": "u.B."
+			}
+		],
+		"ašḫummanni": [
+			{
+				"form": "ašḫ+umm+a+nni",
+				"translation": "u.B."
+			}
+		],
+		"ašḫummann": [
+			{
+				"form": "ašḫ+umm+a+nni",
+				"translation": "u.B."
+			}
+		],
 		"ašḫušikunni": [
 			{
 				"form": "ašḫ+ož+i+kk+o+nni",
@@ -6838,13 +7234,37 @@
 		],
 		"ašarpašši": [
 			{
+				"form": "až+ar+b+a+šše",
+				"translation": "u.B."
+			},
+			{
 				"form": "až+arb+a+šše",
 				"translation": "u.B."
 			}
 		],
 		"ašarpašš": [
 			{
+				"form": "až+ar+b+a+šše",
+				"translation": "u.B."
+			},
+			{
 				"form": "až+arb+a+šše",
+				"translation": "u.B."
+			}
+		],
+		"aši": [
+			{
+				"form": "aže",
+				"translation": "Fett"
+			}
+		],
+		"aš": [
+			{
+				"form": "aže",
+				"translation": "Fett"
+			},
+			{
+				"form": "aži",
 				"translation": "u.B."
 			}
 		],
@@ -7083,6 +7503,10 @@
 		"it": [
 			{
 				"form": "idi",
+				"translation": "Bezug?; Körper?"
+			},
+			{
+				"form": "idi",
 				"translation": "Körper; Bezug"
 			},
 			{
@@ -7095,6 +7519,10 @@
 			},
 			{
 				"form": "iedi",
+				"translation": "u.B."
+			},
+			{
+				"form": "ite",
 				"translation": "u.B."
 			}
 		],
@@ -7113,6 +7541,10 @@
 		"iti": [
 			{
 				"form": "idi",
+				"translation": "Bezug?; Körper?"
+			},
+			{
+				"form": "idi",
 				"translation": "Körper; Bezug"
 			},
 			{
@@ -7121,6 +7553,10 @@
 			},
 			{
 				"form": "idi",
+				"translation": "u.B."
+			},
+			{
+				"form": "ite",
 				"translation": "u.B."
 			}
 		],
@@ -7176,6 +7612,18 @@
 			{
 				"form": "egi",
 				"translation": "Inneres; Mitte; innere"
+			}
+		],
+		"ikinnai": [
+			{
+				"form": "eginnae",
+				"translation": "u.B."
+			}
+		],
+		"ikinna": [
+			{
+				"form": "eginnae",
+				"translation": "u.B."
 			}
 		],
 		"ikiri": [
@@ -7330,6 +7778,18 @@
 				"translation": "Eidgemäßer(?)"
 			}
 		],
+		"ilanši": [
+			{
+				"form": "elan+ži",
+				"translation": "u.B."
+			}
+		],
+		"ilanš": [
+			{
+				"form": "elan+ži",
+				"translation": "u.B."
+			}
+		],
 		"ilari": [
 			{
 				"form": "elari",
@@ -7357,6 +7817,38 @@
 		"ilt": [
 			{
 				"form": "elde",
+				"translation": "u.B."
+			}
+		],
+		"iliški": [
+			{
+				"form": "el+i+ški",
+				"translation": "u.B."
+			},
+			{
+				"form": "il+e+ški",
+				"translation": "u.B."
+			},
+			{
+				"form": "il+i+ški",
+				"translation": "u.B."
+			}
+		],
+		"ilišk": [
+			{
+				"form": "el+i+ški",
+				"translation": "u.B."
+			},
+			{
+				"form": "eliški",
+				"translation": "u.B."
+			},
+			{
+				"form": "il+e+ški",
+				"translation": "u.B."
+			},
+			{
+				"form": "il+i+ški",
 				"translation": "u.B."
 			}
 		],
@@ -7402,16 +7894,6 @@
 				"translation": "Fest"
 			}
 		],
-		"ilišk": [
-			{
-				"form": "eliški",
-				"translation": "u.B."
-			},
-			{
-				"form": "il+e+ški",
-				"translation": "u.B."
-			}
-		],
 		"illaš": [
 			{
 				"form": "ell+a+že",
@@ -7432,6 +7914,18 @@
 			{
 				"form": "Illa",
 				"translation": "GN"
+			}
+		],
+		"illuita": [
+			{
+				"form": "Elluida",
+				"translation": "u.B."
+			}
+		],
+		"illuit": [
+			{
+				"form": "Elluida",
+				"translation": "u.B."
 			}
 		],
 		"illuḫullašši": [
@@ -7490,9 +7984,41 @@
 				"translation": "u.B."
 			}
 		],
+		"iluliški": [
+			{
+				"form": "el+ol+i+ški",
+				"translation": "u.B."
+			}
+		],
+		"ilulišk": [
+			{
+				"form": "el+ol+i+ški",
+				"translation": "u.B."
+			}
+		],
 		"ilurul": [
 			{
 				"form": "eloruli",
+				"translation": "u.B."
+			}
+		],
+		"imi": [
+			{
+				"form": "emi",
+				"translation": "u.B."
+			},
+			{
+				"form": "ime",
+				"translation": "u.B."
+			}
+		],
+		"im": [
+			{
+				"form": "emi",
+				"translation": "u.B."
+			},
+			{
+				"form": "ime",
 				"translation": "u.B."
 			}
 		],
@@ -7656,12 +8182,6 @@
 				"translation": "Vogel"
 			}
 		],
-		"irati(-)": [
-			{
-				"form": "erade",
-				"translation": "Vogel"
-			}
-		],
 		"iri": [
 			{
 				"form": "iri",
@@ -7704,6 +8224,18 @@
 				"translation": "Gleichgestellter"
 			}
 		],
+		"iriri": [
+			{
+				"form": "iriri",
+				"translation": "u.B."
+			}
+		],
+		"irir": [
+			{
+				"form": "iriri",
+				"translation": "u.B."
+			}
+		],
 		"irišank": [
 			{
 				"form": "erižangi",
@@ -7724,18 +8256,6 @@
 			{
 				"form": "er+ani",
 				"translation": "Abgabe"
-			}
-		],
-		"iriri": [
-			{
-				"form": "iriri",
-				"translation": "u.B."
-			}
-		],
-		"irir": [
-			{
-				"form": "iriri",
-				"translation": "u.B."
 			}
 		],
 		"iparati": [
@@ -8002,19 +8522,13 @@
 				"translation": "u.B."
 			}
 		],
-		"išipapu(-)": [
+		"išipapu": [
 			{
 				"form": "Ežeb.Ābu",
 				"translation": "PN"
 			}
 		],
 		"išipap": [
-			{
-				"form": "Ežeb.Ābu",
-				"translation": "PN"
-			}
-		],
-		"išipapu": [
 			{
 				"form": "Ežeb.Ābu",
 				"translation": "PN"
@@ -8154,6 +8668,12 @@
 				"translation": "u.B."
 			}
 		],
+		"pantanni": [
+			{
+				"form": "fand+a+ni",
+				"translation": "recht, rechte Seite"
+			}
+		],
 		"pantarini": [
 			{
 				"form": "fand+ar+i+nni",
@@ -8172,6 +8692,18 @@
 				"translation": "recht, rechte Seite"
 			}
 		],
+		"parakann": [
+			{
+				"form": "farag+a+nni",
+				"translation": "u.B."
+			}
+		],
+		"parakan": [
+			{
+				"form": "faragani",
+				"translation": "u.B."
+			}
+		],
 		"parini": [
 			{
 				"form": "uw+ar+i+nni",
@@ -8182,18 +8714,6 @@
 			{
 				"form": "uw+ar+i+nni",
 				"translation": "Bäcker"
-			}
-		],
-		"paḫri": [
-			{
-				"form": "faġri",
-				"translation": "gut; Gutes"
-			}
-		],
-		"paḫr": [
-			{
-				"form": "faġri",
-				"translation": "gut; Gutes"
 			}
 		],
 		"papani": [
@@ -8252,6 +8772,12 @@
 			{
 				"form": "faġ+ni",
 				"translation": "u.B."
+			}
+		],
+		"paḫr": [
+			{
+				"form": "faġri",
+				"translation": "gut; Gutes"
 			}
 		],
 		"paḫussi": [
@@ -8330,6 +8856,24 @@
 			{
 				"form": "faž+uli",
 				"translation": "u.B."
+			}
+		],
+		"pašuppašši": [
+			{
+				"form": "faž+upp+a+šše",
+				"translation": "u.B."
+			}
+		],
+		"pašuppašš": [
+			{
+				"form": "faž+upp+a+šše",
+				"translation": "u.B."
+			}
+		],
+		"paḫri": [
+			{
+				"form": "faġri",
+				"translation": "gut; Gutes"
 			}
 		],
 		"pil": [
@@ -8750,25 +9294,13 @@
 				"translation": "Diener; Sklave"
 			}
 		],
-		"putki(-)ḫi": [
+		"putki": [
 			{
 				"form": "fut+ki",
 				"translation": "Sohn"
 			}
 		],
 		"putk": [
-			{
-				"form": "fut+ki",
-				"translation": "Sohn"
-			}
-		],
-		"putki(-)": [
-			{
-				"form": "fut+ki",
-				"translation": "Sohn"
-			}
-		],
-		"putki": [
 			{
 				"form": "fut+ki",
 				"translation": "Sohn"
@@ -8789,6 +9321,30 @@
 		"pušk": [
 			{
 				"form": "fuški",
+				"translation": "u.B."
+			}
+		],
+		"pušši": [
+			{
+				"form": "fušše",
+				"translation": "u.B."
+			},
+			{
+				"form": "fuššei",
+				"translation": "u.B."
+			},
+			{
+				"form": "pošši",
+				"translation": "u.B."
+			},
+			{
+				"form": "pušše",
+				"translation": "u.B."
+			}
+		],
+		"puššii": [
+			{
+				"form": "fuššei",
 				"translation": "u.B."
 			}
 		],
@@ -8838,12 +9394,6 @@
 				"translation": "u.B."
 			}
 		],
-		"pantanni": [
-			{
-				"form": "fand+a+ni",
-				"translation": "recht, rechte Seite"
-			}
-		],
 		"pantarinni": [
 			{
 				"form": "fand+ar+i+nni",
@@ -8888,12 +9438,6 @@
 			{
 				"form": "Fazanigar",
 				"translation": "PN"
-			}
-		],
-		"pasuranni(-)": [
-			{
-				"form": "faz+ur+a+nni",
-				"translation": "Orator"
 			}
 		],
 		"paḫati": [
@@ -9144,12 +9688,20 @@
 			{
 				"form": "foḫḫi",
 				"translation": "Nase"
+			},
+			{
+				"form": "puḫḫi",
+				"translation": "Nase?"
 			}
 		],
 		"puḫḫ": [
 			{
 				"form": "foḫḫi",
 				"translation": "Nase"
+			},
+			{
+				"form": "puḫḫi",
+				"translation": "Nase?"
 			},
 			{
 				"form": "puḫḫi",
@@ -9199,20 +9751,6 @@
 			},
 			{
 				"form": "powe",
-				"translation": "u.B."
-			}
-		],
-		"pušši": [
-			{
-				"form": "fušše",
-				"translation": "u.B."
-			},
-			{
-				"form": "pošši",
-				"translation": "u.B."
-			},
-			{
-				"form": "pušše",
 				"translation": "u.B."
 			}
 		],
@@ -9396,12 +9934,6 @@
 				"translation": "DN"
 			}
 		],
-		"iliški": [
-			{
-				"form": "il+e+ški",
-				"translation": "u.B."
-			}
-		],
 		"ilišt": [
 			{
 				"form": "ilešti",
@@ -9582,25 +10114,21 @@
 				"translation": "PN"
 			}
 		],
-		"imi": [
-			{
-				"form": "ime",
-				"translation": "u.B."
-			}
-		],
-		"im": [
-			{
-				"form": "ime",
-				"translation": "u.B."
-			}
-		],
 		"intani": [
+			{
+				"form": "endani",
+				"translation": "u.B."
+			},
 			{
 				"form": "ind+a+ni",
 				"translation": "u.B."
 			}
 		],
 		"intan": [
+			{
+				"form": "endani",
+				"translation": "u.B."
+			},
 			{
 				"form": "ind+a+ni",
 				"translation": "u.B."
@@ -9764,6 +10292,18 @@
 				"translation": "u.B."
 			}
 		],
+		"irki": [
+			{
+				"form": "irgi",
+				"translation": "u.B."
+			}
+		],
+		"irk": [
+			{
+				"form": "irgi",
+				"translation": "u.B."
+			}
+		],
 		"irialsi": [
 			{
 				"form": "irial+zi",
@@ -9832,6 +10372,12 @@
 				"translation": "DN"
 			}
 		],
+		"iršappi": [
+			{
+				"form": "Iržappi",
+				"translation": "DN"
+			}
+		],
 		"irširi": [
 			{
 				"form": "Iržiri",
@@ -9851,6 +10397,18 @@
 			},
 			{
 				"form": "irži",
+				"translation": "u.B."
+			}
+		],
+		"issi": [
+			{
+				"form": "issi",
+				"translation": "u.B."
+			}
+		],
+		"iss": [
+			{
+				"form": "issi",
 				"translation": "u.B."
 			}
 		],
@@ -10000,14 +10558,22 @@
 		],
 		"iškalli": [
 			{
-				"form": "iškalli",
-				"translation": "Epithet von Uršui"
+				"form": "Iškalli",
+				"translation": "DN"
+			},
+			{
+				"form": "Iškalli",
+				"translation": "GN"
 			}
 		],
 		"iškall": [
 			{
-				"form": "iškalli",
-				"translation": "Epithet von Uršui"
+				"form": "Iškalli",
+				"translation": "DN"
+			},
+			{
+				"form": "Iškalli",
+				"translation": "GN"
 			}
 		],
 		"iški": [
@@ -10089,12 +10655,6 @@
 			}
 		],
 		"išḫar": [
-			{
-				"form": "Išḫara",
-				"translation": "DN"
-			}
-		],
-		"išḫara(-)": [
 			{
 				"form": "Išḫara",
 				"translation": "DN"
@@ -10340,12 +10900,6 @@
 				"translation": "u.B."
 			}
 		],
-		"kalli": [
-			{
-				"form": "kali",
-				"translation": "ein Brot"
-			}
-		],
 		"kallištapi": [
 			{
 				"form": "Kallištavi",
@@ -10356,6 +10910,12 @@
 			{
 				"form": "Kallištavi",
 				"translation": "GN"
+			}
+		],
+		"kalli": [
+			{
+				"form": "kali",
+				"translation": "ein Brot"
 			}
 		],
 		"kali": [
@@ -10436,6 +10996,18 @@
 				"translation": "u.B."
 			}
 		],
+		"kamkati": [
+			{
+				"form": "kangadi",
+				"translation": "eine Pflanze"
+			}
+		],
+		"kankat": [
+			{
+				"form": "kangadi",
+				"translation": "eine Pflanze"
+			}
+		],
 		"kammirši": [
 			{
 				"form": "kammir+že",
@@ -10490,6 +11062,18 @@
 				"translation": "eine Pflanze?"
 			}
 		],
+		"kankati": [
+			{
+				"form": "kangadi",
+				"translation": "eine Pflanze"
+			}
+		],
+		"kankatiniš": [
+			{
+				"form": "kangadi",
+				"translation": "eine Pflanze"
+			}
+		],
 		"kankatuḫḫini": [
 			{
 				"form": "kangad+o+ḫḫi+ni",
@@ -10500,12 +11084,6 @@
 			{
 				"form": "kangad+o+ḫḫi+ni",
 				"translation": "gangati-Suppe"
-			}
-		],
-		"kankat": [
-			{
-				"form": "kangadi",
-				"translation": "eine Pflanze"
 			}
 		],
 		"kankalp": [
@@ -10648,6 +11226,12 @@
 				"translation": "u.B."
 			}
 		],
+		"kariši": [
+			{
+				"form": "kariži",
+				"translation": "u.B."
+			}
+		],
 		"kariš": [
 			{
 				"form": "kariži",
@@ -10728,6 +11312,18 @@
 				"translation": "u.B."
 			}
 		],
+		"kawpi": [
+			{
+				"form": "kaubi",
+				"translation": "eine Waffe"
+			}
+		],
+		"kaup": [
+			{
+				"form": "kaubi",
+				"translation": "eine Waffe"
+			}
+		],
 		"kaška": [
 			{
 				"form": "Kaška",
@@ -10780,6 +11376,18 @@
 			{
 				"form": "kaššap+te",
 				"translation": "Behexung?"
+			}
+		],
+		"kaššapušri": [
+			{
+				"form": "kaššavožri",
+				"translation": "u.B."
+			}
+		],
+		"kaššapušr": [
+			{
+				"form": "kaššavožri",
+				"translation": "u.B."
 			}
 		],
 		"kaš": [
@@ -11010,6 +11618,10 @@
 			{
 				"form": "kibi",
 				"translation": "u.B."
+			},
+			{
+				"form": "kive",
+				"translation": "u.B."
 			}
 		],
 		"kipašši": [
@@ -11040,6 +11652,10 @@
 			{
 				"form": "kippe",
 				"translation": "u.B."
+			},
+			{
+				"form": "kive",
+				"translation": "u.B."
 			}
 		],
 		"kipp": [
@@ -11057,6 +11673,18 @@
 			},
 			{
 				"form": "kippi",
+				"translation": "u.B."
+			}
+		],
+		"kipilsi": [
+			{
+				"form": "kebel+zi",
+				"translation": "u.B."
+			}
+		],
+		"kipils": [
+			{
+				"form": "kebel+zi",
 				"translation": "u.B."
 			}
 		],
@@ -11086,6 +11714,30 @@
 			{
 				"form": "kevri",
 				"translation": "Ältester"
+			}
+		],
+		"kipittui": [
+			{
+				"form": "kibitt+o+ʾe",
+				"translation": "u.B."
+			}
+		],
+		"kipittuʾ": [
+			{
+				"form": "kibitt+o+ʾe",
+				"translation": "u.B."
+			}
+		],
+		"kipišši": [
+			{
+				"form": "kib+i+šše",
+				"translation": "u.B."
+			}
+		],
+		"kipišš": [
+			{
+				"form": "kib+i+šše",
+				"translation": "u.B."
 			}
 		],
 		"kipli": [
@@ -11168,6 +11820,18 @@
 				"translation": "ein Gewand"
 			}
 		],
+		"kiki": [
+			{
+				"form": "kigi",
+				"translation": "u.B."
+			}
+		],
+		"kik": [
+			{
+				"form": "kigi",
+				"translation": "u.B."
+			}
+		],
 		"kiklipatalli": [
 			{
 				"form": "Kiglibadalli",
@@ -11216,6 +11880,18 @@
 				"translation": "Wohlbefinden?"
 			}
 		],
+		"kiluliašši": [
+			{
+				"form": "kel+ol+i+a+šše",
+				"translation": "u.B."
+			}
+		],
+		"kiluliašš": [
+			{
+				"form": "kel+ol+i+a+šše",
+				"translation": "u.B."
+			}
+		],
 		"kilul": [
 			{
 				"form": "kiluli",
@@ -11240,6 +11916,18 @@
 				"translation": "u.B."
 			}
 		],
+		"kimali": [
+			{
+				"form": "kimali",
+				"translation": "u.B."
+			}
+		],
+		"kimal": [
+			{
+				"form": "kimali",
+				"translation": "u.B."
+			}
+		],
 		"kiniti": [
 			{
 				"form": "kin+idi",
@@ -11247,6 +11935,12 @@
 			}
 		],
 		"kinit": [
+			{
+				"form": "kin+idi",
+				"translation": "u.B."
+			}
+		],
+		"kinniti": [
 			{
 				"form": "kin+idi",
 				"translation": "u.B."
@@ -11307,6 +12001,16 @@
 			},
 			{
 				"form": "kippi",
+				"translation": "u.B."
+			}
+		],
+		"kipš": [
+			{
+				"form": "kep+še",
+				"translation": "u.B."
+			},
+			{
+				"form": "kipši",
 				"translation": "u.B."
 			}
 		],
@@ -11448,13 +12152,13 @@
 		],
 		"kiritti": [
 			{
-				"form": "kirētte",
+				"form": "kirette",
 				"translation": "lang?"
 			}
 		],
 		"kiritt": [
 			{
-				"form": "kirētte",
+				"form": "kirette",
 				"translation": "lang?"
 			}
 		],
@@ -11506,6 +12210,18 @@
 			{
 				"form": "kississavi",
 				"translation": "u.B."
+			}
+		],
+		"kissuwatna": [
+			{
+				"form": "Kissuwadna",
+				"translation": "GN"
+			}
+		],
+		"kissuwatn": [
+			{
+				"form": "Kissuwadna",
+				"translation": "GN"
 			}
 		],
 		"kipan": [
@@ -11575,6 +12291,18 @@
 		"kiʾ": [
 			{
 				"form": "kiʾe",
+				"translation": "u.B."
+			}
+		],
+		"kiḫrisi": [
+			{
+				"form": "kiġri+zi",
+				"translation": "u.B."
+			}
+		],
+		"kiḫris": [
+			{
+				"form": "kiġri+zi",
 				"translation": "u.B."
 			}
 		],
@@ -11838,6 +12566,18 @@
 				"translation": "u.B."
 			}
 		],
+		"kulaši": [
+			{
+				"form": "kul+a+že",
+				"translation": "u.B."
+			}
+		],
+		"kulaš": [
+			{
+				"form": "kul+a+že",
+				"translation": "u.B."
+			}
+		],
 		"kultupi": [
 			{
 				"form": "kuldubi",
@@ -11872,6 +12612,18 @@
 			{
 				"form": "Kulitta",
 				"translation": "DN"
+			}
+		],
+		"kuliušna": [
+			{
+				"form": "Kuliužna",
+				"translation": "GN"
+			}
+		],
+		"kuliušn": [
+			{
+				"form": "Kuliužna",
+				"translation": "GN"
 			}
 		],
 		"kuliḫ": [
@@ -12050,12 +12802,20 @@
 			{
 				"form": "Kumme",
 				"translation": "GN"
+			},
+			{
+				"form": "kummi",
+				"translation": "u.B."
 			}
 		],
 		"kumm": [
 			{
 				"form": "Kumme",
 				"translation": "GN"
+			},
+			{
+				"form": "kummi",
+				"translation": "u.B."
 			}
 		],
 		"kummini": [
@@ -12140,17 +12900,21 @@
 		],
 		"kunkalli": [
 			{
-				"form": "kungallē",
+				"form": "kungalle",
 				"translation": "Fettschwanzschaf"
 			}
 		],
 		"kunkall": [
 			{
-				"form": "kungallē",
+				"form": "kungalle",
 				"translation": "Fettschwanzschaf"
 			}
 		],
 		"kuni": [
+			{
+				"form": "koni",
+				"translation": "u.B."
+			},
 			{
 				"form": "kune",
 				"translation": "u.B."
@@ -12161,6 +12925,10 @@
 			}
 		],
 		"kun": [
+			{
+				"form": "koni",
+				"translation": "u.B."
+			},
 			{
 				"form": "kune",
 				"translation": "u.B."
@@ -12360,6 +13128,12 @@
 				"translation": "u.B."
 			}
 		],
+		"kuttuwašš": [
+			{
+				"form": "kuttuw+a+šše",
+				"translation": "u.B."
+			}
+		],
 		"kuwari": [
 			{
 				"form": "kuw+ar+i",
@@ -12526,6 +13300,16 @@
 				"translation": "u.B."
 			}
 		],
+		"katiša(-)amummi": [
+			{
+				"form": "amomi",
+				"translation": "Botschaft, Anweisung"
+			},
+			{
+				"form": "amummi",
+				"translation": "Verwalter"
+			}
+		],
 		"kammi": [
 			{
 				"form": "kamme",
@@ -12591,6 +13375,18 @@
 		"kilḫit": [
 			{
 				"form": "kelġe+di",
+				"translation": "u.B."
+			}
+		],
+		"kilupasḫi": [
+			{
+				"form": "kel+o+b+a+sḫe",
+				"translation": "u.B."
+			}
+		],
+		"kilupasḫ": [
+			{
+				"form": "kel+o+b+a+sḫe",
 				"translation": "u.B."
 			}
 		],
@@ -12730,6 +13526,12 @@
 				"translation": "u.B."
 			}
 		],
+		"kurs": [
+			{
+				"form": "kor+ze",
+				"translation": "u.B."
+			}
+		],
 		"kusui": [
 			{
 				"form": "kozuwi",
@@ -12760,6 +13562,18 @@
 				"translation": "u.B."
 			}
 		],
+		"kulia alli": [
+			{
+				"form": "kulialli",
+				"translation": "Sprecher?"
+			}
+		],
+		"kuliall": [
+			{
+				"form": "kulialli",
+				"translation": "Sprecher?"
+			}
+		],
 		"kurrinn": [
 			{
 				"form": "kurr+i+nni",
@@ -12776,6 +13590,18 @@
 			{
 				"form": "kuzingari",
 				"translation": "Ferkel"
+			}
+		],
+		"kuḫi": [
+			{
+				"form": "kuʾe",
+				"translation": "u.B."
+			}
+		],
+		"kuʾ": [
+			{
+				"form": "kuʾe",
+				"translation": "u.B."
 			}
 		],
 		"lallari": [
@@ -12852,6 +13678,18 @@
 				"translation": "u.B."
 			}
 		],
+		"lilḫui": [
+			{
+				"form": "lilġue",
+				"translation": "u.B."
+			}
+		],
+		"lilḫu": [
+			{
+				"form": "lilġue",
+				"translation": "u.B."
+			}
+		],
 		"lullimpar": [
 			{
 				"form": "lull+i+mb+ar+i",
@@ -12867,6 +13705,18 @@
 		"lullu": [
 			{
 				"form": "Lullue",
+				"translation": "GN"
+			}
+		],
+		"lullupinni": [
+			{
+				"form": "Lullub+i+nni",
+				"translation": "GN"
+			}
+		],
+		"lullupinn": [
+			{
+				"form": "Lullub+i+nni",
 				"translation": "GN"
 			}
 		],
@@ -12966,6 +13816,12 @@
 				"translation": "u.B."
 			}
 		],
+		"mali": [
+			{
+				"form": "mali",
+				"translation": "u.B."
+			}
+		],
 		"mallat": [
 			{
 				"form": "mall+ade",
@@ -12987,18 +13843,6 @@
 		"malpaš": [
 			{
 				"form": "malvaži",
-				"translation": "u.B."
-			}
-		],
-		"mammuri(-)": [
-			{
-				"form": "mam+o+re",
-				"translation": "u.B."
-			}
-		],
-		"mamur": [
-			{
-				"form": "mam+o+re",
 				"translation": "u.B."
 			}
 		],
@@ -13118,6 +13962,20 @@
 				"translation": "GN"
 			}
 		],
+		"martaman": [
+			{
+				"form": "Mardaman",
+				"translation": "GN"
+			},
+			{
+				"form": "Mardamanni",
+				"translation": "GN"
+			},
+			{
+				"form": "mardam+a+ni",
+				"translation": "u.B."
+			}
+		],
 		"martamanni": [
 			{
 				"form": "Mardamanni",
@@ -13135,16 +13993,6 @@
 			},
 			{
 				"form": "mardam+a+nni",
-				"translation": "u.B."
-			}
-		],
-		"martaman": [
-			{
-				"form": "Mardamanni",
-				"translation": "GN"
-			},
-			{
-				"form": "mardam+a+ni",
 				"translation": "u.B."
 			}
 		],
@@ -13340,6 +14188,40 @@
 				"translation": "u.B."
 			}
 		],
+		"mašk": [
+			{
+				"form": "maški",
+				"translation": "Schale?"
+			}
+		],
+		"mitaḫi": [
+			{
+				"form": "medaġi",
+				"translation": "u.B."
+			}
+		],
+		"mitaḫ": [
+			{
+				"form": "medaġi",
+				"translation": "u.B."
+			}
+		],
+		"mirši": [
+			{
+				"form": "merži",
+				"translation": "u.B."
+			}
+		],
+		"mirš": [
+			{
+				"form": "merži",
+				"translation": "u.B."
+			},
+			{
+				"form": "mirži",
+				"translation": "u.B."
+			}
+		],
 		"mili": [
 			{
 				"form": "mili",
@@ -13459,12 +14341,6 @@
 		"mirs": [
 			{
 				"form": "mirzi",
-				"translation": "u.B."
-			}
-		],
-		"mirš": [
-			{
-				"form": "mirži",
 				"translation": "u.B."
 			}
 		],
@@ -13590,6 +14466,18 @@
 				"translation": "u.B."
 			}
 		],
+		"murti": [
+			{
+				"form": "murdi",
+				"translation": "u.B."
+			}
+		],
+		"murt": [
+			{
+				"form": "murdi",
+				"translation": "u.B."
+			}
+		],
 		"murri": [
 			{
 				"form": "morri",
@@ -13599,6 +14487,26 @@
 		"murr": [
 			{
 				"form": "morri",
+				"translation": "u.B."
+			}
+		],
+		"muri": [
+			{
+				"form": "mori",
+				"translation": "u.B."
+			},
+			{
+				"form": "muri",
+				"translation": "u.B."
+			}
+		],
+		"mur": [
+			{
+				"form": "mori",
+				"translation": "u.B."
+			},
+			{
+				"form": "muri",
 				"translation": "u.B."
 			}
 		],
@@ -13776,12 +14684,6 @@
 				"translation": "PN"
 			}
 		],
-		"mali": [
-			{
-				"form": "mali",
-				"translation": "u.B."
-			}
-		],
 		"maluši": [
 			{
 				"form": "mal+o+že",
@@ -13791,6 +14693,18 @@
 		"maluš": [
 			{
 				"form": "mal+o+že",
+				"translation": "u.B."
+			}
+		],
+		"mammuri": [
+			{
+				"form": "mam+o+re",
+				"translation": "u.B."
+			}
+		],
+		"mamur": [
+			{
+				"form": "mam+o+re",
 				"translation": "u.B."
 			}
 		],
@@ -13894,13 +14808,13 @@
 				"translation": "u.B."
 			}
 		],
-		"maški": [
+		"maḫuw": [
 			{
-				"form": "maški",
-				"translation": "Schale?"
+				"form": "maġuwi",
+				"translation": "u.B."
 			}
 		],
-		"mašk": [
+		"maški": [
 			{
 				"form": "maški",
 				"translation": "Schale?"
@@ -13971,18 +14885,6 @@
 		"muluwar": [
 			{
 				"form": "moluwari",
-				"translation": "u.B."
-			}
-		],
-		"muri": [
-			{
-				"form": "mori",
-				"translation": "u.B."
-			}
-		],
-		"mur": [
-			{
-				"form": "mori",
 				"translation": "u.B."
 			}
 		],
@@ -14122,6 +15024,26 @@
 				"translation": "GN"
 			}
 		],
+		"napaši": [
+			{
+				"form": "nab+a+že",
+				"translation": "u.B."
+			},
+			{
+				"form": "nabaži",
+				"translation": "u.B."
+			}
+		],
+		"napaš": [
+			{
+				"form": "nab+a+že",
+				"translation": "u.B."
+			},
+			{
+				"form": "nabaži",
+				"translation": "u.B."
+			}
+		],
 		"nakati": [
 			{
 				"form": "nag+adi",
@@ -14172,13 +15094,13 @@
 		],
 		"naiḫi": [
 			{
-				"form": "na+i+ġē",
+				"form": "na+i+ġe",
 				"translation": "Weide"
 			}
 		],
 		"naiḫ": [
 			{
-				"form": "na+i+ġē",
+				"form": "na+i+ġe",
 				"translation": "Weide"
 			}
 		],
@@ -14236,7 +15158,7 @@
 				"translation": "u.B."
 			}
 		],
-		"namalli": [
+		"nammali": [
 			{
 				"form": "nammali",
 				"translation": "Bett"
@@ -14248,7 +15170,19 @@
 				"translation": "Bett"
 			}
 		],
-		"nammali": [
+		"namali": [
+			{
+				"form": "nammali",
+				"translation": "Bett"
+			}
+		],
+		"namal": [
+			{
+				"form": "nammali",
+				"translation": "Bett"
+			}
+		],
+		"namalli": [
 			{
 				"form": "nammali",
 				"translation": "Bett"
@@ -14328,18 +15262,6 @@
 				"translation": "GN"
 			}
 		],
-		"nariki": [
-			{
-				"form": "narigi",
-				"translation": "u.B."
-			}
-		],
-		"narik": [
-			{
-				"form": "narigi",
-				"translation": "u.B."
-			}
-		],
 		"nara": [
 			{
 				"form": "Nara",
@@ -14353,6 +15275,18 @@
 			},
 			{
 				"form": "nari",
+				"translation": "u.B."
+			}
+		],
+		"nariki": [
+			{
+				"form": "narigi",
+				"translation": "u.B."
+			}
+		],
+		"narik": [
+			{
+				"form": "narigi",
 				"translation": "u.B."
 			}
 		],
@@ -14453,6 +15387,18 @@
 		"naḫmasul": [
 			{
 				"form": "Naġmazuli",
+				"translation": "DN"
+			}
+		],
+		"naḫnasu": [
+			{
+				"form": "Naġnazu",
+				"translation": "DN"
+			}
+		],
+		"naḫnas": [
+			{
+				"form": "Naġnazu",
 				"translation": "DN"
 			}
 		],
@@ -14646,6 +15592,12 @@
 				"translation": "GN"
 			}
 		],
+		"ninuwa": [
+			{
+				"form": "Ninuwa",
+				"translation": "GN"
+			}
+		],
 		"nirampi": [
 			{
 				"form": "nirambi",
@@ -14748,6 +15700,10 @@
 		],
 		"niḫri": [
 			{
+				"form": "neġer+ni",
+				"translation": "Brust"
+			},
+			{
 				"form": "niġri",
 				"translation": "u.B."
 			}
@@ -14788,6 +15744,12 @@
 				"translation": "u.B."
 			}
 		],
+		"niš": [
+			{
+				"form": "neži",
+				"translation": "u.B."
+			}
+		],
 		"nipr": [
 			{
 				"form": "nibri",
@@ -14795,10 +15757,6 @@
 			}
 		],
 		"nik": [
-			{
-				"form": "negi",
-				"translation": "u.B."
-			},
 			{
 				"form": "nigi",
 				"translation": "u.B."
@@ -14874,12 +15832,6 @@
 			{
 				"form": "ninudi",
 				"translation": "u.B."
-			}
-		],
-		"ninuwa": [
-			{
-				"form": "Ninuwa",
-				"translation": "GN"
 			}
 		],
 		"nippilup": [
@@ -15362,6 +16314,10 @@
 		],
 		"nai": [
 			{
+				"form": "naie",
+				"translation": "u.B."
+			},
+			{
 				"form": "naye",
 				"translation": "u.B."
 			}
@@ -15380,13 +16336,13 @@
 		],
 		"našarni": [
 			{
-				"form": "nāž+ar+ni",
+				"form": "naž+ar+ni",
 				"translation": "u.B."
 			}
 		],
 		"našarn": [
 			{
-				"form": "nāž+ar+ni",
+				"form": "naž+ar+ni",
 				"translation": "u.B."
 			}
 		],
@@ -15455,12 +16411,6 @@
 		"nituḫ": [
 			{
 				"form": "ned+o+ġe",
-				"translation": "u.B."
-			}
-		],
-		"niki": [
-			{
-				"form": "negi",
 				"translation": "u.B."
 			}
 		],
@@ -15553,6 +16503,18 @@
 		"nuluš": [
 			{
 				"form": "nol+o+že",
+				"translation": "u.B."
+			}
+		],
+		"nuri": [
+			{
+				"form": "nori",
+				"translation": "u.B."
+			}
+		],
+		"nur": [
+			{
+				"form": "nori",
 				"translation": "u.B."
 			}
 		],
@@ -15650,6 +16612,12 @@
 				"translation": "Berg"
 			}
 		],
+		"patani": [
+			{
+				"form": "fand+a+ni",
+				"translation": "recht, rechte Seite"
+			}
+		],
 		"patarn": [
 			{
 				"form": "padar+ni",
@@ -15704,12 +16672,6 @@
 				"translation": "u.B."
 			}
 		],
-		"paipipla(-)": [
-			{
-				"form": "Paib.Ebla",
-				"translation": "PN"
-			}
-		],
 		"paipipl": [
 			{
 				"form": "Paib.Ebla",
@@ -15758,6 +16720,10 @@
 		],
 		"pairi": [
 			{
+				"form": "Pairi",
+				"translation": "DN"
+			},
+			{
 				"form": "pa+i+re",
 				"translation": "Erbauer"
 			},
@@ -15767,6 +16733,10 @@
 			}
 		],
 		"pair": [
+			{
+				"form": "Pairi",
+				"translation": "DN"
+			},
 			{
 				"form": "pa+i+re",
 				"translation": "Erbauer"
@@ -15826,11 +16796,19 @@
 		],
 		"pansi": [
 			{
+				"form": "panze",
+				"translation": "u.B."
+			},
+			{
 				"form": "panzi",
 				"translation": "u.B."
 			}
 		],
 		"pans": [
+			{
+				"form": "panze",
+				"translation": "u.B."
+			},
 			{
 				"form": "panzi",
 				"translation": "u.B."
@@ -15899,6 +16877,10 @@
 		"pariun": [
 			{
 				"form": "parioni",
+				"translation": "u.B."
+			},
+			{
+				"form": "pariuni",
 				"translation": "u.B."
 			}
 		],
@@ -16028,6 +17010,12 @@
 				"translation": "Hof"
 			}
 		],
+		"pariwni": [
+			{
+				"form": "pariuni",
+				"translation": "u.B."
+			}
+		],
 		"pass": [
 			{
 				"form": "passi",
@@ -16065,6 +17053,12 @@
 			}
 		],
 		"pattinn": [
+			{
+				"form": "patt+i+nni",
+				"translation": "u.B."
+			}
+		],
+		"pattinni": [
 			{
 				"form": "patt+i+nni",
 				"translation": "u.B."
@@ -16254,6 +17248,26 @@
 				"translation": "Kanal"
 			}
 		],
+		"pintiḫi": [
+			{
+				"form": "pend+i+ġe",
+				"translation": "u.B."
+			},
+			{
+				"form": "pind+i+ġe",
+				"translation": "u.B."
+			}
+		],
+		"pintiḫ": [
+			{
+				"form": "pend+i+ġe",
+				"translation": "u.B."
+			},
+			{
+				"form": "pind+i+ġe",
+				"translation": "u.B."
+			}
+		],
 		"pitari": [
 			{
 				"form": "pedari",
@@ -16350,6 +17364,12 @@
 				"translation": "Kanal"
 			}
 		],
+		"pilut": [
+			{
+				"form": "piludi",
+				"translation": "u.B."
+			}
+		],
 		"pilaḫišiliḫ": [
 			{
 				"form": "pil+aġ+i+šše+li+ġe",
@@ -16386,18 +17406,6 @@
 				"translation": "u.B."
 			}
 		],
-		"pintiḫi": [
-			{
-				"form": "pind+i+ġe",
-				"translation": "u.B."
-			}
-		],
-		"pintiḫ": [
-			{
-				"form": "pind+i+ġe",
-				"translation": "u.B."
-			}
-		],
 		"pinti": [
 			{
 				"form": "pindi",
@@ -16426,6 +17434,12 @@
 			{
 				"form": "piraži",
 				"translation": "u.B."
+			}
+		],
+		"pirinkar": [
+			{
+				"form": "Piringir",
+				"translation": "DN"
 			}
 		],
 		"pirinkir": [
@@ -16477,6 +17491,16 @@
 			}
 		],
 		"piḫi": [
+			{
+				"form": "peġi",
+				"translation": "u.B."
+			},
+			{
+				"form": "piġi",
+				"translation": "u.B."
+			}
+		],
+		"piḫ": [
 			{
 				"form": "peġi",
 				"translation": "u.B."
@@ -16616,6 +17640,10 @@
 				"translation": "u.B."
 			},
 			{
+				"form": "pule",
+				"translation": "u.B."
+			},
+			{
 				"form": "puli",
 				"translation": "u.B."
 			}
@@ -16623,6 +17651,10 @@
 		"pul": [
 			{
 				"form": "poli",
+				"translation": "u.B."
+			},
+			{
+				"form": "pule",
 				"translation": "u.B."
 			},
 			{
@@ -16678,13 +17710,13 @@
 				"translation": "u.B."
 			}
 		],
-		"purr": [
+		"purra": [
 			{
 				"form": "Purra",
 				"translation": "PN"
 			}
 		],
-		"purra": [
+		"purr": [
 			{
 				"form": "Purra",
 				"translation": "PN"
@@ -16704,13 +17736,13 @@
 		],
 		"purrinni": [
 			{
-				"form": "pur+i+rē+nni",
+				"form": "pur+i+re+nni",
 				"translation": "u.B."
 			}
 		],
 		"puririnn": [
 			{
-				"form": "pur+i+rē+nni",
+				"form": "pur+i+re+nni",
 				"translation": "u.B."
 			}
 		],
@@ -16786,6 +17818,16 @@
 				"translation": "u.B."
 			}
 		],
+		"puḫ": [
+			{
+				"form": "poġi",
+				"translation": "Ersatz; Tausch"
+			},
+			{
+				"form": "puḫḫi",
+				"translation": "Nase?"
+			}
+		],
 		"puḫuiri": [
 			{
 				"form": "puġuiri",
@@ -16828,6 +17870,18 @@
 				"translation": "u.B."
 			}
 		],
+		"pai": [
+			{
+				"form": "pae",
+				"translation": "u.B."
+			}
+		],
+		"pa": [
+			{
+				"form": "pae",
+				"translation": "u.B."
+			}
+		],
 		"palul": [
 			{
 				"form": "paloli",
@@ -16837,6 +17891,18 @@
 		"palir": [
 			{
 				"form": "paleri",
+				"translation": "u.B."
+			}
+		],
+		"panaḫni": [
+			{
+				"form": "panaġni",
+				"translation": "u.B."
+			}
+		],
+		"panaḫn": [
+			{
+				"form": "panaġni",
 				"translation": "u.B."
 			}
 		],
@@ -16997,6 +18063,12 @@
 		"paḫiri": [
 			{
 				"form": "paġ+i+ri",
+				"translation": "u.B."
+			}
+		],
+		"paḫiš": [
+			{
+				"form": "paġ+i+že",
 				"translation": "u.B."
 			}
 		],
@@ -17212,12 +18284,6 @@
 				"translation": "u.B."
 			}
 		],
-		"puḫ": [
-			{
-				"form": "poġi",
-				"translation": "Ersatz; Tausch"
-			}
-		],
 		"puḫukari": [
 			{
 				"form": "poġ+ugar+i",
@@ -17354,6 +18420,18 @@
 				"translation": "Bild; Statue"
 			}
 		],
+		"salaptara": [
+			{
+				"form": "Salaptara",
+				"translation": "GN"
+			}
+		],
+		"salaptar": [
+			{
+				"form": "Salaptara",
+				"translation": "GN"
+			}
+		],
 		"salli": [
 			{
 				"form": "azalli",
@@ -17370,11 +18448,19 @@
 		],
 		"salm": [
 			{
+				"form": "Salmi",
+				"translation": "DN"
+			},
+			{
 				"form": "salmi",
 				"translation": "Bild; Statue"
 			}
 		],
 		"salmi": [
+			{
+				"form": "Salmi",
+				"translation": "DN"
+			},
 			{
 				"form": "salmi",
 				"translation": "Bild; Statue"
@@ -17437,6 +18523,18 @@
 		"sanukar": [
 			{
 				"form": "san+ugar+i",
+				"translation": "u.B."
+			}
+		],
+		"sappi": [
+			{
+				"form": "sappi",
+				"translation": "u.B."
+			}
+		],
+		"sapp": [
+			{
+				"form": "sappi",
 				"translation": "u.B."
 			}
 		],
@@ -17716,6 +18814,30 @@
 				"translation": "u.B."
 			}
 		],
+		"sillantiḫi": [
+			{
+				"form": "sillande+ġe",
+				"translation": "u.B."
+			}
+		],
+		"sillantiḫ": [
+			{
+				"form": "sillande+ġe",
+				"translation": "u.B."
+			}
+		],
+		"simikuti": [
+			{
+				"form": "simegudi",
+				"translation": "u.B."
+			}
+		],
+		"simikut": [
+			{
+				"form": "simegudi",
+				"translation": "u.B."
+			}
+		],
 		"simitat": [
 			{
 				"form": "simidadi",
@@ -17902,6 +19024,18 @@
 				"translation": "u.B."
 			}
 		],
+		"sukurkuri": [
+			{
+				"form": "Sugurguri",
+				"translation": "u.B."
+			}
+		],
+		"sukurkur": [
+			{
+				"form": "Sugurguri",
+				"translation": "u.B."
+			}
+		],
 		"sukki": [
 			{
 				"form": "sukki",
@@ -17950,18 +19084,6 @@
 				"translation": "u.B."
 			}
 		],
-		"sulḫinita": [
-			{
-				"form": "Sulġineda",
-				"translation": "DN"
-			}
-		],
-		"sulḫinit": [
-			{
-				"form": "Sulġineda",
-				"translation": "DN"
-			}
-		],
 		"suluši": [
 			{
 				"form": "sol+o+že",
@@ -17980,18 +19102,6 @@
 			{
 				"form": "sul+o+že",
 				"translation": "u.B."
-			}
-		],
-		"sumipa": [
-			{
-				"form": "Sumeva",
-				"translation": "DN"
-			}
-		],
-		"sumip": [
-			{
-				"form": "Sumeva",
-				"translation": "DN"
 			}
 		],
 		"sumḫar": [
@@ -18118,13 +19228,13 @@
 				"translation": "u.B."
 			}
 		],
-		"sussiši": [
+		"sussiš": [
 			{
 				"form": "suss+i+že",
 				"translation": "u.B."
 			}
 		],
-		"sussiš": [
+		"sussiši": [
 			{
 				"form": "suss+i+že",
 				"translation": "u.B."
@@ -18381,18 +19491,6 @@
 		"s": [
 			{
 				"form": "si",
-				"translation": "u.B."
-			}
-		],
-		"siani": [
-			{
-				"form": "siani",
-				"translation": "u.B."
-			}
-		],
-		"sian": [
-			{
-				"form": "siani",
 				"translation": "u.B."
 			}
 		],
@@ -18982,6 +20080,18 @@
 				"translation": "u.B."
 			}
 		],
+		"taminika": [
+			{
+				"form": "Tameniga",
+				"translation": "GN"
+			}
+		],
+		"taminik": [
+			{
+				"form": "Tameniga",
+				"translation": "GN"
+			}
+		],
 		"tamkari": [
 			{
 				"form": "tamgari",
@@ -19122,6 +20232,12 @@
 				"translation": "DN"
 			}
 		],
+		"tappiḫ": [
+			{
+				"form": "tapp+i+ġe",
+				"translation": "u.B."
+			}
+		],
 		"tappuši": [
 			{
 				"form": "tapp+o+že",
@@ -19171,6 +20287,12 @@
 		"tapt": [
 			{
 				"form": "tapti",
+				"translation": "u.B."
+			}
+		],
+		"taptušš": [
+			{
+				"form": "tapt+o+šše",
 				"translation": "u.B."
 			}
 		],
@@ -19370,13 +20492,13 @@
 				"translation": "u.B."
 			}
 		],
-		"tarman": [
+		"tarmani": [
 			{
 				"form": "tarm+a+ni",
 				"translation": "Quelle"
 			}
 		],
-		"tarmani": [
+		"tarman": [
 			{
 				"form": "tarm+a+ni",
 				"translation": "Quelle"
@@ -19405,6 +20527,12 @@
 			}
 		],
 		"tarr": [
+			{
+				"form": "tarri",
+				"translation": "u.B."
+			}
+		],
+		"tarri": [
 			{
 				"form": "tarri",
 				"translation": "u.B."
@@ -19778,6 +20906,18 @@
 				"translation": "PN"
 			}
 		],
+		"tašmi-LUGAL-ma": [
+			{
+				"form": "Tažmi.Šarruma",
+				"translation": "PN"
+			}
+		],
+		"tašmišarrum": [
+			{
+				"form": "Tažmi.Šarruma",
+				"translation": "PN"
+			}
+		],
 		"tašmiš": [
 			{
 				"form": "Tažmiž",
@@ -19812,31 +20952,13 @@
 				"translation": "u.B."
 			}
 		],
-		"ti": [
-			{
-				"form": "te",
-				"translation": "Wort; Sache; Name?"
-			},
-			{
-				"form": "tei",
-				"translation": "u.B."
-			},
-			{
-				"form": "tive",
-				"translation": "Wort; Sache"
-			},
-			{
-				"form": "tiye",
-				"translation": "Sache; Wort"
-			},
-			{
-				"form": "tiye",
-				"translation": "Wort; Sache"
-			}
-		],
 		"tip": [
 			{
 				"form": "tebe",
+				"translation": "u.B."
+			},
+			{
+				"form": "tebi",
 				"translation": "u.B."
 			},
 			{
@@ -19867,6 +20989,10 @@
 		"tipi": [
 			{
 				"form": "tebe",
+				"translation": "u.B."
+			},
+			{
+				"form": "tebi",
 				"translation": "u.B."
 			},
 			{
@@ -19924,6 +21050,10 @@
 				"translation": "u.B."
 			},
 			{
+				"form": "tive",
+				"translation": "Wort; Sache"
+			},
+			{
 				"form": "tiye",
 				"translation": "Wort; Sache"
 			}
@@ -19960,6 +21090,24 @@
 			{
 				"form": "teffe",
 				"translation": "u.B."
+			}
+		],
+		"ti": [
+			{
+				"form": "te",
+				"translation": "Wort; Sache; Name?"
+			},
+			{
+				"form": "tei",
+				"translation": "u.B."
+			},
+			{
+				"form": "tiye",
+				"translation": "Sache; Wort"
+			},
+			{
+				"form": "tiye",
+				"translation": "Wort; Sache"
 			}
 		],
 		"tiia": [
@@ -20078,6 +21226,12 @@
 				"translation": "u.B."
 			}
 		],
+		"tinu": [
+			{
+				"form": "Tenu",
+				"translation": "DN"
+			}
+		],
 		"tipšari": [
 			{
 				"form": "tip+šari",
@@ -20088,6 +21242,22 @@
 			{
 				"form": "tip+šari",
 				"translation": "Rede, Angelegenheit"
+			}
+		],
+		"tiri": [
+			{
+				"form": "teri",
+				"translation": "u.B."
+			}
+		],
+		"tir": [
+			{
+				"form": "teri",
+				"translation": "u.B."
+			},
+			{
+				"form": "tiri",
+				"translation": "u.B."
 			}
 		],
 		"tiuni": [
@@ -20127,6 +21297,10 @@
 			}
 		],
 		"tiḫ": [
+			{
+				"form": "teġe",
+				"translation": "u.B."
+			},
 			{
 				"form": "teġi",
 				"translation": "u.B."
@@ -20650,6 +21824,18 @@
 				"translation": "u.B."
 			}
 		],
+		"tunni": [
+			{
+				"form": "tunni",
+				"translation": "u.B."
+			}
+		],
+		"tunn": [
+			{
+				"form": "tunni",
+				"translation": "u.B."
+			}
+		],
 		"tunukarikin": [
 			{
 				"form": "tun+ugar+i+gi",
@@ -20776,6 +21962,18 @@
 				"translation": "u.B."
 			}
 		],
+		"turaḫi": [
+			{
+				"form": "turaġi",
+				"translation": "u.B."
+			}
+		],
+		"turaḫ": [
+			{
+				"form": "turaġi",
+				"translation": "u.B."
+			}
+		],
 		"turp": [
 			{
 				"form": "torbe",
@@ -20790,18 +21988,6 @@
 			{
 				"form": "torbe",
 				"translation": "Feind"
-			}
-		],
-		"turpuri": [
-			{
-				"form": "turb+o+re",
-				"translation": "u.B."
-			}
-		],
-		"turpur": [
-			{
-				"form": "turb+o+re",
-				"translation": "u.B."
 			}
 		],
 		"turišḫi": [
@@ -20924,6 +22110,18 @@
 				"translation": "u.B."
 			}
 		],
+		"tuwiari": [
+			{
+				"form": "tuwiari",
+				"translation": "u.B."
+			}
+		],
+		"tuwiar": [
+			{
+				"form": "tuwiari",
+				"translation": "u.B."
+			}
+		],
 		"tuwi": [
 			{
 				"form": "tui",
@@ -20995,6 +22193,18 @@
 		"tušikk": [
 			{
 				"form": "tužikki",
+				"translation": "u.B."
+			}
+		],
+		"tuḫḫini": [
+			{
+				"form": "toḫḫ+i+ni",
+				"translation": "u.B."
+			}
+		],
+		"tuḫḫin": [
+			{
+				"form": "toḫḫ+i+ni",
 				"translation": "u.B."
 			}
 		],
@@ -21256,13 +22466,11 @@
 				"translation": "u.B."
 			}
 		],
-		"tinu": [
-			{
-				"form": "Tenu",
-				"translation": "DN"
-			}
-		],
 		"tiḫi": [
+			{
+				"form": "teġe",
+				"translation": "u.B."
+			},
 			{
 				"form": "teġi",
 				"translation": "u.B."
@@ -21284,12 +22492,6 @@
 			{
 				"form": "teġ+o+šše",
 				"translation": "Erziehung?"
-			}
-		],
-		"tir": [
-			{
-				"form": "tiri",
-				"translation": "u.B."
 			}
 		],
 		"tipin": [
@@ -21335,6 +22537,24 @@
 		"tumans": [
 			{
 				"form": "toman+ze",
+				"translation": "u.B."
+			}
+		],
+		"tumansi": [
+			{
+				"form": "tomman+zi",
+				"translation": "u.B."
+			}
+		],
+		"tummans": [
+			{
+				"form": "tomman+zi",
+				"translation": "u.B."
+			}
+		],
+		"tummansi": [
+			{
+				"form": "tomman+zi",
 				"translation": "u.B."
 			}
 		],
@@ -21450,12 +22670,6 @@
 				"translation": "u.B."
 			}
 		],
-		"tunn": [
-			{
-				"form": "tunni",
-				"translation": "u.B."
-			}
-		],
 		"tunaḫḫi": [
 			{
 				"form": "ton+a+ḫḫe",
@@ -21506,6 +22720,18 @@
 			{
 				"form": "tuwori",
 				"translation": "Stein"
+			}
+		],
+		"tuḫuni": [
+			{
+				"form": "tuġuni",
+				"translation": "u.B."
+			}
+		],
+		"tuḫun": [
+			{
+				"form": "tuġuni",
+				"translation": "u.B."
 			}
 		],
 		"up": [
@@ -21616,10 +22842,28 @@
 				"translation": "Schlacht"
 			}
 		],
+		"upušimašš": [
+			{
+				"form": "ob+ož+im+a+šše",
+				"translation": "u.B."
+			}
+		],
 		"utatil": [
 			{
 				"form": "udadeli",
 				"translation": "u.B."
+			}
+		],
+		"uta": [
+			{
+				"form": "Uda",
+				"translation": "GN"
+			}
+		],
+		"ut": [
+			{
+				"form": "Uda",
+				"translation": "GN"
 			}
 		],
 		"utipšarri": [
@@ -21664,6 +22908,18 @@
 				"translation": "u.B."
 			}
 		],
+		"utukki": [
+			{
+				"form": "Odukki",
+				"translation": "DN"
+			}
+		],
+		"utukk": [
+			{
+				"form": "Odukki",
+				"translation": "DN"
+			}
+		],
 		"utušuḫḫi": [
 			{
 				"form": "oduž+o+ḫḫe",
@@ -21696,6 +22952,30 @@
 			{
 				"form": "uwi",
 				"translation": "u.B."
+			}
+		],
+		"uili": [
+			{
+				"form": "uweli",
+				"translation": "u.B."
+			}
+		],
+		"uwil": [
+			{
+				"form": "uweli",
+				"translation": "u.B."
+			}
+		],
+		"uimašši": [
+			{
+				"form": "uw+i+mm+a+šše",
+				"translation": "Esstisch?"
+			}
+		],
+		"uwimmašš": [
+			{
+				"form": "uw+i+mm+a+šše",
+				"translation": "Esstisch?"
 			}
 		],
 		"uinapa": [
@@ -21814,18 +23094,6 @@
 				"translation": "u.B."
 			}
 		],
-		"uimašši": [
-			{
-				"form": "uw+i+mm+a+šše",
-				"translation": "Esstisch?"
-			}
-		],
-		"uwimmašš": [
-			{
-				"form": "uw+i+mm+a+šše",
-				"translation": "Esstisch?"
-			}
-		],
 		"uwimušši": [
 			{
 				"form": "uw+i+m+o+šše",
@@ -21847,6 +23115,12 @@
 		"uwittan": [
 			{
 				"form": "uw+ett+a+ni",
+				"translation": "u.B."
+			}
+		],
+		"ukk": [
+			{
+				"form": "ukki",
 				"translation": "u.B."
 			}
 		],
@@ -21960,6 +23234,10 @@
 				"translation": "u.B."
 			},
 			{
+				"form": "ombi",
+				"translation": "u.B."
+			},
+			{
 				"form": "umbe",
 				"translation": "u.B."
 			},
@@ -22015,6 +23293,10 @@
 			}
 		],
 		"umpi": [
+			{
+				"form": "ombi",
+				"translation": "u.B."
+			},
 			{
 				"form": "umbe",
 				"translation": "u.B."
@@ -22155,6 +23437,18 @@
 		"unušḫ": [
 			{
 				"form": "un+o+šḫe",
+				"translation": "u.B."
+			}
+		],
+		"uppiti": [
+			{
+				"form": "upp+idi",
+				"translation": "u.B."
+			}
+		],
+		"uppit": [
+			{
+				"form": "upp+idi",
 				"translation": "u.B."
 			}
 		],
@@ -22348,16 +23642,16 @@
 				"translation": "u.B."
 			}
 		],
-		"uršui": [
-			{
-				"form": "Uržoi",
-				"translation": "DN"
-			}
-		],
 		"uršu": [
 			{
-				"form": "Uržoi",
-				"translation": "DN"
+				"form": "Uržo",
+				"translation": "GN"
+			}
+		],
+		"urš": [
+			{
+				"form": "Uržo",
+				"translation": "GN"
 			}
 		],
 		"utmuri": [
@@ -22411,18 +23705,6 @@
 		"utḫišin": [
 			{
 				"form": "utḫižini",
-				"translation": "u.B."
-			}
-		],
-		"urruki": [
-			{
-				"form": "urrugi",
-				"translation": "u.B."
-			}
-		],
-		"urruk": [
-			{
-				"form": "urrugi",
 				"translation": "u.B."
 			}
 		],
@@ -22486,13 +23768,19 @@
 				"translation": "u.B."
 			}
 		],
-		"usuwakkuri": [
+		"usuwakuri": [
 			{
 				"form": "uzuwakkuri",
 				"translation": "u.B."
 			}
 		],
 		"usuwakkur": [
+			{
+				"form": "uzuwakkuri",
+				"translation": "u.B."
+			}
+		],
+		"usuwakkuri": [
 			{
 				"form": "uzuwakkuri",
 				"translation": "u.B."
@@ -22640,6 +23928,16 @@
 				"translation": "u.B."
 			}
 		],
+		"ušt": [
+			{
+				"form": "ušte",
+				"translation": "u.B."
+			},
+			{
+				"form": "ušti",
+				"translation": "u.B."
+			}
+		],
 		"uštanni": [
 			{
 				"form": "ošt+a+nni",
@@ -22652,15 +23950,21 @@
 				"translation": "Held"
 			}
 		],
-		"uštašši": [
+		"uštansi": [
 			{
-				"form": "ošt+a+šše",
+				"form": "ošt+an+še",
 				"translation": "Heldentum"
 			}
 		],
-		"uštašš": [
+		"uštanš": [
 			{
-				"form": "ošt+a+šše",
+				"form": "ošt+an+še",
+				"translation": "Heldentum"
+			}
+		],
+		"uštašši": [
+			{
+				"form": "ošt+an+še",
 				"translation": "Heldentum"
 			}
 		],
@@ -22695,16 +23999,6 @@
 			}
 		],
 		"ušši": [
-			{
-				"form": "ošši",
-				"translation": "u.B."
-			},
-			{
-				"form": "ušši",
-				"translation": "u.B."
-			}
-		],
-		"ušš": [
 			{
 				"form": "ošši",
 				"translation": "u.B."
@@ -23066,6 +24360,30 @@
 				"translation": "Wasser; Fluss"
 			}
 		],
+		"apapuli": [
+			{
+				"form": "ababuli",
+				"translation": "u.B."
+			}
+		],
+		"apapul": [
+			{
+				"form": "ababuli",
+				"translation": "u.B."
+			}
+		],
+		"apa(-)pulli": [
+			{
+				"form": "pulli",
+				"translation": "u.B."
+			}
+		],
+		"pull": [
+			{
+				"form": "pulli",
+				"translation": "u.B."
+			}
+		],
 		"ata": [
 			{
 				"form": "atta",
@@ -23186,6 +24504,30 @@
 				"translation": "GN"
 			}
 		],
+		"arrumi": [
+			{
+				"form": "arrumi",
+				"translation": "u.B"
+			}
+		],
+		"arrum": [
+			{
+				"form": "arrumi",
+				"translation": "u.B"
+			}
+		],
+		"arrunni": [
+			{
+				"form": "arrunni",
+				"translation": "u.B."
+			}
+		],
+		"arrunn": [
+			{
+				"form": "arrunni",
+				"translation": "u.B."
+			}
+		],
 		"arr": [
 			{
 				"form": "arri",
@@ -23208,6 +24550,12 @@
 			{
 				"form": "ass+i+šši",
 				"translation": "u.B."
+			}
+		],
+		"assalli": [
+			{
+				"form": "azalli",
+				"translation": "Schleier (?)"
 			}
 		],
 		"assiri": [
@@ -23240,10 +24588,26 @@
 				"translation": "u.B."
 			}
 		],
+		"aštaš": [
+			{
+				"form": "ašt+a+že",
+				"translation": "u.B."
+			}
+		],
 		"ašš": [
+			{
+				"form": "Ašša",
+				"translation": "DN"
+			},
 			{
 				"form": "ašši",
 				"translation": "u.B."
+			}
+		],
+		"ašša": [
+			{
+				"form": "Ašša",
+				"translation": "DN"
 			}
 		],
 		"aššan": [
@@ -23492,6 +24856,18 @@
 				"translation": "u.B."
 			}
 		],
+		"innipši": [
+			{
+				"form": "enn+i+pše",
+				"translation": "u.B."
+			}
+		],
+		"innipš": [
+			{
+				"form": "enn+i+pše",
+				"translation": "u.B."
+			}
+		],
 		"ippiri": [
 			{
 				"form": "epp+i+re",
@@ -23632,6 +25008,12 @@
 				"translation": "u.B."
 			}
 		],
+		"iarḫ": [
+			{
+				"form": "iar+ġe",
+				"translation": "u.B."
+			}
+		],
 		"iit": [
 			{
 				"form": "iedi",
@@ -23666,6 +25048,42 @@
 			{
 				"form": "en+zari",
 				"translation": "Götterschaft"
+			}
+		],
+		"ippi": [
+			{
+				"form": "ippi",
+				"translation": "u.B."
+			}
+		],
+		"ipp": [
+			{
+				"form": "ippi",
+				"translation": "u.B."
+			}
+		],
+		"ulluḫušši": [
+			{
+				"form": "oll+uġ+o+šše",
+				"translation": "Entfernte?"
+			}
+		],
+		"ulluḫušš": [
+			{
+				"form": "oll+uġ+o+šše",
+				"translation": "Entfernte?"
+			}
+		],
+		"ulši": [
+			{
+				"form": "olži",
+				"translation": "u.B."
+			}
+		],
+		"ulš": [
+			{
+				"form": "olži",
+				"translation": "u.B."
 			}
 		],
 		"umpunturi": [
@@ -24124,6 +25542,42 @@
 				"translation": "u.B."
 			}
 		],
+		"šamaiani": [
+			{
+				"form": "šamaiani",
+				"translation": "u.B."
+			}
+		],
+		"šamaian": [
+			{
+				"form": "šamaiani",
+				"translation": "u.B."
+			}
+		],
+		"šami": [
+			{
+				"form": "šame",
+				"translation": "u.B."
+			}
+		],
+		"šam": [
+			{
+				"form": "šame",
+				"translation": "u.B."
+			}
+		],
+		"šamini": [
+			{
+				"form": "šameni",
+				"translation": "u.B."
+			}
+		],
+		"šamin": [
+			{
+				"form": "šameni",
+				"translation": "u.B."
+			}
+		],
 		"šamm": [
 			{
 				"form": "šammi",
@@ -24146,6 +25600,26 @@
 				"translation": "GN"
 			}
 		],
+		"šamuḫa": [
+			{
+				"form": "Šamoġa",
+				"translation": "GN"
+			},
+			{
+				"form": "šamoġa",
+				"translation": "GN"
+			}
+		],
+		"šamuḫ": [
+			{
+				"form": "Šamoġa",
+				"translation": "GN"
+			},
+			{
+				"form": "šamoġa",
+				"translation": "GN"
+			}
+		],
 		"šamšati": [
 			{
 				"form": "šamž+adi",
@@ -24156,6 +25630,18 @@
 			{
 				"form": "šamž+adi",
 				"translation": "Sonnenscheibe?"
+			}
+		],
+		"šantalluka": [
+			{
+				"form": "Šandaluga",
+				"translation": "DN"
+			}
+		],
+		"šantaluk": [
+			{
+				"form": "Šandaluga",
+				"translation": "DN"
 			}
 		],
 		"šanni": [
@@ -24262,6 +25748,18 @@
 			{
 				"form": "Šargap.šarri",
 				"translation": "PN"
+			}
+		],
+		"šariani": [
+			{
+				"form": "šaria+ni",
+				"translation": "Panzer"
+			}
+		],
+		"šarian": [
+			{
+				"form": "šaria+ni",
+				"translation": "Panzer"
 			}
 		],
 		"šari": [
@@ -24382,6 +25880,10 @@
 		],
 		"šarš": [
 			{
+				"form": "šar+že",
+				"translation": "u.B."
+			},
+			{
 				"form": "šarže",
 				"translation": "u.B."
 			}
@@ -24410,9 +25912,27 @@
 				"translation": "DN"
 			}
 		],
+		"šarši": [
+			{
+				"form": "šar+že",
+				"translation": "u.B."
+			}
+		],
+		"šatki": [
+			{
+				"form": "šat+ki",
+				"translation": "Stellvertreter?"
+			}
+		],
+		"šatk": [
+			{
+				"form": "šat+ki",
+				"translation": "Stellvertreter?"
+			}
+		],
 		"šattaḫamur": [
 			{
-				"form": "šattaġamōri",
+				"form": "šattaġamori",
 				"translation": "u.B."
 			}
 		],
@@ -24426,6 +25946,12 @@
 			{
 				"form": "šatteġi",
 				"translation": "u.B."
+			}
+		],
+		"šauri": [
+			{
+				"form": "šauri",
+				"translation": "Waffe"
 			}
 		],
 		"šauška": [
@@ -24442,13 +25968,13 @@
 		],
 		"šapuši": [
 			{
-				"form": "šav+ō+že",
+				"form": "šav+o+že",
 				"translation": "erhaben"
 			}
 		],
 		"šapuš": [
 			{
-				"form": "šav+ō+že",
+				"form": "šav+o+že",
 				"translation": "erhaben"
 			}
 		],
@@ -24508,6 +26034,18 @@
 			{
 				"form": "Šaġurunuwa",
 				"translation": "PN"
+			}
+		],
+		"šaḫurni": [
+			{
+				"form": "šaġor+ni",
+				"translation": "u.B."
+			}
+		],
+		"šaḫurn": [
+			{
+				"form": "šaġor+ni",
+				"translation": "u.B."
 			}
 		],
 		"šašpi": [
@@ -24830,6 +26368,20 @@
 			{
 				"form": "šerammi",
 				"translation": "Norden"
+			},
+			{
+				"form": "šerammi",
+				"translation": "u.B."
+			}
+		],
+		"širammi": [
+			{
+				"form": "šerammi",
+				"translation": "Norden"
+			},
+			{
+				"form": "šerammi",
+				"translation": "u.B."
 			}
 		],
 		"širp": [
@@ -24839,50 +26391,6 @@
 			},
 			{
 				"form": "šervi",
-				"translation": "u.B."
-			}
-		],
-		"širi": [
-			{
-				"form": "Šeri",
-				"translation": "DN"
-			},
-			{
-				"form": "šeri",
-				"translation": "u.B."
-			},
-			{
-				"form": "šire",
-				"translation": "u.B."
-			},
-			{
-				"form": "širi",
-				"translation": "Zahl"
-			},
-			{
-				"form": "širi",
-				"translation": "u.B."
-			}
-		],
-		"šir": [
-			{
-				"form": "Šeri",
-				"translation": "DN"
-			},
-			{
-				"form": "šeri",
-				"translation": "u.B."
-			},
-			{
-				"form": "šire",
-				"translation": "u.B."
-			},
-			{
-				"form": "širi",
-				"translation": "Zahl"
-			},
-			{
-				"form": "širi",
 				"translation": "u.B."
 			}
 		],
@@ -24930,6 +26438,54 @@
 				"translation": "u.B."
 			}
 		],
+		"širi": [
+			{
+				"form": "Šeri",
+				"translation": "DN"
+			},
+			{
+				"form": "šeri",
+				"translation": "u.B."
+			},
+			{
+				"form": "šire",
+				"translation": "u.B."
+			},
+			{
+				"form": "širi",
+				"translation": "Zahl"
+			},
+			{
+				"form": "širi",
+				"translation": "u.B."
+			},
+			{
+				"form": "širre",
+				"translation": "u.B."
+			}
+		],
+		"šir": [
+			{
+				"form": "Šeri",
+				"translation": "DN"
+			},
+			{
+				"form": "šeri",
+				"translation": "u.B."
+			},
+			{
+				"form": "šire",
+				"translation": "u.B."
+			},
+			{
+				"form": "širi",
+				"translation": "Zahl"
+			},
+			{
+				"form": "širi",
+				"translation": "u.B."
+			}
+		],
 		"širri": [
 			{
 				"form": "Šeri",
@@ -24969,6 +26525,18 @@
 		"širš": [
 			{
 				"form": "šer+že",
+				"translation": "u.B."
+			}
+		],
+		"šitḫi": [
+			{
+				"form": "šetḫi",
+				"translation": "u.B."
+			}
+		],
+		"šitḫ": [
+			{
+				"form": "šetḫi",
 				"translation": "u.B."
 			}
 		],
@@ -25063,6 +26631,10 @@
 		"šiḫi": [
 			{
 				"form": "šeġi",
+				"translation": "u.B."
+			},
+			{
+				"form": "šiġi",
 				"translation": "u.B."
 			},
 			{
@@ -25282,21 +26854,11 @@
 			{
 				"form": "šiale",
 				"translation": "u.B."
-			},
-			{
-				"form": "šialie",
-				"translation": "u.B."
 			}
 		],
 		"šial": [
 			{
 				"form": "šiale",
-				"translation": "u.B."
-			}
-		],
-		"šialii": [
-			{
-				"form": "šialie",
 				"translation": "u.B."
 			}
 		],
@@ -25584,6 +27146,30 @@
 				"translation": "siebener Gruppe"
 			}
 		],
+		"šintalirti": [
+			{
+				"form": "Šinda+l+irde",
+				"translation": "Siebenzunge"
+			}
+		],
+		"šintalirt": [
+			{
+				"form": "Šinda+l+irde",
+				"translation": "Siebenzunge"
+			}
+		],
+		"šintalpuri": [
+			{
+				"form": "Šinda+l+vori",
+				"translation": "Siebenblick"
+			}
+		],
+		"šintalpur": [
+			{
+				"form": "Šinda+l+vori",
+				"translation": "Siebenblick"
+			}
+		],
 		"šintiašši": [
 			{
 				"form": "šind+i+a+šše",
@@ -25744,6 +27330,12 @@
 				"translation": "u.B."
 			}
 		],
+		"širr": [
+			{
+				"form": "širre",
+				"translation": "u.B."
+			}
+		],
 		"širin": [
 			{
 				"form": "Šir+ni",
@@ -25756,18 +27348,6 @@
 				"translation": "Zypresse?"
 			}
 		],
-		"šiwuli": [
-			{
-				"form": "šiwuli",
-				"translation": "u.B."
-			}
-		],
-		"šiwul": [
-			{
-				"form": "šiwuli",
-				"translation": "u.B."
-			}
-		],
 		"šii": [
 			{
 				"form": "ši",
@@ -25776,6 +27356,18 @@
 			{
 				"form": "šiye",
 				"translation": "Wasser; Fluss"
+			}
+		],
+		"šiḫapi": [
+			{
+				"form": "Šiġabi",
+				"translation": "DN"
+			}
+		],
+		"šiḫap": [
+			{
+				"form": "Šiġabi",
+				"translation": "DN"
 			}
 		],
 		"šiʾ": [
@@ -25793,6 +27385,22 @@
 		"šuparš": [
 			{
 				"form": "šub+ar+že",
+				"translation": "u.B."
+			}
+		],
+		"šupi": [
+			{
+				"form": "šubi",
+				"translation": "u.B."
+			},
+			{
+				"form": "šuppe",
+				"translation": "u.B."
+			}
+		],
+		"šupp": [
+			{
+				"form": "šuppe",
 				"translation": "u.B."
 			}
 		],
@@ -25828,6 +27436,18 @@
 				"translation": "u.B."
 			}
 		],
+		"šuprakunušši": [
+			{
+				"form": "šubragun+o+šše",
+				"translation": "u.B."
+			}
+		],
+		"šuprakunušš": [
+			{
+				"form": "šubragun+o+šše",
+				"translation": "u.B."
+			}
+		],
 		"urri": [
 			{
 				"form": "urri",
@@ -25858,6 +27478,18 @@
 				"translation": "u.B."
 			}
 		],
+		"šukui": [
+			{
+				"form": "šukkue",
+				"translation": "u.B."
+			}
+		],
+		"šukku": [
+			{
+				"form": "šukkue",
+				"translation": "u.B."
+			}
+		],
 		"šukri": [
 			{
 				"form": "šugri",
@@ -25879,12 +27511,6 @@
 				"form": "šuguwe",
 				"translation": "u.B."
 			},
-			{
-				"form": "šukkue",
-				"translation": "u.B."
-			}
-		],
-		"šukku": [
 			{
 				"form": "šukkue",
 				"translation": "u.B."
@@ -26066,6 +27692,10 @@
 		],
 		"šumn": [
 			{
+				"form": "šomni",
+				"translation": "u.B."
+			},
+			{
 				"form": "šumni",
 				"translation": "Hand"
 			},
@@ -26158,13 +27788,13 @@
 				"translation": "u.B."
 			}
 		],
-		"šuppašši": [
+		"šuppašš": [
 			{
 				"form": "šupp+a+šše",
 				"translation": "u.B."
 			}
 		],
-		"šuppašš": [
+		"šuppašši": [
 			{
 				"form": "šupp+a+šše",
 				"translation": "u.B."
@@ -26274,6 +27904,22 @@
 				"translation": "u.B."
 			}
 		],
+		"šutt": [
+			{
+				"form": "šutt",
+				"translation": "u.B."
+			},
+			{
+				"form": "šutti",
+				"translation": "u.B."
+			}
+		],
+		"šutti(-)šumuin": [
+			{
+				"form": "šutti",
+				"translation": "u.B."
+			}
+		],
 		"šuwani": [
 			{
 				"form": "šuw+a+ni",
@@ -26284,6 +27930,12 @@
 			{
 				"form": "šuw+a+ni",
 				"translation": "alle?, gesamt?"
+			}
+		],
+		"šuwann": [
+			{
+				"form": "šuw+a+nni",
+				"translation": "u.B."
 			}
 		],
 		"šuwarrišt": [
@@ -26373,6 +28025,18 @@
 		"šuḫraš": [
 			{
 				"form": "šoġr+a+že",
+				"translation": "u.B."
+			}
+		],
+		"šuḫui": [
+			{
+				"form": "šuġuʾe",
+				"translation": "u.B."
+			}
+		],
+		"šuḫuʾ": [
+			{
+				"form": "šuġuʾe",
 				"translation": "u.B."
 			}
 		],
@@ -26504,9 +28168,39 @@
 				"translation": "Amme"
 			}
 		],
+		"šatalsi": [
+			{
+				"form": "šad+al+zi",
+				"translation": "u.B."
+			}
+		],
+		"šatals": [
+			{
+				"form": "šad+al+zi",
+				"translation": "u.B."
+			}
+		],
 		"šataritt": [
 			{
 				"form": "šadaritti",
+				"translation": "u.B."
+			}
+		],
+		"šakal": [
+			{
+				"form": "šagali",
+				"translation": "u.B."
+			}
+		],
+		"šaki": [
+			{
+				"form": "šagi",
+				"translation": "u.B."
+			}
+		],
+		"šak": [
+			{
+				"form": "šagi",
 				"translation": "u.B."
 			}
 		],
@@ -26684,12 +28378,6 @@
 				"translation": "Wunsch"
 			}
 		],
-		"šauri": [
-			{
-				"form": "šauri",
-				"translation": "Waffe"
-			}
-		],
 		"šapui": [
 			{
 				"form": "šav+o+ʾe",
@@ -26706,6 +28394,18 @@
 			{
 				"form": "šauri",
 				"translation": "Waffe"
+			}
+		],
+		"šaḫapati": [
+			{
+				"form": "šaġabadi",
+				"translation": "uB."
+			}
+		],
+		"šaḫapat": [
+			{
+				"form": "šaġabadi",
+				"translation": "uB."
 			}
 		],
 		"šaḫari": [
@@ -26764,13 +28464,13 @@
 		],
 		"šituilia": [
 			{
-				"form": "šēd+oʾ+ilia",
+				"form": "šed+oʾ+ilia",
 				"translation": "fett_gemachte"
 			}
 		],
 		"šituʾili": [
 			{
-				"form": "šēd+oʾ+ilia",
+				"form": "šed+oʾ+ilia",
 				"translation": "fett_gemachte"
 			}
 		],
@@ -26778,12 +28478,6 @@
 			{
 				"form": "šer+ang+i",
 				"translation": "u.B."
-			}
-		],
-		"širammi": [
-			{
-				"form": "šerammi",
-				"translation": "Norden"
 			}
 		],
 		"šiḫa": [
@@ -26861,6 +28555,30 @@
 		"šiaiašš": [
 			{
 				"form": "šiaiašše",
+				"translation": "u.B."
+			}
+		],
+		"šiašiaša(-)api": [
+			{
+				"form": "šia+žia+žavi",
+				"translation": "u.B."
+			}
+		],
+		"šiašiašap": [
+			{
+				"form": "šia+žia+žavi",
+				"translation": "u.B."
+			}
+		],
+		"šiaši": [
+			{
+				"form": "šiaži",
+				"translation": "u.B."
+			}
+		],
+		"šiaš": [
+			{
+				"form": "šiaži",
 				"translation": "u.B."
 			}
 		],
@@ -26972,6 +28690,18 @@
 				"translation": "u.B."
 			}
 		],
+		"šiwuli": [
+			{
+				"form": "šiwuli",
+				"translation": "u.B."
+			}
+		],
+		"šiwul": [
+			{
+				"form": "šiwuli",
+				"translation": "u.B."
+			}
+		],
 		"šiw": [
 			{
 				"form": "šiwi",
@@ -27017,12 +28747,6 @@
 		"šištii": [
 			{
 				"form": "šišti",
-				"translation": "u.B."
-			}
-		],
-		"šukui": [
-			{
-				"form": "šukkue",
 				"translation": "u.B."
 			}
 		],
@@ -27116,21 +28840,23 @@
 				"translation": "u.B."
 			}
 		],
-		"šuwala": [
-			{
-				"form": "šowala",
-				"translation": "Wein"
-			}
-		],
-		"šuwal": [
-			{
-				"form": "šowala",
-				"translation": "Wein"
-			}
-		],
 		"šupala": [
 			{
-				"form": "šowala",
+				"form": "Šovala",
+				"translation": "DN"
+			},
+			{
+				"form": "šovala",
+				"translation": "Wein"
+			}
+		],
+		"šupal": [
+			{
+				"form": "Šovala",
+				"translation": "DN"
+			},
+			{
+				"form": "šovala",
 				"translation": "Wein"
 			}
 		],
@@ -27146,12 +28872,6 @@
 				"translation": "u.B."
 			}
 		],
-		"šuḫuri(-)": [
-			{
-				"form": "šoġori",
-				"translation": "Leben"
-			}
-		],
 		"šuḫari": [
 			{
 				"form": "šoġ+ar+i",
@@ -27161,18 +28881,6 @@
 		"šuḫar": [
 			{
 				"form": "šoġ+ar+i",
-				"translation": "u.B."
-			}
-		],
-		"šuwa": [
-			{
-				"form": "šowa",
-				"translation": "Tag"
-			}
-		],
-		"šupi": [
-			{
-				"form": "šubi",
 				"translation": "u.B."
 			}
 		],
@@ -27308,6 +29016,12 @@
 				"translation": "u.B."
 			}
 		],
+		"šuwa": [
+			{
+				"form": "šowa",
+				"translation": "Tag"
+			}
+		],
 		"šuwaruti": [
 			{
 				"form": "šuwarudi",
@@ -27336,18 +29050,6 @@
 			{
 				"form": "Ullu",
 				"translation": "PN"
-			}
-		],
-		"ulmi(-)": [
-			{
-				"form": "ulme",
-				"translation": "Skalvin; Dienerin"
-			}
-		],
-		"umpi(-)": [
-			{
-				"form": "umbe",
-				"translation": "u.B."
 			}
 		],
 		"umpiš": [
@@ -27404,6 +29106,18 @@
 				"translation": "u.B."
 			}
 		],
+		"urruki": [
+			{
+				"form": "urrugi",
+				"translation": "u.B."
+			}
+		],
+		"urruk": [
+			{
+				"form": "urrugi",
+				"translation": "u.B."
+			}
+		],
 		"utki": [
 			{
 				"form": "ut+ki",
@@ -27417,12 +29131,6 @@
 			}
 		],
 		"ušti": [
-			{
-				"form": "ušte",
-				"translation": "u.B."
-			}
-		],
-		"ušt": [
 			{
 				"form": "ušte",
 				"translation": "u.B."
@@ -27464,11 +29172,11 @@
 				"translation": "DN"
 			},
 			{
-				"form": "ḫurbi",
+				"form": "ḫorvi",
 				"translation": "u.B."
 			},
 			{
-				"form": "ḫōrvi",
+				"form": "ḫurbi",
 				"translation": "u.B."
 			}
 		],
@@ -27888,6 +29596,30 @@
 				"translation": "u.B."
 			}
 		],
+		"ḫalištarni": [
+			{
+				"form": "ḫalištar+ni",
+				"translation": "u.B"
+			}
+		],
+		"ḫalištarn": [
+			{
+				"form": "ḫalištar+ni",
+				"translation": "u.B"
+			}
+		],
+		"ḫallimki": [
+			{
+				"form": "ḫallimgi",
+				"translation": "u.B."
+			}
+		],
+		"ḫallimk": [
+			{
+				"form": "ḫallimgi",
+				"translation": "u.B."
+			}
+		],
 		"ḫalmink": [
 			{
 				"form": "ḫalmingi",
@@ -27932,7 +29664,7 @@
 		],
 		"ḫalsuḫl": [
 			{
-				"form": "ḫalz+ō+ġ+li",
+				"form": "ḫalz+o+ġ+li",
 				"translation": "Distriktverwalter"
 			}
 		],
@@ -28120,15 +29852,21 @@
 				"translation": "Fruchtbarkeit"
 			}
 		],
-		"ḫanumašši": [
+		"ḫanumansi": [
 			{
-				"form": "ḫan+o+m+a+šše",
+				"form": "ḫan+o+m+an+še",
 				"translation": "u.B."
 			}
 		],
-		"ḫanumašš": [
+		"ḫanumanš": [
 			{
-				"form": "ḫan+o+m+a+šše",
+				"form": "ḫan+o+m+an+še",
+				"translation": "u.B."
+			}
+		],
+		"ḫanumašši": [
+			{
+				"form": "ḫan+o+m+an+še",
 				"translation": "u.B."
 			}
 		],
@@ -28136,6 +29874,12 @@
 			{
 				"form": "ḫan+u+mb+a+sḫe",
 				"translation": "Fruchtbarkeit"
+			}
+		],
+		"ḫappištimun": [
+			{
+				"form": "ḫappištimuni",
+				"translation": "u.B."
 			}
 		],
 		"ḫapsuri": [
@@ -28246,6 +29990,18 @@
 				"translation": "DN"
 			}
 		],
+		"ḫarši": [
+			{
+				"form": "ḫarže",
+				"translation": "u.B."
+			}
+		],
+		"ḫarš": [
+			{
+				"form": "ḫarže",
+				"translation": "u.B."
+			}
+		],
 		"ḫassi": [
 			{
 				"form": "Ḫassi",
@@ -28291,12 +30047,6 @@
 			}
 		],
 		"ḫatti": [
-			{
-				"form": "Ḫatti",
-				"translation": "GN"
-			}
-		],
-		"ḫatt": [
 			{
 				"form": "Ḫatti",
 				"translation": "GN"
@@ -28468,12 +30218,6 @@
 				"translation": "Bogen?"
 			}
 		],
-		"ḫaššiat": [
-			{
-				"form": "ḫaššiadi",
-				"translation": "Bogen?"
-			}
-		],
 		"ḫašar": [
 			{
 				"form": "ḫaž+ar+i",
@@ -28504,6 +30248,18 @@
 				"translation": "u.B."
 			}
 		],
+		"ḫaši": [
+			{
+				"form": "ḫaži",
+				"translation": "u.B."
+			}
+		],
+		"ḫaš": [
+			{
+				"form": "ḫaži",
+				"translation": "u.B."
+			}
+		],
 		"ḫašianni": [
 			{
 				"form": "ḫažianni",
@@ -28513,12 +30269,6 @@
 		"ḫašiann": [
 			{
 				"form": "ḫažianni",
-				"translation": "u.B."
-			}
-		],
-		"ḫaš": [
-			{
-				"form": "ḫaži",
 				"translation": "u.B."
 			}
 		],
@@ -28643,19 +30393,19 @@
 		"ḫiparan": [
 			{
 				"form": "ḫeb+ar+ni",
-				"translation": "Anhänger?"
+				"translation": "Begleiter?"
 			}
 		],
 		"ḫiparn": [
 			{
 				"form": "ḫeb+ar+ni",
-				"translation": "Anhänger?"
+				"translation": "Begleiter?"
 			}
 		],
 		"ḫiparni": [
 			{
 				"form": "ḫeb+ar+ni",
-				"translation": "Anhänger?"
+				"translation": "Begleiter?"
 			}
 		],
 		"ḫipari": [
@@ -28670,9 +30420,33 @@
 				"translation": "u.B."
 			}
 		],
+		"ḫiparpi": [
+			{
+				"form": "ḫebarve",
+				"translation": "u.B."
+			}
+		],
+		"ḫiparp": [
+			{
+				"form": "ḫebarve",
+				"translation": "u.B."
+			}
+		],
 		"ḫipatti": [
 			{
 				"form": "Ḫebad",
+				"translation": "DN"
+			}
+		],
+		"ḫipulani": [
+			{
+				"form": "Ḫebulani",
+				"translation": "DN"
+			}
+		],
+		"ḫipulan": [
+			{
+				"form": "Ḫebulani",
 				"translation": "DN"
 			}
 		],
@@ -28772,13 +30546,17 @@
 				"translation": "Ruhm"
 			},
 			{
+				"form": "ḫil",
+				"translation": "u.B."
+			},
+			{
 				"form": "ḫili",
 				"translation": "u.B."
 			}
 		],
 		"ḫilup": [
 			{
-				"form": "ḫelōvi",
+				"form": "ḫelovi",
 				"translation": "Ruhm"
 			}
 		],
@@ -28786,6 +30564,10 @@
 			{
 				"form": "ḫemzi",
 				"translation": "Bindung?"
+			},
+			{
+				"form": "ḫimzi",
+				"translation": "u.B."
 			}
 		],
 		"ḫins": [
@@ -29056,18 +30838,6 @@
 				"translation": "u.B."
 			}
 		],
-		"ḫilammi": [
-			{
-				"form": "ḫilammi",
-				"translation": "u.B."
-			}
-		],
-		"ḫilamm": [
-			{
-				"form": "ḫilammi",
-				"translation": "u.B."
-			}
-		],
 		"ḫiliḫi": [
 			{
 				"form": "ḫil+i+ġe",
@@ -29146,13 +30916,13 @@
 		],
 		"ḫimsatḫuši": [
 			{
-				"form": "ḫimz+atḫ+ō+že",
+				"form": "ḫimz+atḫ+o+že",
 				"translation": "gegürtet"
 			}
 		],
 		"ḫimsatḫuš": [
 			{
-				"form": "ḫimz+atḫ+ō+že",
+				"form": "ḫimz+atḫ+o+že",
 				"translation": "gegürtet"
 			}
 		],
@@ -29172,6 +30942,12 @@
 			{
 				"form": "ḫemzi",
 				"translation": "Bindung?"
+			}
+		],
+		"ḫinnil": [
+			{
+				"form": "ḫinnili",
+				"translation": "u.B."
 			}
 		],
 		"ḫinnari": [
@@ -29242,13 +31018,13 @@
 		],
 		"ḫiriti": [
 			{
-				"form": "ḫir+īdi",
+				"form": "ḫir+idi",
 				"translation": "Baugrube?"
 			}
 		],
 		"ḫirit": [
 			{
-				"form": "ḫir+īdi",
+				"form": "ḫir+idi",
 				"translation": "Baugrube?"
 			}
 		],
@@ -29315,6 +31091,12 @@
 		"ḫišartuḫul": [
 			{
 				"form": "ḫiž+ar+d+o+ġ+o+li",
+				"translation": "u.B."
+			}
+		],
+		"ḫišint": [
+			{
+				"form": "ḫižindi",
 				"translation": "u.B."
 			}
 		],
@@ -29398,6 +31180,42 @@
 				"translation": "Räucherständer; Räucheraltar"
 			}
 		],
+		"ḫupuliašši": [
+			{
+				"form": "ḫub+ol+i+a+šše",
+				"translation": "u.B."
+			}
+		],
+		"ḫupuliašš": [
+			{
+				"form": "ḫub+ol+i+a+šše",
+				"translation": "u.B."
+			}
+		],
+		"ḫupurni": [
+			{
+				"form": "ḫubur+ni",
+				"translation": "u.B."
+			}
+		],
+		"ḫupurn": [
+			{
+				"form": "ḫubur+ni",
+				"translation": "u.B."
+			}
+		],
+		"ḫupuštukarra": [
+			{
+				"form": "Ḫubuštugarra",
+				"translation": "DN"
+			}
+		],
+		"ḫupuštukarr": [
+			{
+				"form": "Ḫubuštugarra",
+				"translation": "DN"
+			}
+		],
 		"ḫupuri": [
 			{
 				"form": "ḫovori",
@@ -29428,36 +31246,16 @@
 				"translation": "Gebet"
 			}
 		],
-		"ḫutillura": [
-			{
-				"form": "Ḫodellora",
-				"translation": "DN"
-			}
-		],
-		"ḫutillur": [
-			{
-				"form": "Ḫodellora",
-				"translation": "DN"
-			},
+		"ḫutilluri": [
 			{
 				"form": "Ḫodellori",
 				"translation": "DN"
 			}
 		],
-		"ḫutina": [
+		"ḫutillur": [
 			{
-				"form": "Ḫodena",
-				"translation": "DN, GN"
-			}
-		],
-		"ḫutin": [
-			{
-				"form": "Ḫodena",
-				"translation": "DN, GN"
-			},
-			{
-				"form": "Ḫodeni",
-				"translation": "DN, GN"
+				"form": "Ḫodellori",
+				"translation": "DN"
 			}
 		],
 		"ḫuti": [
@@ -29604,26 +31402,6 @@
 				"translation": "u.B."
 			}
 		],
-		"ḫumparši": [
-			{
-				"form": "ḫomb+ar+ži",
-				"translation": "u.B."
-			},
-			{
-				"form": "ḫomv+ar+ži",
-				"translation": "u.B."
-			}
-		],
-		"ḫumparš": [
-			{
-				"form": "ḫomb+ar+ži",
-				"translation": "u.B."
-			},
-			{
-				"form": "ḫomv+ar+ži",
-				"translation": "u.B."
-			}
-		],
 		"ḫumni": [
 			{
 				"form": "ḫomni",
@@ -29681,6 +31459,18 @@
 			},
 			{
 				"form": "ḫupši",
+				"translation": "u.B."
+			}
+		],
+		"ḫurani": [
+			{
+				"form": "ḫurani",
+				"translation": "u.B."
+			}
+		],
+		"ḫuran": [
+			{
+				"form": "ḫurani",
 				"translation": "u.B."
 			}
 		],
@@ -29748,6 +31538,12 @@
 				"translation": "u.B."
 			}
 		],
+		"ḫurumun": [
+			{
+				"form": "ḫorum+ni",
+				"translation": "u.B."
+			}
+		],
 		"ḫurunn": [
 			{
 				"form": "ḫor+o+nni",
@@ -29758,6 +31554,18 @@
 			{
 				"form": "ḫoruni",
 				"translation": "u.B."
+			}
+		],
+		"ḫuruppi": [
+			{
+				"form": "ḫuruffe",
+				"translation": "Rhyton"
+			}
+		],
+		"ḫurupp": [
+			{
+				"form": "ḫuruffe",
+				"translation": "Rhyton"
 			}
 		],
 		"ḫurušši": [
@@ -29954,6 +31762,18 @@
 				"translation": "u.B."
 			}
 		],
+		"ḫapapuli": [
+			{
+				"form": "ḫababoli",
+				"translation": "u.B."
+			}
+		],
+		"ḫapapul": [
+			{
+				"form": "ḫababoli",
+				"translation": "u.B."
+			}
+		],
 		"ḫaiši": [
 			{
 				"form": "ḫa+i+že",
@@ -29987,18 +31807,6 @@
 		"ḫaraḫ": [
 			{
 				"form": "ḫar+a+ġe",
-				"translation": "u.B."
-			}
-		],
-		"ḫarunni": [
-			{
-				"form": "ḫar+o+nni",
-				"translation": "u.B."
-			}
-		],
-		"ḫarunn": [
-			{
-				"form": "ḫar+o+nni",
 				"translation": "u.B."
 			}
 		],
@@ -30062,6 +31870,12 @@
 				"translation": "u.B."
 			}
 		],
+		"ḫaššari": [
+			{
+				"form": "ḫaž+ar+i",
+				"translation": "Öl"
+			}
+		],
 		"ḫašši": [
 			{
 				"form": "ḫašši",
@@ -30098,13 +31912,13 @@
 				"translation": "u.B."
 			}
 		],
-		"ḫaši": [
+		"ḫašiat": [
 			{
-				"form": "ḫaži",
-				"translation": "u.B."
+				"form": "ḫažiadi",
+				"translation": "Bogen?"
 			}
 		],
-		"ḫašiat": [
+		"ḫašiati": [
 			{
 				"form": "ḫažiadi",
 				"translation": "Bogen?"
@@ -30380,18 +32194,6 @@
 				"translation": "u.B."
 			}
 		],
-		"ḫutilluri": [
-			{
-				"form": "Ḫodellori",
-				"translation": "DN"
-			}
-		],
-		"ḫutini": [
-			{
-				"form": "Ḫodeni",
-				"translation": "DN, GN"
-			}
-		],
 		"tuḫuli": [
 			{
 				"form": "toġuli",
@@ -30588,6 +32390,18 @@
 				"translation": "Lapislazuli"
 			}
 		],
+		"ḫumparši": [
+			{
+				"form": "ḫomb+ar+ži",
+				"translation": "u.B."
+			}
+		],
+		"ḫumparš": [
+			{
+				"form": "ḫomb+ar+ži",
+				"translation": "u.B."
+			}
+		],
 		"ḫumm": [
 			{
 				"form": "ḫommi",
@@ -30770,18 +32584,6 @@
 				"translation": "u.B."
 			}
 		],
-		"ḫuruppi": [
-			{
-				"form": "ḫuruffe",
-				"translation": "Rhyton"
-			}
-		],
-		"ḫurupp": [
-			{
-				"form": "ḫuruffe",
-				"translation": "Rhyton"
-			}
-		],
 		"ḫuruwat": [
 			{
 				"form": "ḫor+o+vade",
@@ -30796,7 +32598,7 @@
 		],
 		"ḫurpi": [
 			{
-				"form": "ḫōrvi",
+				"form": "ḫorvi",
 				"translation": "u.B."
 			}
 		],
@@ -30902,7 +32704,7 @@
 				"translation": "u.B."
 			},
 			{
-				"form": "ḫūži",
+				"form": "ḫuži",
 				"translation": "u.B."
 			}
 		],
@@ -30944,6 +32746,12 @@
 		]
 	},
 	"unclear": {
+		"KI.4": [
+			{
+				"form": "KI.4",
+				"translation": "dito"
+			}
+		],
 		"KI.MIN": [
 			{
 				"form": "KI.MIN",
@@ -30968,21 +32776,15 @@
 				"translation": "u.B."
 			}
 		],
-		"ašḫinpalla": [
-			{
-				"form": "ašḫ+inballa",
-				"translation": "opfern"
-			}
-		],
 		"ašria": [
 			{
 				"form": "ažrea",
 				"translation": "u.B."
 			}
 		],
-		"ilul": [
+		"ia": [
 			{
-				"form": "el+ol",
+				"form": "ea",
 				"translation": "u.B."
 			}
 		],
@@ -31001,6 +32803,12 @@
 		"itipaškiš": [
 			{
 				"form": "idevaškež",
+				"translation": "u.B."
+			}
+		],
+		"katiapa": [
+			{
+				"form": "kadiava",
 				"translation": "u.B."
 			}
 		],
@@ -31034,12 +32842,6 @@
 				"translation": "u.B."
 			}
 		],
-		"pirš": [
-			{
-				"form": "pirž",
-				"translation": "u.B."
-			}
-		],
 		"piršuniana": [
 			{
 				"form": "piržuniana",
@@ -31052,21 +32854,9 @@
 				"translation": "u.B."
 			}
 		],
-		"suss": [
-			{
-				"form": "suss",
-				"translation": "u.B."
-			}
-		],
 		"takmiašun": [
 			{
 				"form": "tagmiažun",
-				"translation": "u.B."
-			}
-		],
-		"tipa": [
-			{
-				"form": "tiba",
 				"translation": "u.B."
 			}
 		],
@@ -31162,12 +32952,6 @@
 				"translation": "u.B."
 			}
 		],
-		"širš": [
-			{
-				"form": "šerž",
-				"translation": "u.B."
-			}
-		],
 		"šuwanilam": [
 			{
 				"form": "šuwanilam",
@@ -31192,9 +32976,21 @@
 				"translation": "u.B."
 			}
 		],
+		"šaḫur": [
+			{
+				"form": "šaġur",
+				"translation": "u.B."
+			}
+		],
 		"ḫapištamuna": [
 			{
 				"form": "ḫabištamuna",
+				"translation": "u.B."
+			}
+		],
+		"ḫapištamun": [
+			{
+				"form": "ḫabištamuni",
 				"translation": "u.B."
 			}
 		],
@@ -31218,42 +33014,22 @@
 		]
 	},
 	"verb": {
+		" (-)lapišk": [
+			{
+				"form": "lab+e+šk",
+				"translation": "u.B."
+			}
+		],
+		" (-)ušš": [
+			{
+				"form": "ošš",
+				"translation": "gehen"
+			}
+		],
 		"(-)paaš": [
 			{
 				"form": "faž",
 				"translation": "eintreten; eintreten lassen"
-			}
-		],
-		"paḫ": [
-			{
-				"form": "faġ",
-				"translation": "u.B."
-			},
-			{
-				"form": "faġ",
-				"translation": "zerstören"
-			},
-			{
-				"form": "pa",
-				"translation": "bauen"
-			},
-			{
-				"form": "paġ",
-				"translation": "u.B."
-			},
-			{
-				"form": "paġ",
-				"translation": "zerstören"
-			},
-			{
-				"form": "paʾ",
-				"translation": "bauen"
-			}
-		],
-		"itk": [
-			{
-				"form": "itk",
-				"translation": "reinigen"
 			}
 		],
 		"AḪḫ": [
@@ -31382,6 +33158,12 @@
 				"translation": "u.B."
 			}
 		],
+		"akap": [
+			{
+				"form": "agab",
+				"translation": "u.B."
+			}
+		],
 		"akk": [
 			{
 				"form": "akk",
@@ -31484,6 +33266,12 @@
 				"translation": "verbrennen"
 			}
 		],
+		"ammatt": [
+			{
+				"form": "ammatt",
+				"translation": "u.B."
+			}
+		],
 		"amm": [
 			{
 				"form": "amm",
@@ -31503,6 +33291,10 @@
 		"an": [
 			{
 				"form": "an",
+				"translation": "erfreuen; sich freuen"
+			},
+			{
+				"form": "an",
 				"translation": "sich freuen; erfreuen"
 			},
 			{
@@ -31511,6 +33303,14 @@
 			}
 		],
 		"anan": [
+			{
+				"form": "an+an",
+				"translation": "erfreuen; freuen"
+			},
+			{
+				"form": "an+an",
+				"translation": "freuen"
+			},
 			{
 				"form": "an+an",
 				"translation": "freuen; erfreuen"
@@ -31651,6 +33451,12 @@
 			},
 			{
 				"form": "až",
+				"translation": "u.B."
+			}
+		],
+		"ašarp": [
+			{
+				"form": "až+ar+b",
 				"translation": "u.B."
 			}
 		],
@@ -31930,6 +33736,32 @@
 				"translation": "u.B."
 			}
 		],
+		"paḫ": [
+			{
+				"form": "faġ",
+				"translation": "u.B."
+			},
+			{
+				"form": "faġ",
+				"translation": "zerstören"
+			},
+			{
+				"form": "pa",
+				"translation": "bauen"
+			},
+			{
+				"form": "paġ",
+				"translation": "u.B."
+			},
+			{
+				"form": "paġ",
+				"translation": "zerstören"
+			},
+			{
+				"form": "paʾ",
+				"translation": "bauen"
+			}
+		],
 		"pašt": [
 			{
 				"form": "fašt",
@@ -31975,6 +33807,10 @@
 		"pil": [
 			{
 				"form": "fel",
+				"translation": "u.B."
+			},
+			{
+				"form": "pil",
 				"translation": "u.B."
 			}
 		],
@@ -32082,6 +33918,12 @@
 				"translation": "u.B."
 			}
 		],
+		"pisir": [
+			{
+				"form": "fizer",
+				"translation": "u.B."
+			}
+		],
 		"pukl": [
 			{
 				"form": "fogl",
@@ -32112,7 +33954,7 @@
 				"translation": "sehen"
 			},
 			{
-				"form": "fūr",
+				"form": "fur",
 				"translation": "sehen?"
 			}
 		],
@@ -32191,6 +34033,12 @@
 			},
 			{
 				"form": "ibr",
+				"translation": "u.B."
+			}
+		],
+		"ilišk": [
+			{
+				"form": "il+išk",
 				"translation": "u.B."
 			}
 		],
@@ -32284,10 +34132,22 @@
 				"translation": "u.B."
 			}
 		],
+		"issummi": [
+			{
+				"form": "Issumme",
+				"translation": "DN"
+			}
+		],
 		"iss": [
 			{
 				"form": "iss",
 				"translation": "u.B."
+			}
+		],
+		"itk": [
+			{
+				"form": "itk",
+				"translation": "reinigen"
 			}
 		],
 		"itt": [
@@ -32326,6 +34186,12 @@
 			{
 				"form": "išk",
 				"translation": "u.B."
+			}
+		],
+		"išpanti": [
+			{
+				"form": "išpandi",
+				"translation": "Köcher"
 			}
 		],
 		"išt": [
@@ -32409,6 +34275,12 @@
 		"kamp": [
 			{
 				"form": "kamv",
+				"translation": "u.B."
+			}
+		],
+		"kankat": [
+			{
+				"form": "kangad",
 				"translation": "u.B."
 			}
 		],
@@ -32674,6 +34546,12 @@
 				"translation": "u.B."
 			}
 		],
+		"kipš": [
+			{
+				"form": "kipš",
+				"translation": "u.B."
+			}
+		],
 		"kir": [
 			{
 				"form": "ker",
@@ -32844,6 +34722,10 @@
 		],
 		"kun": [
 			{
+				"form": "kon",
+				"translation": "u.B."
+			},
+			{
 				"form": "kun",
 				"translation": "u.B."
 			}
@@ -32866,6 +34748,12 @@
 			{
 				"form": "kur",
 				"translation": "u.B."
+			}
+		],
+		"kurpiši": [
+			{
+				"form": "kurbiže",
+				"translation": "Schuppenpanzer?"
 			}
 		],
 		"kutkut": [
@@ -32916,6 +34804,18 @@
 				"translation": "u.B."
 			}
 		],
+		"kiluliašši": [
+			{
+				"form": "kel+ol+i+a+šše",
+				"translation": "Wohlmachender"
+			}
+		],
+		"kipan": [
+			{
+				"form": "kev+an",
+				"translation": "schicken"
+			}
+		],
 		"kulikk": [
 			{
 				"form": "kolekki",
@@ -32932,6 +34832,12 @@
 			{
 				"form": "kug",
 				"translation": "u.B."
+			}
+		],
+		"lipparuma": [
+			{
+				"form": "Lipparuma",
+				"translation": "DN"
 			}
 		],
 		"matl": [
@@ -33016,6 +34922,18 @@
 				"translation": "u.B."
 			}
 		],
+		"mašk": [
+			{
+				"form": "mašk",
+				"translation": "u.B."
+			}
+		],
+		"mašš": [
+			{
+				"form": "mašš",
+				"translation": "u.B."
+			}
+		],
 		"maš": [
 			{
 				"form": "maž",
@@ -33026,6 +34944,16 @@
 			{
 				"form": "mel+aḫḫ",
 				"translation": "vertreiben"
+			}
+		],
+		"mirš": [
+			{
+				"form": "merž",
+				"translation": "u.B."
+			},
+			{
+				"form": "mirž",
+				"translation": "u.B."
 			}
 		],
 		"miḫ": [
@@ -33066,16 +34994,16 @@
 				"translation": "u.B."
 			}
 		],
-		"mirš": [
-			{
-				"form": "mirž",
-				"translation": "u.B."
-			}
-		],
 		"mitk": [
 			{
 				"form": "mitk",
 				"translation": "u.B."
+			}
+		],
+		"mukišanu": [
+			{
+				"form": "Mugižanu",
+				"translation": "DN"
 			}
 		],
 		"mul": [
@@ -33174,6 +35102,12 @@
 				"translation": "u.B."
 			}
 		],
+		"miš": [
+			{
+				"form": "mež",
+				"translation": "u.B."
+			}
+		],
 		"mut": [
 			{
 				"form": "mod",
@@ -33245,6 +35179,10 @@
 			},
 			{
 				"form": "naḫḫ",
+				"translation": "einsetzen; sich setzen; sitzen"
+			},
+			{
+				"form": "naḫḫ",
 				"translation": "sich setzen; sitzen; einsetzen"
 			}
 		],
@@ -33294,6 +35232,12 @@
 				"translation": "sich setzen; sitzen; einsetzen"
 			}
 		],
+		"naḫḫiti": [
+			{
+				"form": "naḫḫidi",
+				"translation": "Sitz"
+			}
+		],
 		"nilḫ": [
 			{
 				"form": "nelġ",
@@ -33311,6 +35255,12 @@
 			},
 			{
 				"form": "nir",
+				"translation": "u.B."
+			}
+		],
+		"niš": [
+			{
+				"form": "než",
 				"translation": "u.B."
 			}
 		],
@@ -33428,15 +35378,19 @@
 				"translation": "u.B."
 			}
 		],
-		"num": [
+		"nur": [
 			{
-				"form": "num",
+				"form": "nor",
+				"translation": "u.B."
+			},
+			{
+				"form": "nur",
 				"translation": "u.B."
 			}
 		],
-		"nur": [
+		"num": [
 			{
-				"form": "nur",
+				"form": "num",
 				"translation": "u.B."
 			}
 		],
@@ -33464,6 +35418,12 @@
 				"translation": "u.B."
 			}
 		],
+		"parimašši": [
+			{
+				"form": "parima+šše",
+				"translation": "u.B."
+			}
+		],
 		"parm": [
 			{
 				"form": "parm",
@@ -33474,6 +35434,12 @@
 			{
 				"form": "parn",
 				"translation": "reinigen?"
+			}
+		],
+		"parḫ": [
+			{
+				"form": "parġ",
+				"translation": "u.B."
 			}
 		],
 		"pass": [
@@ -33491,6 +35457,18 @@
 		"patt": [
 			{
 				"form": "patt",
+				"translation": "u.B."
+			}
+		],
+		"pattaraši": [
+			{
+				"form": "mattara+že",
+				"translation": "u.B."
+			}
+		],
+		"pasiapani": [
+			{
+				"form": "paziabani",
 				"translation": "u.B."
 			}
 		],
@@ -33666,6 +35644,12 @@
 			{
 				"form": "puz+iġ",
 				"translation": "eintauchen"
+			}
+		],
+		"sapimuwamu": [
+			{
+				"form": "sabimuwamu",
+				"translation": "u.B."
 			}
 		],
 		"sapl": [
@@ -34006,12 +35990,6 @@
 				"translation": "groß werden"
 			}
 		],
-		"tam": [
-			{
-				"form": "tam",
-				"translation": "u.B."
-			}
-		],
 		"tamp": [
 			{
 				"form": "tamb",
@@ -34292,6 +36270,12 @@
 				"translation": "u.B."
 			}
 		],
+		"tiapinti": [
+			{
+				"form": "Tiabindi",
+				"translation": "DN"
+			}
+		],
 		"tit": [
 			{
 				"form": "tid",
@@ -34412,8 +36396,16 @@
 		],
 		"turp": [
 			{
+				"form": "torb",
+				"translation": "feindlich sein"
+			},
+			{
 				"form": "torv",
 				"translation": "feindlich sein?"
+			},
+			{
+				"form": "turb",
+				"translation": "feindlich sein"
 			}
 		],
 		"tur": [
@@ -34474,6 +36466,12 @@
 				"translation": "u.B."
 			}
 		],
+		"tam": [
+			{
+				"form": "tam",
+				"translation": "u.B."
+			}
+		],
 		"tann": [
 			{
 				"form": "tann",
@@ -34500,6 +36498,12 @@
 			{
 				"form": "te",
 				"translation": "sprechen"
+			}
+		],
+		"tik": [
+			{
+				"form": "teg",
+				"translation": "u.B."
 			}
 		],
 		"titi": [
@@ -34676,6 +36680,10 @@
 				"translation": "u.B."
 			},
 			{
+				"form": "omb",
+				"translation": "u.B."
+			},
+			{
 				"form": "tupp",
 				"translation": "bleiben; versammeln"
 			},
@@ -34702,6 +36710,12 @@
 			{
 				"form": "un",
 				"translation": "kommen; bringen"
+			}
+		],
+		"unturumman": [
+			{
+				"form": "Undurumman",
+				"translation": "DN"
 			}
 		],
 		"upp": [
@@ -34781,6 +36795,12 @@
 			},
 			{
 				"form": "už",
+				"translation": "u.B."
+			}
+		],
+		"ušuntanni": [
+			{
+				"form": "užund+anni",
 				"translation": "u.B."
 			}
 		],
@@ -34886,6 +36906,12 @@
 				"translation": "u.B."
 			}
 		],
+		"ulš": [
+			{
+				"form": "olž",
+				"translation": "u.B."
+			}
+		],
 		"unt": [
 			{
 				"form": "ond",
@@ -34984,6 +37010,12 @@
 				"translation": "u.B."
 			}
 		],
+		"šarianni": [
+			{
+				"form": "šarianni",
+				"translation": "Panzer"
+			}
+		],
 		"šarr": [
 			{
 				"form": "šarr",
@@ -35058,6 +37090,16 @@
 				"translation": "u.B."
 			}
 		],
+		"šim": [
+			{
+				"form": "šem",
+				"translation": "u.B."
+			},
+			{
+				"form": "šim",
+				"translation": "u.B."
+			}
+		],
 		"šinamḫ": [
 			{
 				"form": "šen+am+ġ",
@@ -35116,9 +37158,25 @@
 				"translation": "u.B."
 			}
 		],
+		"širt": [
+			{
+				"form": "šerd",
+				"translation": "u.B."
+			},
+			{
+				"form": "šird",
+				"translation": "u.B."
+			}
+		],
 		"širn": [
 			{
 				"form": "širn",
+				"translation": "u.B."
+			}
+		],
+		"širš": [
+			{
+				"form": "šerž",
 				"translation": "u.B."
 			}
 		],
@@ -35276,12 +37334,6 @@
 				"translation": "erzählen"
 			}
 		],
-		"širt": [
-			{
-				"form": "šird",
-				"translation": "u.B."
-			}
-		],
 		"šiuiš": [
 			{
 				"form": "šioež",
@@ -35299,6 +37351,12 @@
 			},
 			{
 				"form": "šiw",
+				"translation": "u.B."
+			}
+		],
+		"šiwuḫpanani": [
+			{
+				"form": "šiuḫpanani",
 				"translation": "u.B."
 			}
 		],
@@ -35328,6 +37386,12 @@
 				"translation": "eins sein"
 			}
 		],
+		"šukututi": [
+			{
+				"form": "šugududi",
+				"translation": "Epithet von Ḫebat"
+			}
+		],
 		"šukart": [
 			{
 				"form": "šug+ard",
@@ -35342,6 +37406,12 @@
 			{
 				"form": "šukk",
 				"translation": "u.B."
+			}
+		],
+		"šukkalli": [
+			{
+				"form": "šukkalli",
+				"translation": "Wesir"
 			}
 		],
 		"šukkutt": [
@@ -35422,6 +37492,26 @@
 				"translation": "u.B."
 			}
 		],
+		"šur": [
+			{
+				"form": "šor",
+				"translation": "u.B."
+			},
+			{
+				"form": "šur",
+				"translation": "abstechen"
+			},
+			{
+				"form": "šur",
+				"translation": "u.B."
+			}
+		],
+		"šutti(-)šum": [
+			{
+				"form": "šum",
+				"translation": "u.B."
+			}
+		],
 		"šuw": [
 			{
 				"form": "šu",
@@ -35461,6 +37551,12 @@
 			},
 			{
 				"form": "šuʾ",
+				"translation": "u.B."
+			}
+		],
+		"šuḫanti": [
+			{
+				"form": "šuġandi",
 				"translation": "u.B."
 			}
 		],
@@ -35552,12 +37648,6 @@
 				"translation": "u.B."
 			}
 		],
-		"šim": [
-			{
-				"form": "šim",
-				"translation": "u.B."
-			}
-		],
 		"šut": [
 			{
 				"form": "šod",
@@ -35573,20 +37663,6 @@
 		"šun": [
 			{
 				"form": "šon",
-				"translation": "u.B."
-			}
-		],
-		"šur": [
-			{
-				"form": "šor",
-				"translation": "u.B."
-			},
-			{
-				"form": "šur",
-				"translation": "abstechen"
-			},
-			{
-				"form": "šur",
 				"translation": "u.B."
 			}
 		],
@@ -35708,7 +37784,7 @@
 				"translation": "u.B."
 			},
 			{
-				"form": "ḫāl",
+				"form": "ḫal",
 				"translation": "wegtragen"
 			}
 		],
@@ -35847,6 +37923,10 @@
 		"ḫip": [
 			{
 				"form": "ḫeb",
+				"translation": "u.B."
+			},
+			{
+				"form": "ḫib",
 				"translation": "u.B."
 			},
 			{
@@ -35993,6 +38073,12 @@
 		"ḫirukk": [
 			{
 				"form": "ḫir+ukk",
+				"translation": "u.B."
+			}
+		],
+		"ḫišint": [
+			{
+				"form": "ḫiž+ind",
 				"translation": "u.B."
 			}
 		],
@@ -36183,17 +38269,23 @@
 			},
 			{
 				"form": "ḫuž",
-				"translation": "u.B."
+				"translation": "binden?"
 			},
 			{
-				"form": "ḫūž",
-				"translation": "binden?"
+				"form": "ḫuž",
+				"translation": "u.B."
 			}
 		],
 		"ḫuši": [
 			{
 				"form": "ḫož",
 				"translation": "binden?"
+			}
+		],
+		"ḫapap": [
+			{
+				"form": "ḫabab",
+				"translation": "u.B."
 			}
 		],
 		"ḫatiš": [

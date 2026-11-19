@@ -14,6 +14,7 @@ ADJ	an	-a=n	ESS=3SG.ABS
 ADJ	ani	-i-ane	3POSS.SG-ABL/INS
 ADJ	ap	-a=v	ESS=2PL.ABS
 ADJ	atta	-a=tta	ESS=1SG.ABS
+ADJ	ḫi	-ġe	ADJ.ABS
 ADJ	i	-ie	3POSS.SG
 ADJ	i	-ie	3POSS.SG.ABS
 ADJ	i	-i-e	3POSS.SG-DIR/LOC
@@ -32,10 +33,9 @@ ADJ	našuš	-na-až-ož	RELAT.PL-PL-ERG
 ADJ	nia	-ne-va	RELAT.SG-DAT
 ADJ	niima	-ne-e=ma	RELAT.SG-DIR/LOC=CON
 ADJ	nii	-ne-e	RELAT.SG-DIR/LOC
-ADJ	nii	-ne-ē	RELAT.SG-DIR/LOC
 ADJ	niiš	-ne-ž	RELAT.SG-ERG
 ADJ	nil	-ne=l	ABL/INS=3PL.ABS
-ADJ	nima	-ne-ē=ma	RELAT.SG-DIR/LOC=CON
+ADJ	nima	-ne-e=ma	RELAT.SG-DIR/LOC=CON
 ADJ	ni	-ne	ABL/INS
 ADJ	ni	-ne-e	RELAT.SG-DIR/LOC
 ADJ	ninna	-ne-nna	RELAT.SG-EQU2
@@ -73,6 +73,7 @@ ADV
 ADV			.ABS
 ADV	ai	-ai	INS
 ADV	amma	-a=mma	ESS=CON
+ADV	la	=lla	=3PL.ABS
 ADV	lan	=l=an	=3PL.ABS=CON
 ADV	l	=l	=3PL.ABS
 ADV	lla	=lla	=3PL.ABS
@@ -128,15 +129,17 @@ CONJ	ttanan	=tta=nan	=1SG.ABS=CON
 CONJ	tta	=tta	=1SG.ABS
 INTJ			
 INTJ	l	=l	=3PL.ABS
+NF	iša(-)amummi	-iž-am-umme	iž-FACT-INF.ABS
+NF	ummilla	-umme-i=lla	INF-3POSS.SG.ABS=3PL.ABS
+NF	ummilla	-umme=lla	INF.ABS=3PL.ABS
 noun			
 noun	a	-a	ESS
 noun	a	-a	INT
 noun	aan	-a=an	ESS=CON
 noun			.ABS
-noun	(-)		.ABS
 noun	a	-i-a	3POSS.SG-ESS
 noun	ai	-ae	INS
-noun	ai	-āi	INS
+noun	ai	-ai	INS
 noun	ai	-i-ae	3POSS.SG-INS
 noun	ail	-ae=l	INS=3PL.ABS
 noun	ailan	-ae=l=an	INS=3PL.ABS=CON
@@ -165,6 +168,7 @@ noun	am	-i-a=m	3POSS.SG-ESS=CON
 noun	amma	-a=mma	ESS=2SG.ABS
 noun	amma	-a=mma	ESS=CON
 noun	amma	-i-a=mma	3POSS.SG-ESS=2SG.ABS
+noun	ammintuš	-amm-ind-o-ež	FACT-PL.A-PAT-OPT
 noun	an	-a=an	ESS=CON
 noun	an	=an	.ABS=CON
 noun	anan	-a=n=an	ESS=3SG.ABS=CON
@@ -183,6 +187,7 @@ noun	ap	-a=v	ESS=2PL.ABS
 noun	ap	-i-a=m	3POSS.SG-ESS=CON
 noun	ap	-i-a=v	3POSS.SG-ESS=2PL.ABS
 noun	appa	-a=ffa	ESS=2PL.ABS
+noun	aša(-)api	-i-až-a	3POSS-PL-DAT/ESS
 noun	aša	-i-až-a	3POSS-PL-DAT/ESS
 noun	aša	-i-až-a	3POSS.SG-PL-DAT/ESS
 noun	ašal	-i-až-a=l	3POSS-PL-DAT/ESS=3PL.ABS
@@ -196,6 +201,8 @@ noun	ašl	-až=l	ERG=3PL.ABS
 noun	ašnna	-až=nna	ERG=3SG.ABS
 noun	ašpinii	-až-ve-ne-e	PL-GEN-RELAT.SG-DIR/LOC
 noun	ašta	-i-až-da	3POSS-PL-DIR
+noun	aštan	-i-aš-tan	3POSS-PL-ABL
+noun	aštan	-i-aš-ta=n	3POSS-PL-DIR=3SG.ABS
 noun	at	-a=d	ESS=1SG.ABS
 noun	atan	-a=d=an	ESS=1SG.ABS=CON
 noun	atil	-a=dil	ESS=1PL.ABS
@@ -205,9 +212,7 @@ noun	atta	-i-a=tta	3POSS.SG-ESS=1SG.ABS
 noun	atta	-ie=tta	3POSS.SG=1SG.ABS
 noun	attama	-a=tta=ma	ESS=1SG.ABS=CON
 noun	attam	-a=tta=m	ESS=1SG.ABS=CON
-noun	awšši	-aw-šše	1A.SG-NMLZ.ABS
 noun	(-)ḫatultašši		.ABS
-noun	(-)ḫi		.ABS
 noun	ḫi	-ġe	ADJ.ABS
 noun	ḫina	-ġe-na	ADJ-RELAT.PL.ABS
 noun	ḫinama	-ġe-na=ma	ADJ-RELAT.PL.ABS=CON
@@ -216,6 +221,7 @@ noun	ḫinaš	-ġe-ne-ž	ADJ-RELAT.SG-ERG
 noun	ḫinipina	-ġe-ne-ve-na	ADJ-RELAT.SG-GEN-RELAT.PL.ABS
 noun	ḫipi	-ġe-ve	ADJ-GEN
 noun	(-)ḫuštal		.ABS
+noun	iaan	-i-a=an	3POSS.SG-ESS=CON
 noun	i	-ae	INS
 noun	ia	-i-a	3POSS.SG-ESS
 noun	ian	-i-a=an	3POSS.SG-ESS=CON
@@ -233,7 +239,6 @@ noun	iia	-ie-a	3POSS.SG-ESS
 noun	i	-ie	3POSS.SG
 noun	i	-ie	3POSS.SG.ABS
 noun	i	-i-e	3POSS.SG-DIR/LOC
-noun	i	-ī-e	3POSS.SG-DIR/LOC
 noun	ii	-ie	3POSS.SG.ABS
 noun	ii	-i-e	3POSS.SG-DIR/LOC
 noun	iimma	-ie=mma	3POSS.SG.ABS=2SG.ABS
@@ -272,16 +277,17 @@ noun	ippian	-iffe-a=n	1POSS.SG-ESS=3SG.ABS
 noun	ippi	-iffe	1POSS.SG.ABS
 noun	ippil	-iffe=l	1POSS.SG.ABS=3PL.ABS
 noun	ippupi	-iffu-ve	1POSS.SG-GEN
-noun	ippupima	-iffu-ve=ma	1POSS.SG-GEN=CON
 noun	ippuš	-iffu-ž	1POSS.SG-ERG
-noun	ippuwi	-iffu-we	1POSS.SG-GEN
 noun	iš	-ie-ž	3POSS.SG-ERG
 noun	iš	-i-ž	3POSS.SG-ERG
+noun	i(-)šumuin	-iž-om-o-en	iž-om-PAT-3JUSS
+noun	itaan	-i-da=an	3POSS.SG-DIR=3SG.ABS
 noun	itaan	-i-da=an	3POSS.SG-DIR=CON
 noun	ita	-i-da	3POSS.SG-DIR
 noun	itama	-i-da=ma	3POSS.SG-DIR=CON
 noun	itan	-i-dan	3POSS.SG-ABL
 noun	itan	-i-da=n	3POSS.SG-DIR=3SG.ABS
+noun	-ka		.ABS
 noun	(-)kuninaša		.ABS
 noun	lilla	-ne-e=lla	RELAT.SG-DIR/LOC=3PL.ABS
 noun	lilla	-ne=lla	ABL/INS=3PL.ABS
@@ -308,7 +314,6 @@ noun	naašama	-na-až-a=ma	RELAT.PL-PL-DAT/ESS=CON
 noun	naašam	-na-až-a=m	RELAT.PL-PL-DAT/ESS=2SG.ABS
 noun	naašam	-na-až-a=m	RELAT.PL-PL-DAT/ESS=CON
 noun	naaša	-na-až-a	RELAT.PL-PL-DAT/ESS
-noun	naaša	-na-āž-a	RELAT.PL-PL-DAT/ESS
 noun	naašanilla	-na-až-ane=lla	RELAT.PL-PL-ABL/INS=3PL.ABS
 noun	naašani	-na-až-ane	RELAT.PL-PL-ABL/INS
 noun	naašan	-na-až-a=n	RELAT.PL-PL-DAT/ESS=3SG.ABS
@@ -330,19 +335,22 @@ noun	naašpina	-na-až-ve-na	RELAT.PL-PL-GEN-RELAT.PL.ABS
 noun	naašpiniil	-na-až-ve-ne-e=l	RELAT.PL-PL-GEN-RELAT.SG-DIR/LOC=3PL.ABS
 noun	naašpini	-na-až-ve-ne	RELAT.PL-PL-GEN-ABL/INS
 noun	naašpinipi	-na-až-ve-ne-ve	RELAT.PL-PL-GEN-RELAT.SG-GEN
-noun	naašpinipš	-na-až-ve-ne-v-ž	RELAT.PL-PL-GEN-RELAT.SG-2POSS.SG-ERG
 noun	naašpiniš	-na-až-ve-ne-ž	RELAT.PL-PL-GEN-RELAT.SG-ERG
 noun	naašpinita	-na-až-ve-ne-da	RELAT.PL-PL-GEN-RELAT.SG-DIR
+noun	naašpipš	-na-až-ve-v-ž	RELAT.PL-PL-GEN-2POSS.SG-ERG
+noun	naaštaan	-na-aš-ta=an	RELAT.PL-PL-DIR=CON
 noun	naaštal	-na-až-da=l	RELAT.PL-PL-DIR=3PL.ABS
 noun	naašta	-na-aš-da	RELAT.PL-PL-DIR
 noun	naašta	-na-až-da	RELAT.PL-PL-DIR
+noun	naaštan	-na-aš-tan	RELAT.PL-PL-ABL
+noun	naaštan	-na-aš-ta=n	RELAT.PL-PL-DIR=3SG.ABS
 noun	naašunna	-na-až-o-nna	RELAT.PL-PL-EPNTH-EQU2
 noun	naašura	-na-až-ora	RELAT.PL-PL-COM
 noun	naašušl	-na-až-ož=l	RELAT.PL-PL-ERG=3PL.ABS
 noun	naašuš	-na-až-ož	RELAT.PL-PL-ERG
 noun	naašušnna	-na-až-ož=nna	RELAT.PL-PL-ERG=3SG.ABS
 noun	naašušt	-na-až-ož=d	RELAT.PL-PL-ERG=1SG.ABS
-noun	nai	-ne-āi	RELAT.SG-INS
+noun	nai	-ne-ai	RELAT.SG-INS
 noun	nala	-na=lla	RELAT.PL.ABS=3PL.ABS
 noun	nalla	-na=lla	RELAT.PL.ABS=3PL.ABS
 noun	nal	-na=l	RELAT.PL.ABS=3PL.ABS
@@ -359,6 +367,7 @@ noun	na	-na	RELAT.PL.ABS
 noun	na	-ne-a	RELAT.SG-ESS
 noun	nanin	-na=nin	RELAT.PL.ABS=PTCL
 noun	na	=nna	.ABS=3SG.ABS
+noun	nan	-na=an	RELAT.PL.ABS=CON
 noun	nan	=n=an	=3SG.ABS=CON
 noun	nan	-n=an	ABL/INS=CON
 noun	nan	=n=an	.ABS=3SG.ABS=CON
@@ -370,13 +379,16 @@ noun	našan	-na-až-a=n	RELAT.PL-PL-DAT/ESS=3SG.ABS
 noun	našannim	-na-až-ane=m	RELAT.PL-PL-ABL/INS=2SG.ABS
 noun	našannim	-na-až-ane=m	RELAT.PL-PL-ABL/INS=CON
 noun	naš	-ne-až	RELAT.SG-ERG
+noun	našta	-na-až-da	RELAT.PL-PL-DIR
+noun	naštan	-na-aš-tan	RELAT.PL-PL-ABL
+noun	naštan	-na-aš-ta=n	RELAT.PL-PL-DIR=3SG.ABS
 noun	našuš	-na-až-ož	RELAT.PL-PL-ERG
-noun	našuš	-na-āž-ož	RELAT.PL-PL-ERG
 noun	niail	-ne-ae=l	RELAT.SG-INS=3PL.ABS
 noun	niai	-ne-ae	RELAT.SG-INS
 noun	nial	-ne-va=l	RELAT.SG-DAT=3PL.ABS
 noun	niama	-ne-va=ma	RELAT.SG-DAT=CON
 noun	nia	-ne-va	RELAT.SG-DAT
+noun	nian	-ne-va=n	RELAT.SG-DAT=3SG.ABS
 noun	niilla	-ne-e=lla	RELAT.SG-DIR/LOC=3PL.ABS
 noun	niil	-ne-e=l	RELAT.SG-DIR/LOC=3PL.ABS
 noun	niil	-ne-ž=l	RELAT.SG-ERG=3PL.ABS
@@ -385,7 +397,6 @@ noun	niimma	-ne-e=mma	RELAT.SG-DIR/LOC=2SG.ABS
 noun	niimma	-ne-e=mma	RELAT.SG-DIR/LOC=CON
 noun	niim	-ne-e=m	RELAT.SG-DIR/LOC=2SG.ABS
 noun	niim	-ne-e=m	RELAT.SG-DIR/LOC=CON
-noun	niim	-ne-ē=m	RELAT.SG-DIR/LOC=CON
 noun	nii	-ne	ABL/INS
 noun	nii	-ne-e	RELAT.SG-DIR/LOC
 noun	nii	-ne-ve	RELAT.SG-GEN
@@ -402,7 +413,6 @@ noun	nil	-ne-e=l	RELAT.SG-DIR/LOC=3PL.ABS
 noun	nil	-ne=l	ABL/INS=3PL.ABS
 noun	nil	-ne-ž=l	RELAT.SG-ERG=3PL.ABS
 noun	nima	-ne-e=ma	RELAT.SG-DIR/LOC=CON
-noun	nima	-ne-e=mā	RELAT.SG-DIR/LOC=CON
 noun	nima	-ne=ma	ABL/INS=CON
 noun	nim	=m	.ABS=CON
 noun	nimma	-ne-e=mma	RELAT.SG-DIR/LOC=2SG.ABS
@@ -410,7 +420,6 @@ noun	nimma	-ne=mma	ABL/INS=2SG.ABS
 noun	nimma	-ne=mma	ABL/INS=CON
 noun	nim	-ne=m	ABL/INS=2SG.ABS
 noun	nim	-ne=m	ABL/INS=CON
-noun	nim	-nē=m	ABL/INS=CON
 noun	nim	-ne-ž=m	RELAT.SG-ERG=2SG.ABS
 noun	ni	-n	ABL/INS
 noun	ni	=n	.ABS=3SG.ABS
@@ -420,16 +429,14 @@ noun	nina	-nna	EQU2
 noun	ni	-na	RELAT.PL.ABS
 noun	-ni	-ne	ABL/INS
 noun	ni	-ne	ABL/INS
-noun	ni(-)	-ne	ABL/INS
 noun	ni	-ne-e	ABL/INS-DIR/LOC
 noun	-ni	-ne-e	RELAT.SG-DIR/LOC
 noun	ni	-ne-e	RELAT.SG-DIR/LOC
-noun	ni(-)	-ne-e	RELAT.SG-DIR/LOC
-noun	ni	-ne	RELAT.SG
 noun	ni	-ne-ž	RELAT.SG-ERG
 noun	ninil	-ne-ne=l	RELAT.SG-ABL/INS=3PL.ABS
 noun	nini	-ne-ne	RELAT.SG-ABL/INS
 noun	ninin	-ne-ne=n	RELAT.SG-ABL/INS=CON
+noun	ni	-ni	RELAT.SG.ABS
 noun	ni(-)nišša	-ne	ABL/INS
 noun	ni(-)nišša	-ne-e	RELAT.SG-DIR/LOC
 noun	ninitil	-ne-ne=dil	RELAT.SG-ABL/INS=1PL.ABS
@@ -452,7 +459,6 @@ noun	nipain	-ne-ve-ae=n	RELAT.SG-GEN-INS=3SG.ABS
 noun	nipalla	-ne-va=lla	RELAT.SG-DAT=3PL.ABS
 noun	nipalla	-ne-ve=lla	RELAT.SG-GEN=3PL.ABS
 noun	nipal	-ne-va=l	RELAT.SG-DAT=3PL.ABS
-noun	nipal	-ne-vā=l	RELAT.SG-DAT=3PL.ABS
 noun	nipaman	-ne-va=m=an	RELAT.SG-DAT=2SG.ABS=CON
 noun	nipaman	-ne-va=man	RELAT.SG-DAT=CON
 noun	nipa	-ne-va	RELAT.SG-DAT
@@ -489,6 +495,12 @@ noun	nipini	-ne-ve-ne-e	RELAT.SG-GEN-RELAT.SG-DIR/LOC
 noun	nipinin	-ne-ve-ne-e=n	RELAT.SG-GEN-RELAT.SG-DIR/LOC=3SG.ABS
 noun	nipinin	-ne-ve-ne-n	RELAT.SG-GEN-RELAT.SG-ABL/INS
 noun	nipininnna	-ne-ve-ne-n=nna	RELAT.SG-GEN-RELAT.SG-ABL/INS=3SG.ABS
+noun	nipinipina	-ne-ve-ne-ve-na	RELAT.SG-GEN-RELAT.SG-GEN-RELAT.PL.ABS
+noun	nipinipi	-ne-ve-ne-ve	RELAT.SG-GEN-RELAT.SG-GEN
+noun	nipinišan	-ne-ve-ne-da=an	RELAT.SG-GEN-RELAT.SG-DIR=CON
+noun	nipinišan	-ne-ve-ne-dan	RELAT.SG-GEN-RELAT.SG-ABL
+noun	nipinišan	-ne-ve-ne-da=n	RELAT.SG-GEN-RELAT.SG-DIR=3SG.ABS
+noun	nipinišan	-ne-ve-ne-ž=an	RELAT.SG-GEN-RELAT.SG-ERG=CON
 noun	nipiniš	-ne-ve-ne-ž	RELAT.SG-GEN-RELAT.SG-ERG
 noun	nipinišnna	-ne-ve-ne-ž=nna	RELAT.SG-GEN-RELAT.SG-ERG=3SG.ABS
 noun	nipinital	-ne-ve-ne-da=l	RELAT.SG-GEN-RELAT.SG-DIR=3PL.ABS
@@ -507,8 +519,9 @@ noun	nipuš	-ne-ve-ož	RELAT.SG-GEN-EQU
 noun	nipuš	-ne-ve-ož	RELAT.SG-GEN-ERG
 noun	niraman	-ne-ra=m=an	RELAT.SG-COM=2SG.ABS=CON
 noun	niraman	-ne-ra=man	RELAT.SG-COM=CON
-noun	nira	-nē-ra	RELAT.PL-COM
+noun	nira	-ne-ra	RELAT.PL-COM
 noun	nira	-ne-ra	RELAT.SG-COM
+noun	niš		.ABS
 noun	nišlla	-ne-ž=lla	RELAT.SG-ERG=3PL.ABS
 noun	nišl	-ne-ž=l	RELAT.SG-ERG=3PL.ABS
 noun	nišm	-ne-ž=m	RELAT.SG-ERG=2SG.ABS
@@ -528,6 +541,7 @@ noun	nitil	-ne=dil	ABL/INS=1PL.ABS
 noun	nitil	-ne-e=dil	RELAT.SG-DIR/LOC=1PL.ABS
 noun	niWA	-ne-va	RELAT.SG-DAT
 noun	niWA	-ne-ve	RELAT.SG-GEN
+noun	n	=n	=3SG.ABS
 noun	n	-n	ABL/INS
 noun	n	=n	.ABS=3SG.ABS
 noun	n	=n	.ABS=CON
@@ -537,6 +551,8 @@ noun	nna	-na	RELAT.PL.ABS
 noun	nna	=nna	.ABS=3SG.ABS
 noun	nna	-nna	EQU
 noun	nna	-nna	EQU2
+noun	nnan	=nna=an	.ABS=3SG.ABS=CON
+noun	nnan	-nna=n	EQU2=3SG.ABS
 noun	nnašina	-na-až-ve-na	RELAT.PL-PL-GEN-RELAT.PL.ABS
 noun	nnat	-nna=d	EQU2=1SG.ABS
 noun	nnima	-ne-e=ma	RELAT.SG-DIR/LOC=CON
@@ -577,6 +593,7 @@ noun	papa	-va=ffa	DAT=2PL.ABS
 noun	papnipal	-ve-ne-va=l	GEN-RELAT.SG-DAT=3PL.ABS
 noun	pappa	-v-a=ffa	2POSS.SG-EPNTH=2PL.ABS
 noun	pappa	-v-a=ffa	2POSS.SG-ESS=2PL.ABS
+noun	paša	-v-až-a	2POSS-PL-DAT/ESS
 noun	paš	-ve-až	GEN-ERG
 noun	patatil	-v-ada=dil	2POSS.SG-DIR=1PL.ABS
 noun	patat	-v-ada=d	2POSS.SG-DIR=1SG.ABS
@@ -600,7 +617,6 @@ noun	pia	-ve-a	GEN-ESS
 noun	piina	-ve-na	GEN-RELAT.PL.ABS
 noun	pilla	-ve=lla	GEN=3PL.ABS
 noun	pima	-ve=ma	GEN=CON
-noun	pima	-vē=ma	GEN=CON
 noun	pinaašaan	-ve-na-až-a=an	GEN-RELAT.PL-PL-DAT/ESS=CON
 noun	pinaaša	-ve-na-až-a	GEN-RELAT.PL-PL-DAT/ESS
 noun	pinaašpi	-ve-na-až-ve	GEN-RELAT.PL-PL-GEN
@@ -611,7 +627,6 @@ noun	pinašatilla	-ve-na-až-a=dilla	GEN-RELAT.PL-PL-DAT/ESS=1PL.ABS
 noun	pinašatil	-ve-na-až-a=dil	GEN-RELAT.PL-PL-DAT/ESS=1PL.ABS
 noun	pinašat	-ve-na-až-a=d	GEN-RELAT.PL-PL-DAT/ESS=1SG.ABS
 noun	pinaša	-ve-na-až-a	GEN-RELAT.PL-PL-DAT/ESS
-noun	pinaša	-vē-na-āž-a	GEN-RELAT.PL-PL-DAT/ESS
 noun	pinašuš	-ve-na-až-ož	GEN-RELAT.PL-PL-ERG
 noun	pi?na	-ve-na	GEN-RELAT.PL.ABS
 noun	pina	-ve-na	GEN-RELAT.PL.ABS
@@ -640,9 +655,7 @@ noun	piuš	-ve-ož	GEN-ERG
 noun	-pi	-ve	GEN
 noun	pi	-ve	GEN
 noun	p	=m	.ABS=CON
-noun	p⸢pa?⸣an	-v-va=an	2POSS.SG-DAT=CON
 noun	ppaan	-v-va=an	2POSS.SG-DAT=CON
-noun	p⸢pa?⸣an	-v-va=n	2POSS.SG-DAT=3SG.ABS
 noun	ppal	-v-va=l	2POSS.SG-DAT=3PL.ABS
 noun	ppamma	-v-va=mma	2POSS.SG-DAT=2SG.ABS
 noun	ppamma	-v-ve=mma	2POSS.SG-GEN=2SG.ABS
@@ -660,15 +673,17 @@ noun	ppina	-v-ve-na	2POSS.SG-GEN-RELAT.PL.ABS
 noun	ppiniit	-v-ve-ne-e=d	2POSS.SG-GEN-RELAT.SG-DIR/LOC=1SG.ABS
 noun	ppininim	-v-ve-ne-ne=m	2POSS.SG-GEN-RELAT.SG-ABL/INS=2SG.ABS
 noun	ppininim	-v-ve-ne-ne=m	2POSS.SG-GEN-RELAT.SG-ABL/INS=CON
+noun	ppini	-p-pe-ne	2POSS.SG-GEN-ABL/INS
+noun	ppini	-p-pe-ne-e	2POSS.SG-GEN-RELAT.SG-DIR/LOC
 noun	ppini	-v-ve-ne	2POSS.SG-GEN-ABL/INS
 noun	ppi	-v-ve	2POSS.SG-GEN
 noun	pš	-v-ž	2POSS.SG-ERG
 noun	puš	-ve-ož	GEN-EQU
 noun	puš	-v-ož	2POSS.SG-EQU
 noun	puš	-v-ož	2POSS.SG-ERG
-noun	putal	-v-oda=l	2POSS.SG-DIR=3PL.ABS
+noun	putal	-v-uda=l	2POSS.SG-DIR=3PL.ABS
 noun	putap	-v-uda=m	2POSS.SG-DIR=CON
-noun	puta	-v-oda	2POSS.SG-DIR
+noun	puta	-v-uda	2POSS.SG-DIR
 noun	p	-v	2POSS.SG
 noun	p	-v	2POSS.SG.ABS
 noun	p	-v-ž	2POSS.SG-ERG
@@ -683,7 +698,8 @@ noun	šl	-ž=l	ERG=3PL.ABS
 noun	šma	-ž=ma	ERG=CON
 noun	šša	-ž=nna	ERG=3SG.ABS
 noun	šši	-šši	2POSS.PL.ABS
-noun	šuta	-ž-oda	2POSS.PL-DIR
+noun	(-)šumuin		.ABS
+noun	šuta	-ž-uda	2POSS.PL-DIR
 noun	š	-ž	ERG
 noun	taan	-da=an	DIR=CON
 noun	-ta	-da	DIR
@@ -725,11 +741,10 @@ noun	ural	-ora=l	COM=3PL.ABS
 noun	uš	-i-ož	3POSS.SG-EQU
 noun	ušl	-ož=l	ERG=3PL.ABS
 noun	uš	-ož	EQU
-noun	uš	-ōž	EQU
 noun	uš	-ož	ERG
 noun	uštta	-ož=tta	EQU=1SG.ABS
-noun	utal	-oda=l	DIR=3PL.ABS
-noun	uta	-oda	DIR
+noun	utal	-uda=l	DIR=3PL.ABS
+noun	uta	-uda	DIR
 noun	watil	-va=dil	DAT=1PL.ABS
 noun	wi	-ve	GEN
 NUM			
@@ -763,6 +778,7 @@ NUM	n	-n	ABL/INS
 NUM	n	=n	.ABS=3SG.ABS
 NUM	nna	=nna	=3SG.ABS
 NUM	p	=v	.ABS=2PL.ABS
+NUM	ra	-ra	COM
 NUM	š	-ž	ERG
 POST			
 POST			.ABS
@@ -784,9 +800,10 @@ PRON	ašpia	-až-ve-a	PL-GEN-ESS
 PRON	ašpi	-až-ve	PL-GEN
 PRON	ašša	-až=nna	ERG=3SG.ABS
 PRON	ašuta	-až-uda	PL-DIR
+PRON	ašutama	-až-uda=ma	PL-DIR=CONN
 PRON	iaša	-až-a	PL-DAT/ESS
-PRON	iwtama	-oda=ma	DIR=CON
-PRON	iwta	-oda	DIR
+PRON	iwtama	-uda=ma	DIR=CON
+PRON	iwta	-uda	DIR
 PRON	l	=l	=3PL.ABS
 PRON	l	=l	.ABS=3PL.ABS
 PRON	lla	=lla	.ABS=3PL.ABS
@@ -811,6 +828,7 @@ PRON	ni	-ne-e	RELAT.SG-DIR/LOC
 PRON	nini	-ne-ne	RELAT.SG-ABL/INS
 PRON	nin	-ne-n	RELAT.SG-ABL/INS
 PRON	nipa	-ne-va	RELAT.SG-DAT
+PRON	nipima	-ne-ve=ma	RELAT.SG-GEN=CON
 PRON	nipi	-ne-ve	RELAT.SG-GEN
 PRON	nipininna	-ne-ve-ne-nna	RELAT.SG-GEN-RELAT.SG-EQU2
 PRON	nišllam	-ne-ž=lla=m	RELAT.SG-ERG=3PL.ABS=CON
@@ -826,7 +844,6 @@ PRON	nnan	=nna=an	.ABS=3SG.ABS=CON
 PRON	pai	-ve-ae	GEN-INS
 PRON	palan	-va=l=an	DAT=3PL.ABS=CON
 PRON	palan	-ve-a=l=an	GEN-ESS=3PL.ABS=CON
-PRON	pala	-ve=la	GEN=3PL.ABS
 PRON	palla	-va=lla	DAT=3PL.ABS
 PRON	pal	-va=l	DAT=3PL.ABS
 PRON	pam	-va=m	DAT=2SG.ABS
@@ -849,13 +866,14 @@ PRON	sa	-z-a	PL-DAT/ESS
 PRON	ša	-ž-a	PL-DAT/ESS
 PRON	si	-z-ve	PL-GEN
 PRON	šnnam	-ž=nna=m	ERG=3SG.ABS=CON
+PRON	ššam	-š=nna=m	ERG=3SG.ABS=CON
 PRON	šša	-ž=nna	ERG=3SG.ABS
 PRON	surama	-z-ora=ma	PL-COM=CON
 PRON	sura	-z-ora	PL-COM
 PRON	sušša	-z-ož=nna	PL-ERG=3SG.ABS
 PRON	suš	-z-ož	PL-ERG
 PRON	šuš	-ž-ož	PL-ERG
-PRON	šuta	-ž-oda	PL-DIR
+PRON	šuta	-ž-uda	PL-DIR
 PRON	š	-ž	ERG
 PRON	ta	-da	DIR
 PRON	tilan	=dil=an	.ABS=1PL.ABS=CON
@@ -864,16 +882,14 @@ PRON	tilla	-ž=dilla	ERG=1PL.ABS
 PRON	t	-ž=d	ERG=1SG.ABS
 PRON	ul	-ož=l	ERG=3PL.ABS
 PRON	unna	-onna	EQU2
-PRON	uta	-oda	DIR
+PRON	uta	-uda	DIR
 PRON	wa	-va	DAT
+PRON	wa	-wa	DAT
 unclear			
 unclear	a	-a	ESS
 unclear	an	=an	=CON
-unclear	inpalla	-inballa	inballa
-unclear	ipalla	-inballa	inballa
+unclear	lla	=lla	=3PL.ABS
 unclear	n	=n	=3SG.ABS
-unclear	t	=d	=1SG.ABS
-unclear	unpalla	-unballa	unballa
 verb	a	-a	3A.SG
 verb	a	-a	ESS
 verb	a	-a	INS
@@ -917,18 +933,21 @@ verb	a	-i-a	TR-3A.SG
 verb	ai	-i-ae	AG-INS
 verb	ai	-i-ae	AG-PURP
 verb	ai	-i-ai	AG-PURP
-verb	ai	-i-āi	MOD.ACT-PURP
+verb	ai	-i-ai	MOD.ACT-PURP
 verb	ain	-i-ai=n	AG-PURP=3SG.ABS
 verb	ain	-i-ai=n	AG-PURP=CON
 verb	ain	-i-ai-n	AG-PURP-n
 verb	ainna	-i-ai=nna	MOD.AG-PURP=3SG.ABS
+verb	ainpalla	-ainballa	ainballa
 verb	aišal	-i-ai-ž-a=l	AG-PURP-ž-EPNTH=3PL.ABS
+verb	aiš	-i-ai-ž	AG-PURP-ž
 verb	aiš	-i-ai-ž	MOD.AG-PURP-ž
 verb	ait	-i-ai=d	AG-PURP=1SG.ABS
 verb	aki	-ag-i	ag-ANTIP
 verb	akum	-ag-o-m	ag-TR.PFV-3A.SG
 verb	ala	-al-a	al-3A.SG
 verb	ala	-al-a	al-INT
+verb	ala	-a=lla	INT=3PL.ABS
 verb	alal	-al-a=l	al-3A.SG=3PL.ABS
 verb	alal	-al-a=l	al-INT=3PL.ABS
 verb	al	-a=l	ESS=3PL.ABS
@@ -960,6 +979,7 @@ verb	altu	-al-d-u	al-d-MED
 verb	altum	-al-d-o-m	al-d-TR.PFV-3A.SG
 verb	alu	-al-u	al-MED
 verb	ama	-a=ma	INT=CON
+verb	ama	-a=ma	INT.IMP=CON
 verb	ama	-i-a=ma	TR-3A.SG=CON
 verb	ama	-i-a-ma	TR-3A.SG-NEG
 verb	am	-a=m	INT=2SG.ABS
@@ -996,6 +1016,15 @@ verb	ammu	-amm-u	FACT-MED
 verb	amtal	-am-d-a=l	FACT-d-INT=3PL.ABS
 verb	amtip	-am-d-i-b	FACT-d-ANTIP-b
 verb	amtip	-am-d-i=v	FACT-d-TR.IMP=2PL.ABS
+verb	amtulamma	-am-d-ol-a=mma	FACT-d-ol-3A.SG=2SG.ABS
+verb	amtulamma	-am-d-ol-a=mma	FACT-d-ol-INT=2SG.ABS
+verb	amtulamma	-am-d-ol-a=mma	FACT-d-ol-INT.IMP=2SG.ABS
+verb	amtulišal	-am-d-ol-iž-a=l	FACT-d-ol-iž-3A.SG=3PL.ABS
+verb	amtulišal	-am-d-ol-iž-a=l	FACT-d-ol-iž-INT=3PL.ABS
+verb	amtulišam	-am-d-ol-iž-a=m	FACT-d-ol-iž-3A.SG=2SG.ABS
+verb	amtulišam	-am-d-ol-iž-a=m	FACT-d-ol-iž-3A.SG=CON
+verb	amtulišam	-am-d-ol-iž-a=m	FACT-d-ol-iž-INT=2SG.ABS
+verb	amtulišam	-am-d-ol-iž-a=m	FACT-d-ol-iž-INT=CON
 verb	amtum	-am-d-o-m	FACT-d-TR.PFV-3A.SG
 verb	amu	-am-aw	FACT-1A.SG
 verb	amu	-am-o	FACT-2A.SG
@@ -1025,6 +1054,10 @@ verb	anap	-an-a-b	an-INT-b
 verb	anat	-an-a=d	an-INT=1SG.ABS
 verb	ani	-an-i	an-ANTIP
 verb	ani	-an-i	an-TR.IMP
+verb	aniḫullital	-an-iġ-oll-ed-a=l	CAUS-iġ-oll-FUT-3A.SG=3PL.ABS
+verb	aniḫullital	-an-iġ-oll-id-a=l	CAUS-iġ-oll-PL.A-3A=3PL.ABS
+verb	aniḫušillain	-an-iġ-ož-i-l-ain	CAUS-iġ-ož-AG-l-PURP
+verb	aniḫušillain	-an-iġ-ož-ill-i-ain	CAUS-iġ-ož-ill-AG-PURP
 verb	anil	-an-i=l	an-ANTIP=3PL.ABS
 verb	anil	-an-i=l	an-TR.IMP=3PL.ABS
 verb	anilli	-an-ill-i	an-ill-ANTIP
@@ -1068,6 +1101,7 @@ verb	anuppuš	-an-uffu-ž	an-1A.NEG-PL
 verb	anuppuš	-an-uffu-ž	CAUS-1A.NEG-PL
 verb	anurum	-an-ur-o-m	an-ur-TR.PFV-3A.SG
 verb	anuš	-an-o-ež	an-PAT-OPT
+verb	anušilain	-an-ož-i-l-ain	CAUS-ož-AG-l-PURP
 verb	anušu	-an-ož-o	an-PST-2A.SG
 verb	anušu	-an-ož-u	an-PST-MED
 verb	a(-)nutum	-an-ud-o-m	an-NEG-TR.PFV-3A.SG
@@ -1078,7 +1112,6 @@ verb	apan	-a-b=an	INT-b=CON
 verb	ap	-a=v	INT=2PL.ABS
 verb	ap	-a=v	INT.IMP=2PL.ABS
 verb	a(-)pipa	-a	INT
-verb	apma	-a-b=ma	INT-b=CON
 verb	appa	-a-b=ma	INT-b=CON
 verb	appa	-a=ffa	INT=2PL.ABS
 verb	appa	-a=ffa	INT.IMP=2PL.ABS
@@ -1102,9 +1135,9 @@ verb	arikkal	-ar-i-kki=l	ITER-ANTIP-NEG=3PL.ABS
 verb	arillum	-ar-ill-o-m	ITER-INGR-TR.PFV-3A.SG
 verb	arinna	-ar-i=nna	ITER-ANTIP=3SG.ABS
 verb	arinna	-ar-i=nna	ITER-TR.IMP=3SG.ABS
+verb	ariri	-ar-i-re	ITER-AG-PTCP.ABS
 verb	arita	-ar-ed-a	ITER-FUT-3A.SG
 verb	arrai	-ar-i-l-ai	ITER-MOD.AG-l-PURP
-verb	arriš	-ar-i-l-ež	ITER-AG-l-OPT
 verb	arrištam	-ar-išt-a=m	ITER-RES-3A.SG=2SG.ABS
 verb	arrištam	-ar-išt-a=m	ITER-RES-3A.SG=CON
 verb	arrištam	-ar-išt-a=m	ITER-RES-INT=2SG.ABS
@@ -1124,6 +1157,7 @@ verb	ašilaum	-až-il-aw=m	až-il-1A.SG=2SG.ABS
 verb	ašiliš	-až-i-l-ež	až-AG-l-OPT
 verb	ašip	-až-i-b	až-ANTIP-b
 verb	ašša	-a-šše-a	INT-NMLZ-ESS
+verb	aššal	-a-šše-a=l	INT-NMLZ-ESS=3PL.ABS
 verb	ašši	-a-šše	INT-NMLZ.ABS
 verb	ašši	-i-a-šše	TR-3A.SG-NMLZ.ABS
 verb	aššilla	-a-šše=lla	INT-NMLZ.ABS=3PL.ABS
@@ -1139,7 +1173,7 @@ verb	ašti	-ašt-i	RES-ANTIP
 verb	ašti	-ašt-i	RES-TR.IMP
 verb	aštikki	-ašt-i-kki	RES-ANTIP-NEG
 verb	aštili	-ašt-i-le	RES-AG-1JUSS
-verb	aštili	-ašt-ī-le	RES-MOD.ACT-1JUSS
+verb	aštili	-ašt-i-le	RES-MOD.ACT-1JUSS
 verb	aštili	-ašt-i-le	RES-MOD.AG-1JUSS
 verb	aštilip	-ašt-i-le=m	RES-AG-1JUSS=2SG.ABS
 verb	aštilip	-ašt-i-le=m	RES-AG-1JUSS=CON
@@ -1210,12 +1244,13 @@ verb	atuwamma	-ad-u-a=mma	ad-MED-3A.SG=2SG.ABS
 verb	atuwamma	-ad-u-a=mma	ad-MED-3A.SG=CON
 verb	atuwan	-ad-u-a=an	ad-MED-3A.SG=CON
 verb	atuwan	-ad-u-a=n	ad-MED-3A.SG=3SG.ABS
+verb	auša	-aw-ž	1A-PL
 verb	auš	-aw-ž	1A-PL
 verb	aw	-aw	1A.SG
 verb	awš	-aw-ž	1A-PL
-verb	awšši	-aw-šše	1A.SG-NMLZ.ABS
 verb	awul	-aw=l	1A.SG=3PL.ABS
 verb	ia	-i-a	3POSS.SG-ESS
+verb	ia	-i-a	AG-3JUSS
 verb	ia	-i-a	TR-3A.SG
 verb	ial	-i-a=l	TR-3A.SG=3PL.ABS
 verb	iama	-i-a=ma	TR-3A.SG=CON
@@ -1224,16 +1259,17 @@ verb	iam	-i-a=m	TR-3A.SG=CON
 verb	iamma	-i-a-mma	TR-3A.SG-NEG
 verb	iammal	-i-a-mma=l	TR-3A.SG-NEG=3PL.ABS
 verb	ian	-i-a=an	TR-3A.SG=CON
+verb	ian	-i-an	AG-3JUSS
 verb	ian	-i-a=n	TR-3A.SG=3SG.ABS
 verb	ian	-i-en	AG-3JUSS
 verb	iap	-a-b	INT-b
 verb	iap	-i-a=m	TR-3A.SG=CON
-verb	iap	-i-ā=m	TR-3A.SG=CON
 verb	iap	-i-a=v	TR-3A.SG=2PL.ABS
 verb	iaš	-i-a-ž	TR-3A-PL
 verb	iašši	-i-a-šše	TR-3A.SG-NMLZ.ABS
+verb	iaššina	-i-a-šše-na	TR-3A.SG-NMLZ-RELAT.PL.ABS
 verb	i	-e	STAT
-verb	iḫa	-ēġ-a	ēġ-INT
+verb	iḫa	-eġ-a	ēġ-INT
 verb	iḫa	-iġ-a	iġ-3A.SG
 verb	iḫa	-iġ-a	iġ-INT
 verb	iḫana	-iġ-an-a	iġ-an-3A.SG
@@ -1245,7 +1281,11 @@ verb	iḫip	-eġ-i-b	eġ-ANTIP-b
 verb	iḫulišal	-iġ-o-l-ež-a=l	iġ-PAT-l-OPT-EPNTH=3PL.ABS
 verb	iḫulišal	-iġ-ol-iž-a=l	iġ-ol-iž-3A.SG=3PL.ABS
 verb	iḫulišal	-iġ-ol-iž-a=l	iġ-ol-iž-INT=3PL.ABS
+verb	iḫullital	-iġ-oll-ed-a=l	iġ-oll-FUT-3A.SG=3PL.ABS
+verb	iḫullital	-iġ-oll-id-a=l	iġ-oll-PL.A-3A=3PL.ABS
 verb	iḫummi	-eġ-umme	eġ-INF.ABS
+verb	iḫušillain	-iġ-ož-i-l-ain	iġ-ož-AG-l-PURP
+verb	iḫušillain	-iġ-ož-ill-i-ain	iġ-ož-ill-AG-PURP
 verb	i(-)ḫuštal	-i	ANTIP
 verb	i(-)ḫuštal	-iġ-ož-d-a=l	iġ-PST-d-INT=3PL.ABS
 verb	i(-)ḫuštal	-iġ-ož-id-a=l	iġ-PST-PL.A-3A=3PL.ABS
@@ -1253,7 +1293,6 @@ verb	i(-)ḫuštal	-iġ-ušt-a=l	iġ-RES-3A.SG=3PL.ABS
 verb	i(-)ḫuštal	-iġ-ušt-a=l	iġ-RES-INT=3PL.ABS
 verb	iianna	-i-en=nna	AG-3JUSS=3SG.ABS
 verb	i	-i	ANTIP
-verb	i(-)	-i	ANTIP
 verb	ii	-i-en	AG-3JUSS
 verb	ii	-i-en	MOD.AG-3JUSS
 verb	iilla	-i=lla	TR.IMP=3PL.ABS
@@ -1262,7 +1301,6 @@ verb	iin	-i-en	AG-3JUSS
 verb	iišal	-i-ež-a=l	AG-OPT-EPNTH=3PL.ABS
 verb	iiš	-i-ež	AG-OPT
 verb	i	-i	TR.IMP
-verb	i(-)	-i	TR.IMP
 verb	ikat	-i-kki=d	ANTIP-NEG=1SG.ABS
 verb	ikkal	-i-kki=l	ANTIP-NEG=3PL.ABS
 verb	ikkalla	-i-kki=lla	ANTIP-NEG=3PL.ABS
@@ -1300,7 +1338,6 @@ verb	il	-i=l	TR.IMP=3PL.ABS
 verb	ilimma	-i-le=mma	AG-1JUSS=2SG.ABS
 verb	ilipa	-i-l-eva	AG-l-POT
 verb	ilipaš	-i-l-eva-ž	AG-l-POT-ž
-verb	ilipaš	-i-l-eva-ž	MOD.AG-l-POT-ž
 verb	ilipašnna	-i-l-eva-ž=nna	AG-l-POT-ž=3SG.ABS
 verb	ilippa	-i-le=ffa	AG-1JUSS=2PL.ABS
 verb	iliš	-i-l-ež	AG-l-OPT
@@ -1314,7 +1351,6 @@ verb	illain	-il-i-l-ai-n	il-AG-l-PURP-n
 verb	illain	-ill-i-ai=n	ill-AG-PURP=3SG.ABS
 verb	illain	-ill-i-ai=n	ill-AG-PURP=CON
 verb	illain	-ill-i-ai-n	ill-AG-PURP-n
-verb	illan	-i=lla=ān	TR.IMP=3PL.ABS=CON
 verb	illantin	-ill-and-i=n	ill-PL.A-AG=3SG.ABS
 verb	illantin	-ill-and-i-n	ill-PL.A-AG-n
 verb	illantinna	-ill-and-i=nna	ill-PL.A-AG=3SG.ABS
@@ -1352,17 +1388,18 @@ verb	impalla	-inballa	inballa
 verb	impallat	-inballa=d	inballa=1SG.ABS
 verb	impu(-)ipan	-imb-u	imb-MED
 verb	inam	-i=n=am	ANTIP=3SG.ABS=CON
+verb	inan	-i=n=an	ANTIP=3SG.ABS=CON
 verb	inanin	-i=nna=nin	ANTIP=3SG.ABS=PTCL
 verb	in	-en	3JUSS
 verb	in	-e=n	STAT=3SG.ABS
 verb	in	-e=n	STAT=CON
 verb	in	-i-en	AG-3JUSS
-verb	in	-i-ēn	MOD.ACT-3JUSS
 verb	in	-i=n	ANTIP=3SG.ABS
 verb	in	-i=n	ANTIP=CON
 verb	in	-i=n	TR.IMP=3SG.ABS
 verb	in	-i=n	TR.IMP=CON
 verb	inippa	-in-i-b=ma	in-ANTIP-b=CON
+verb	inirita	-in-i-re-da	in-AG-PTCP-DIR
 verb	inna	-i=nna	ANTIP=3SG.ABS
 verb	innanti	-inn-and-i	inn-PL.A-AG
 verb	inpalla	-inballa	inballa
@@ -1386,13 +1423,14 @@ verb	ipal	-i-b-a=l	ANTIP-b-EPNTH=3PL.ABS
 verb	ipal	-i-eva=l	AG-POT=3PL.ABS
 verb	ipalla	-i-b-a=lla	ANTIP-b-EPNTH=3PL.ABS
 verb	ipalla	-i-eva=lla	AG-POT=3PL.ABS
+verb	ipalla	-inballa	inballa
 verb	ipan	-i-b=an	ANTIP-b=CON
 verb	ipan	-i-eva=n	AG-POT=3SG.ABS
 verb	ipatai	-i-vade-ae	AG-ADJ.NEG-INS
 verb	ipatan	-i-eva=d=an	MOD.AG-POT=1SG.ABS=CON
 verb	ipat	-i-b-a=d	ANTIP-b-EPNTH=1SG.ABS
 verb	ipat	-i-eva=d	AG-POT=1SG.ABS
-verb	ipati	-i-vāde	ACT-NEG.ADJ.ABS
+verb	ipati	-i-vade	ACT-NEG.ADJ.ABS
 verb	ipati	-i-vade	AG-ADJ.NEG.ABS
 verb	ipatil	-i-b-a=dil	ANTIP-b-EPNTH=1PL.ABS
 verb	ipatil	-i-eva=dil	AG-POT=1PL.ABS
@@ -1423,6 +1461,8 @@ verb	irina	-i-re-na	AG-PTCP-RELAT.PL.ABS
 verb	irinipi	-i-re-ne-ve	AG-PTCP-RELAT.SG-GEN
 verb	irin	-i-re-n	AG-PTCP-ABL/INS
 verb	irin	-ir-i-en	ir-AG-3JUSS
+verb	iša(-)amummi	-iž-a	iž-3A.SG
+verb	iša(-)amummi	-iž-a	iž-INT
 verb	iša	-iž-a	iž-3A.SG
 verb	iša	-iž-a	iž-INT
 verb	iša	-iž-a	iž-INT.IMP
@@ -1431,14 +1471,17 @@ verb	išal	-iž-a=l	iž-3A.SG=3PL.ABS
 verb	išal	-iž-a=l	iž-INT=3PL.ABS
 verb	išam	-iž-a=m	iž-INT=2SG.ABS
 verb	išam	-iž-a=m	iž-INT=CON
+verb	išan	-iž-a=an	iž-3A.SG=CON
+verb	išan	-iž-a=an	iž-INT=CON
 verb	išan	-iž-a=n	iž-3A.SG=3SG.ABS
+verb	išan	-iž-a=n	iž-INT=3SG.ABS
 verb	išanna	-iž-a=nna	iž-3A.SG=3SG.ABS
 verb	išanna	-iž-a=nna	iž-INT=3SG.ABS
+verb	išat	-i-ež-a=d	AG-OPT-EPNTH=1SG.ABS
+verb	išat	-iž-a=d	iž-INT=1SG.ABS
 verb	iš	-i-ež	AG-OPT
 verb	iš	-i-ež	MOD.AG-OPT
 verb	iši	-iž-i	iž-ANTIP
-verb	iška	-išk-a	išk-3A.SG
-verb	iška	-išk-a	išk-INT
 verb	iššal	-i-ež-a=l	AG-OPT-EPNTH=3PL.ABS
 verb	išta	-ešt-a	RES-3A.SG
 verb	išta	-ešt-a	RES-INT
@@ -1457,6 +1500,7 @@ verb	ištip	-išt-i-b	RES-ANTIP-b
 verb	ištiš	-ešt-i-ež	RES-AG-OPT
 verb	ištiš	-išt-i-ež	RES-AG-OPT
 verb	ištiti	-išt-ed-i	RES-FUT-ANTIP
+verb	ištu	-ešt-o	RES-2A.SG
 verb	ištu	-ešt-o	RES-PAT
 verb	ištu	-ešt-u	RES-MED
 verb	ištu	-išt-o	RES-PAT
@@ -1484,7 +1528,6 @@ verb	itan	-id-en	PL.A-3JUSS
 verb	itannim	-id-anni=m	PL.A-DESID=2SG.ABS
 verb	itap	-ed-aw	FUT-1A.SG
 verb	itaššu	-ed-aššo	FUT-2A.PL
-verb	itaššu	-ed-aššō	FUT-2A.PL
 verb	itauš	-ed-aw-ž	FUT-1A-PL
 verb	itaw	-ed-aw	FUT-1A.SG
 verb	itawul	-ed-aw=l	FUT-1A.SG=3PL.ABS
@@ -1492,7 +1535,6 @@ verb	itia	-ed-i-a	FUT-TR-3A.SG
 verb	it	-i=d	ANTIP=1SG.ABS
 verb	it	-i=d	TR.IMP=1SG.ABS
 verb	iti	-ed-i	FUT-ANTIP
-verb	iti(-)	-ed-i	FUT-ANTIP
 verb	iti	-id-en	PL.A-3JUSS
 verb	itimain	-i+m+ai-n	CVB-n
 verb	itin	-id-en	PL.A-3JUSS
@@ -1512,6 +1554,7 @@ verb	ituḫap	-id-uġ-a-b	id-uġ-INT-b
 verb	itu	-id-o	PL.A-TR.PFV
 verb	itui	-id-o-en	PL.A-PAT-3JUSS
 verb	ituiin	-id-o-en	PL.A-PAT-3JUSS
+verb	ituinna	-id-o-en=nna	PL.A-PAT-3JUSS=3SG.ABS
 verb	itukkatta	-ed-o-kko=tta	FUT-INT-NEG=1SG.ABS
 verb	itukku	-ed-o-kko	FUT-INT-NEG
 verb	itul	-id-o=l	PL.A-TR.PFV=3PL.ABS
@@ -1537,8 +1580,7 @@ verb	iuššina	-i-o-šše-na	TR-2A.SG-NMLZ-RELAT.PL.ABS
 verb	iuššinan	-i-o-šše=n=an	TR-2A.SG-NMLZ.ABS=3SG.ABS=CON
 verb	iuššininna	-i-o-šše-ne-nna	TR-2A.SG-NMLZ-RELAT.SG-EQU2
 verb	iuššin	-i-o-šše=n	TR-2A.SG-NMLZ.ABS=3SG.ABS
-verb	iuššu(-)	-i-ōššo	TR-2A.PL.NEG
-verb	iuššuna	-i-ōššo=nnā	TR-2A.PL.NEG=3SG.ABS
+verb	iuššuna	-i-oššo=nna	TR-2A.PL.NEG=3SG.ABS
 verb	iuštitu	-ošt-id-o	RES-PL.A-TR.PFV
 verb	iutil	-i-o=dil	TR-2A.SG=1PL.ABS
 verb	iw	-i-o	TR-2A.SG
@@ -1546,6 +1588,7 @@ verb	lai	-i-l-ai	AG-l-PURP
 verb	lai	-i-l-ai	MOD.AG-l-PURP
 verb	lain	-i-l-ai=n	AG-l-PURP=3SG.ABS
 verb	lain	-i-l-ai-n	AG-l-PURP-n
+verb	laiš	-i-l-ai-ž	AG-l-PURP-ž
 verb	la	-l-a	l-INT
 verb	la	-l-a	l-INT.IMP
 verb	lallu	-l-all-o	l-all-2A.SG
@@ -1563,9 +1606,9 @@ verb	raimmanan	-i-l-ai=mma=nan	AG-l-PURP=2SG.ABS=CON
 verb	rii	-i-le	AG-1JUSS
 verb	ri	-i-le	AG-1JUSS
 verb	ripaš	-i-l-eva-ž	AG-l-POT-ž
-verb	ripaš	-i-l-eva-ž	MOD.AG-l-POT-ž
 verb	riš	-i-l-ež	AG-l-OPT
 verb	ta	-d-a	d-INT
+verb	ta	-da	DIR
 verb	ta	-d-a	PL.A-3A
 verb	tai	-d-i-ai	d-AG-PURP
 verb	tal	-d-a=l	d-3A.SG=3PL.ABS
@@ -1596,7 +1639,10 @@ verb	tiumunan	-d-i-o-mo=n=an	d-TR-2A.SG-NEG=3SG.ABS=CON
 verb	tu	-d-o	d-2A.SG
 verb	tu	-d-o	d-PAT
 verb	tu	-d-u	d-MED
+verb	tuḫullital	-d-uġ-oll-ed-a=l	d-uġ-oll-FUT-3A.SG=3PL.ABS
+verb	tuḫullital	-d-uġ-oll-id-a=l	d-uġ-oll-PL.A-3A=3PL.ABS
 verb	tukku	-d-o-kko	d-INT-NEG
+verb	tuliš	-d-o-l-ež	d-PAT-l-OPT
 verb	tum	-d-o=m	d-PAT=CON
 verb	tum	-d-o-m	d-TR.PFV-3A.SG
 verb	tum	-d-u=m	d-MED=2SG.ABS
@@ -1624,6 +1670,8 @@ verb	uḫap	-oġ-a-b	oġ-INT-b
 verb	uḫa	-uġ-a	uġ-3A.SG
 verb	uḫa	-uġ-a	uġ-INT
 verb	uḫa	-uġ-a	uġ-INT.IMP
+verb	uḫḫa	-uḫḫ-a	uḫḫ-INT
+verb	uḫḫa	-uḫḫ-a	uḫḫ-INT.IMP
 verb	uḫi	-oġ-i	oġ-ANTIP
 verb	uḫipatta	-uġ-i-b-a=tta	uġ-ANTIP-b-EPNTH=1SG.ABS
 verb	uḫipatta	-uġ-i-eva=tta	uġ-AG-POT=1SG.ABS
@@ -1639,12 +1687,17 @@ verb	uḫulitaan	-oġ-ol-ed-a=an	oġ-ol-FUT-3A.SG=CON
 verb	uḫulitan	-oġ-ol-ed-a=n	oġ-ol-FUT-3A.SG=3SG.ABS
 verb	uḫullašši	-oġ-ull-a-šše	oġ-ull-3A.SG-NMLZ.ABS
 verb	uḫullašši	-oġ-ull-a-šše	oġ-ull-INT-NMLZ.ABS
+verb	uḫullital	-uġ-oll-ed-a=l	uġ-oll-FUT-3A.SG=3PL.ABS
+verb	uḫullital	-uġ-oll-id-a=l	uġ-oll-PL.A-3A=3PL.ABS
 verb	uḫummi	-uġ-umme	uġ-INF.ABS
 verb	uḫum	-oġ-o-m	oġ-TR.PFV-3A.SG
 verb	uḫum	-uġ-o-m	uġ-TR.PFV-3A.SG
 verb	uḫuppu	-oġ-uffu	oġ-1A.SG.NEG
 verb	uḫuppu	-uġ-uffu	uġ-1A.SG.NEG
+verb	uḫušilain	-oġ-ož-i-l-ain	oġ-ož-AG-l-PURP
 verb	uḫušilai	-oġ-ož-i-l-ai	oġ-ož-AG-l-PURP
+verb	uḫušillain	-uġ-ož-i-l-ain	uġ-ož-AG-l-PURP
+verb	uḫušillain	-uġ-ož-ill-i-ain	uġ-ož-ill-AG-PURP
 verb	uḫuštinan	-oġ-ošt-i=n=an	oġ-RES-TR.IMP=3SG.ABS=CON
 verb	uḫu	-uġ-o	uġ-PAT
 verb	uḫu	-uġ-u	uġ-MED
@@ -1669,7 +1722,6 @@ verb	ukkum	-o-kko=m	INT-NEG=CON
 verb	ukkunan	-o-kko=n=an	INT-NEG=3SG.ABS=CON
 verb	ukkunna	-o-kko=nna	INT-NEG=3SG.ABS
 verb	ukku	-o-kko	INT-NEG
-verb	ukku(-)	-o-kko	INT-NEG
 verb	uku	-o-kko	INT-NEG
 verb	ulain	-o-l-ai=n	PAT-l-PURP=3SG.ABS
 verb	ulain	-o-l-ai=n	PAT-l-PURP=CON
@@ -1731,6 +1783,7 @@ verb	uliša	-ol-iž-a	ol-iž-3A.SG
 verb	uliša	-ol-iž-a	ol-iž-INT
 verb	ulišat	-ul-iž-a=d	ul-iž-3A.SG=1SG.ABS
 verb	uliš	-o-l-ež	PAT-l-OPT
+verb	uliš	-ol-i-ež	ol-AG-OPT
 verb	ulišši	-ol-i-šše	ol-ANTIP-NMLZ.ABS
 verb	ulišta	-ol-išt-a	ol-RES-3A.SG
 verb	ulišta	-ol-išt-a	ol-RES-INT
@@ -1746,6 +1799,8 @@ verb	ullai	-ol-i-l-ai	ol-AG-l-PURP
 verb	ullan	-oll-a=an	oll-INT.IMP=CON
 verb	ullan	-o=lla=an	PAT=3PL.ABS=CON
 verb	ullan	-oll-a=n	oll-INT.IMP=3SG.ABS
+verb	ullan	-u=lla=an	MED=3PL.ABS=CON
+verb	ullan	-u=lla=an	MED=3SG.ABS=CON
 verb	ulla	-o=lla	PAT=3PL.ABS
 verb	ullata	-oll-ad-a	oll-ad-3A.SG
 verb	ullata	-oll-ad-a	oll-ad-INT
@@ -1757,6 +1812,7 @@ verb	ulli	-ol-i-le	ol-AG-1JUSS
 verb	ulli	-ol-i-le	ol-MOD.AG-1JUSS
 verb	ulli	-oll-i	oll-ANTIP
 verb	ulli	-oll-i	oll-TR.IMP
+verb	ulliš	-ol-i-l-ež	ol-AG-l-OPT
 verb	ulli	-ull-i	ull-ANTIP
 verb	ulli	-ulli	ulli
 verb	ul	-o=l	PAT=3PL.ABS
@@ -1773,6 +1829,7 @@ verb	ulum	-ol-o-m	ol-TR.PFV-3A.SG
 verb	ulumul	-ol-o-mo=l	ol-2A.SG-NEG=3PL.ABS
 verb	ulumul	-ol-om-o=l	ol-om-2A.SG=3PL.ABS
 verb	ulumu	-ol-o-mo	ol-2A.SG-NEG
+verb	ulunpalla	-ol-unballa	ol-unballa
 verb	ulunpuššinipi	-ul-umb-u-šše-ne-ve	ul-umb-MED-NMLZ-RELAT.SG-GEN
 verb	uluntašši	-ol-u-nd-a-šše	ol-MED-PL.A-3A-NMLZ.ABS
 verb	ulu	-ol-o	ol-2A.SG
@@ -1780,15 +1837,18 @@ verb	ulu	-ol-o	ol-PAT
 verb	ulu	-ol-u	ol-MED
 verb	ulup	-ol-o-m	ol-TR.PFV-3A.SG
 verb	uluppu	-ol-uffu	ol-1A.SG.NEG
-verb	uluša	-ol-ōž-a	ol-PST-3A.SG
+verb	uluša	-ol-ož-a	ol-PST-3A.SG
 verb	uluši	-ol-o-šše	ol-2A.SG-NMLZ.ABS
 verb	uluššina	-ol-o-šše-na	ol-2A.SG-NMLZ-RELAT.PL.ABS
 verb	ulušši	-ol-o-šše	ol-2A.SG-NMLZ.ABS
+verb	uluštip	-ol-ošt-i-b	ol-RES-ANTIP-b
+verb	uluštip	-ol-ošt-i=v	ol-RES-ANTIP=2PL.ABS
+verb	uluštip	-ol-ošt-i=v	ol-RES-TR.IMP=2PL.ABS
 verb	uluštip	-ul-ušt-i-b	ul-RES-ANTIP-b
 verb	uluštip	-ul-ušt-i=m	ul-RES-ANTIP=2SG.ABS
 verb	uluštip	-ul-ušt-i=m	ul-RES-TR.IMP=2SG.ABS
-verb	uluštiri	-ol-ōšt-i-re	ol-RES-ACT-PTCP
-verb	uluštiri	-ōl-ošt-i-re	ol-RES-ACT-PTCP
+verb	uluštiri	-ol-ošt-i-re	ol-RES-ACT-PTCP
+verb	uluštiš	-ol-ošt-i-ež	ol-RES-AG-OPT
 verb	uluta	-ol-ud-a	ol-ud-3A.SG
 verb	uluta	-ol-ud-a	ol-ud-INT
 verb	uluta	-ol-u-id-a	ol-MED-PL.A-3A
@@ -1802,6 +1862,7 @@ verb	umain	-o+m+ai-n	CVB-n
 verb	umai	-o+m+ai	CVB
 verb	umai	-u+m+ai	CVB
 verb	umalla	-o-m-a=lla	TR.PFV-3A.SG-EPNTH=3PL.ABS
+verb	umanni	-om-i-anni	om-AG-DESID
 verb	uma	-o+m+ai	CVB
 verb	uma	-om-a	om-INT
 verb	uma	-o=ma	PAT=CON
@@ -1819,6 +1880,8 @@ verb	ummaim	-u+m+ai=m	CVB=2SG.ABS
 verb	ummaim	-u+m+ai=m	CVB=CON
 verb	ummai	-o+m+ai	CVB
 verb	ummalla	-o-m-a=lla	TR.PFV-3A.SG-EPNTH=3PL.ABS
+verb	ummannim	-om-i-anni=m	om-AG-DESID=2SG.ABS
+verb	ummannim	-om-i-anni=m	om-AG-DESID=CON
 verb	umman	-o=mma=an	PAT=2SG.ABS=CON
 verb	umman	-o-m=m=an	TR.PFV-3A.SG=2SG.ABS=CON
 verb	umman	-o-m=man	TR.PFV-3A.SG=CON
@@ -1844,7 +1907,6 @@ verb	ummušu	-umm-ož-u	umm-PST-MED
 verb	um	-o=m	PAT=2SG.ABS
 verb	um	-o=m	PAT=CON
 verb	um	-o-m	TR.PFV-3A.SG
-verb	um	-ō-m	TR.PFV-3A.SG
 verb	umpalla	-umb-a=lla	umb-3A.SG=3PL.ABS
 verb	umpalla	-umb-a=lla	umb-INT=3PL.ABS
 verb	umpa	-umb-a	umb-3A.SG
@@ -1873,7 +1935,6 @@ verb	uninuštu	-on-in-ušt-u	on-in-RES-MED
 verb	uni	-on-i	on-ANTIP
 verb	unišat	-on-iž-a=d	on-iž-3A.SG=1SG.ABS
 verb	unitin	-on-id-en	on-PL.A-3JUSS
-verb	unna	-o=nna	MOD.PAT=3SG.ABS
 verb	unna	-o=nna	PAT=3SG.ABS
 verb	unna	-ow=nna	1A.SG=3SG.ABS
 verb	unna	-u=nna	MED=3SG.ABS
@@ -1881,9 +1942,11 @@ verb	un	-o=n	MOD.PAT=3SG.ABS
 verb	un	-o=n	PAT=3SG.ABS
 verb	un	-ow=n	1A.SG=3SG.ABS
 verb	un	-ow=n	1A.SG=CON
+verb	unpalla	-unballa	unballa
 verb	untaššinama	-u-nd-a-šše-na=ma	MED-PL.A-3A-NMLZ-RELAT.PL.ABS=CON
 verb	untaššinamma	-u-nd-a-šše-na=mma	MED-PL.A-3A-NMLZ-RELAT.PL.ABS=CON
 verb	untašši	-u-nd-a-šše	MED-PL.A-3A-NMLZ.ABS
+verb	untašši(-) 	-u-nd-a-šše	MED-PL.A-3A-NMLZ.ABS
 verb	unturininna	-und-o-re-ne-nna	PL.A-PAT-PTCP-RELAT.SG-EQU2
 verb	unturi	-und-o-re	PL.A-PAT-PTCP.ABS
 verb	untuš	-und-o-ež	PL.A-PAT-OPT
@@ -1897,8 +1960,7 @@ verb	upalla	-u-a=lla	MED-3A.SG=3PL.ABS
 verb	upa	-o-eva	PAT-POT
 verb	upatina	-o-vade-na	PAT-ADJ.NEG-RELAT.PL.ABS
 verb	upatinna	-o-vade-na	PAT-ADJ.NEG-RELAT.PL.ABS
-verb	upati(-)	-o-vade	PAT-ADJ.NEG.ABS
-verb	upati	-ō-vade	PAT-ADJ.NEG.ABS
+verb	upati	-o-vade	PAT-ADJ.NEG.ABS
 verb	upat	-o-eva=d	PAT-POT=1SG.ABS
 verb	upa	-u-a	MED-3A.SG
 verb	upa	-uw-a	MED-3A.SG
@@ -1950,11 +2012,14 @@ verb	ušamma	-ož-a=mma	PST-3A.SG=2SG.ABS
 verb	ušamma	-ož-a=mma	PST-3A.SG=CON
 verb	ušanna	-ož-a=nna	PST-3A.SG=3SG.ABS
 verb	uša	-ož-a	PST-3A.SG
+verb	ušap	-ož-a=b	PST-INT=2PL.ABS
 verb	ušap	-ož-a-b	PST-INT-b
+verb	ušap	-ož-a=m	PST-INT=CON
 verb	ušap	-ož-aw	PST-1A.SG
 verb	ušašši	-ož-a-šše	PST-3A.SG-NMLZ.ABS
 verb	ušauššin	-ož-aw-šše=n	PST-1A.SG-NMLZ.ABS=3SG.ABS
 verb	ušaw	-ož-aw	PST-1A.SG
+verb	ušilain	-ož-i-l-ain	ož-AG-l-PURP
 verb	ušilai	-ož-i-l-ai	ož-AG-l-PURP
 verb	ušilantin	-ož-ill-and-i=n	ož-ill-PL.A-AG=3SG.ABS
 verb	ušilantin	-ož-ill-and-i-n	ož-ill-PL.A-AG-n
@@ -1987,6 +2052,7 @@ verb	ušital	-ož-id-a=l	PST-PL.A-3A=3PL.ABS
 verb	ušita	-ož-ed-a	ož-FUT-3A.SG
 verb	uš	-o-ež	PAT-OPT
 verb	uš	-ož	EQU
+verb	uššinamma	-ow-šše-na=mma	1A.SG-NMLZ-RELAT.PL.ABS=CON
 verb	uššuinim	-ušš-o-en-i=m	ušš-PAT-3JUSS-EPNTH=2SG.ABS
 verb	uššuinim	-ušš-o-en-i=m	ušš-PAT-3JUSS-EPNTH=CON
 verb	uššuinnim	-ušš-o-en-i=m	ušš-PAT-3JUSS-EPNTH=2SG.ABS
@@ -2075,6 +2141,9 @@ verb	uttum	-ud-id-o=m	NEG-PL.A-TR.PFV=2SG.ABS
 verb	uttum	-ud-id-o=m	ud-PL.A-TR.PFV=2SG.ABS
 verb	ut	-u=d	MED=1SG.ABS
 verb	utulitašši	-ud-ol-ed-a-šše	ud-ol-FUT-3A.SG-NMLZ.ABS
+verb	utulla	-ud-o=lla	ud-2A.SG=3PL.ABS
+verb	utulla	-ud-o=lla	ud-PAT=3PL.ABS
+verb	utulla	-ud-u=lla	ud-MED=3PL.ABS
 verb	utum	-ud-o-m	NEG-TR.PFV-3A.SG
 verb	utum	-ud-o-m	ud-TR.PFV-3A.SG
 verb	utupati	-ud-o-vade	ud-PAT-ADJ.NEG.ABS
@@ -2087,8 +2156,6 @@ verb	utuwa	-od-o-eva	od-PAT-POT
 verb	utuwa	-od-uw-a	od-MED-3A.SG
 verb	utuwa	-ud-o-eva	NEG-PAT-POT
 verb	u	-u	MED
-verb	u(-)	-u	MED
-verb	u	-ū	MED
 verb	uun	-ow=n	1A.SG=3SG.ABS
 verb	u(-)unturinamma	-u	MED
 verb	u(-)unturippamma	-u	MED
@@ -2099,7 +2166,6 @@ verb	uwap	-u-a=v	MED-3A.SG=2PL.ABS
 verb	uwatina	-o-vade-na	PAT-ADJ.NEG-RELAT.PL.ABS
 verb	uwa	-u-a	MED-3A.SG
 verb	uwa	-uw-a	MED-3A.SG
-verb	uwa	-ūw-a	MED-3A.SG
 verb	uwin	-o-en	PAT-3JUSS
 verb	uwin	-o-va-en	PAT-NEG-3JUSS
 verb	uwn	-ow=n	1A.SG=3SG.ABS
