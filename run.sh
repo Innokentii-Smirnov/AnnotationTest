@@ -8,7 +8,7 @@ if [ -z "$2" ]; then
   exit
 fi
 cd src
-if tsc --outdir ../build; then
+if npx tsc --outdir ../build; then
   cd ..
   dictionaryVersion="$1"
   dictionaryFile="$2"
