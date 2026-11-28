@@ -657,21 +657,21 @@
 <w trans="PA-NI IŠKUR" mrp1="PA-NI IŠKUR @ @ .ABS @ noun @ " mrp2="PA-NI IŠKUR @ @ .ABS @ ADJ @ " mrp3="PA-NI IŠKUR @ @ .ABS @ verb @ "><aGr><laes_in/>PA-NI</aGr> <d>D</d><sGr>IŠKUR</sGr><laes_fin/></w>
 <w trans="ŠA ḫuwava" mrp1="ŠA ḫuwa-va @ @ DAT @ noun @ " mrp2="ŠA ḫuwa-v-a @ @ 2POSS.SG-ESS @ noun @ " mrp3="ŠA ḫuwa-fa @ @ DAT @ noun @ " mrp4="ŠA ḫuwa-pa @ @ DAT @ noun @ " mrp5="ŠA ḫuwa-b-a @ @ b-INT @ verb @ " mrp6="ŠA ḫuwa-va @ @ DAT @ ADJ @ "><aGr><laes_in/>ŠA<laes_fin/></aGr> <d>D</d>ḫu-wa-wa</w>
 <w trans="A-N]A˽PA-NI tag[idu" mrp1="A-N]A˽PA-NI tag[idu @ @ @ unclear @ "><aGr>A-N<del_fin/>A</aGr>˽<aGr>PA-NI</aGr> <d>D</d>da-k<del_in/>i-du</w>
-<w trans="A-NA ]nubadig" mrp1="A-NA ]nubadig @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d><del_fin/><laes_in/>nu-pa<laes_fin/>-ti-ik</w>
-<w trans="A-NA ]ḫebad" mrp1="A-NA ]ḫebad @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d><del_fin/><laes_in/>ḫé<laes_fin/>-pát</w>
-<w trans="A-NA IŠKUR" mrp1="A-NA IŠKUR @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d><sGr>IŠKUR</sGr></w>
+<w trans="A-NA ]nubadig" mrp1="Nubadig @ DN @ .ABS @ noun @ "><aGr>A-NA</aGr> <d>D</d><del_fin/><laes_in/>nu-pa<laes_fin/>-ti-ik</w>
+<w trans="A-NA ]ḫebad" mrp1="Ḫebad @ DN @ .ABS @ noun @ " mrp2="Ḫebad @ DN @ @ noun @ "><aGr>A-NA</aGr> <d>D</d><del_fin/><laes_in/>ḫé<laes_fin/>-pát</w>
+<w trans="A-NA IŠKUR" mrp1="Teššob @ DN @ .ABS @ noun @ " mrp2="Teššob @ DN @ @ noun @ "><aGr>A-NA</aGr> <d>D</d><sGr>IŠKUR</sGr></w>
 <w trans="A-NA adammira" mrp1="A-NA adammira @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>a-<laes_in/>ta<laes_fin/>-am-mi-ra</w>
 <w trans="A-NA abade" mrp1="A-NA abade @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>a-ba-te</w>
 <w trans="A-NA alġižuwa" mrp1="A-NA alġižuwa @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>al-ḫi-šu-wa</w>
-<w trans="A-NA argāba" mrp1="A-NA argāba @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>ar-ga-a-pa</w>
+<w trans="A-NA argāba" mrp1="argaba @ u.B. @ .ABS @ noun @ "><aGr>A-NA</aGr> <d>D</d>ar-ga-a-pa</w>
 <w trans="A-NA le]llōri" mrp1="A-NA le]llōri @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>le-e<del_fin/>l-<laes_in/>lu<laes_fin/>-u-ri</w>
-<w trans="A-NA nanni" mrp1="A-NA nanni @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>na-an-ni</w>
-<w trans="A-NA ninatta" mrp1="A-NA ninatta @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>ni-na-<laes_in/>at<laes_fin/>-ta</w>
+<w trans="A-NA nanni" mrp1="Nanni @ GN @ .ABS @ noun @ "><aGr>A-NA</aGr> <d>D</d>na-an-ni</w>
+<w trans="A-NA ninatta" mrp1="Ninatta @ DN @ .ABS @ noun @ "><aGr>A-NA</aGr> <d>D</d>ni-na-<laes_in/>at<laes_fin/>-ta</w>
 <w trans="A-NA ḫilašši" mrp1="A-NA ḫilašši @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>ḫi-la-aš-ši</w>
-<w trans="A-NA ḫude[na]" mrp1="A-NA ḫude[na] @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>ḫu-<laes_in/>te<laes_fin/>-<del_in/>na<del_fin/></w>
-<w trans="A-NA ḫudena" mrp1="A-NA ḫudena @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>ḫu-te-na</w>
-<w trans="A-NA ḫebad" mrp1="A-NA ḫebad @ @ @ unclear @ "><aGr>A-NA</aGr> <d>D</d>ḫé-pát</w>
-<w trans="A-NA āġrušḫi]" mrp1="A-NA āġrušḫi] @ @ @ unclear @ "><aGr>A-NA</aGr> <d>DUG</d>a-aḫ-ru-uš-ḫi<del_fin/></w>
+<w trans="A-NA ḫude[na]" mrp1="Ḫode-na @ DN @ RELAT.PL.ABS @ noun @ "><aGr>A-NA</aGr> <d>D</d>ḫu-<laes_in/>te<laes_fin/>-<del_in/>na<del_fin/></w>
+<w trans="A-NA ḫudena" mrp1="Ḫode-na @ DN @ RELAT.PL.ABS @ noun @ "><aGr>A-NA</aGr> <d>D</d>ḫu-te-na</w>
+<w trans="A-NA ḫebad" mrp1="Ḫebad @ DN @ .ABS @ noun @ " mrp2="Ḫebad @ DN @ @ noun @ "><aGr>A-NA</aGr> <d>D</d>ḫé-pát</w>
+<w trans="A-NA āġrušḫi]" mrp1="aġr+o+šḫe @ Räucherschale @ .ABS @ noun @ "><aGr>A-NA</aGr> <d>DUG</d>a-aḫ-ru-uš-ḫi<del_fin/></w>
 <w trans="A-NA NINDA.SIG" mrp1="A-NA NINDA.SIG @ @ @ unclear @ "><aGr>A-NA</aGr> <sGr>NINDA.<laes_in/>SIG</sGr><d>MEŠ</d><corr c="?"/><laes_fin/></w>
 <w trans="A-NA NINDA.GUR.RA" mrp1="A-NA NINDA.GUR.RA @ @ @ unclear @ "><aGr>A-NA</aGr> <sGr>NINDA.GUR₄.<laes_in/>RA<laes_fin/></sGr></w>
 <w trans="A-NA NINDA.GUR.R]A" mrp1="A-NA NINDA.GUR.R]A @ @ @ unclear @ "><aGr>A-NA</aGr> <sGr>NINDA.GUR₄.R<del_fin/>A</sGr></w>

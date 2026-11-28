@@ -3506,15 +3506,17 @@
 	},
 	{
 		"trans": "A-NA ]nubadig",
-		"mrp1": "A-NA ]nubadig @  @  @ unclear @ "
+		"mrp1": "Nubadig @ DN @ .ABS @ noun @ "
 	},
 	{
 		"trans": "A-NA ]ḫebad",
-		"mrp1": "A-NA ]ḫebad @  @  @ unclear @ "
+		"mrp1": "Ḫebad @ DN @ .ABS @ noun @ ",
+		"mrp2": "Ḫebad @ DN @  @ noun @ "
 	},
 	{
 		"trans": "A-NA IŠKUR",
-		"mrp1": "A-NA IŠKUR @  @  @ unclear @ "
+		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
+		"mrp2": "Teššob @ DN @  @ noun @ "
 	},
 	{
 		"trans": "A-NA adammira",
@@ -3530,7 +3532,7 @@
 	},
 	{
 		"trans": "A-NA argāba",
-		"mrp1": "A-NA argāba @  @  @ unclear @ "
+		"mrp1": "argaba @ u.B. @ .ABS @ noun @ "
 	},
 	{
 		"trans": "A-NA le]llōri",
@@ -3538,11 +3540,11 @@
 	},
 	{
 		"trans": "A-NA nanni",
-		"mrp1": "A-NA nanni @  @  @ unclear @ "
+		"mrp1": "Nanni @ GN @ .ABS @ noun @ "
 	},
 	{
 		"trans": "A-NA ninatta",
-		"mrp1": "A-NA ninatta @  @  @ unclear @ "
+		"mrp1": "Ninatta @ DN @ .ABS @ noun @ "
 	},
 	{
 		"trans": "A-NA ḫilašši",
@@ -3550,19 +3552,20 @@
 	},
 	{
 		"trans": "A-NA ḫude[na]",
-		"mrp1": "A-NA ḫude[na] @  @  @ unclear @ "
+		"mrp1": "Ḫode-na @ DN @ RELAT.PL.ABS @ noun @ "
 	},
 	{
 		"trans": "A-NA ḫudena",
-		"mrp1": "A-NA ḫudena @  @  @ unclear @ "
+		"mrp1": "Ḫode-na @ DN @ RELAT.PL.ABS @ noun @ "
 	},
 	{
 		"trans": "A-NA ḫebad",
-		"mrp1": "A-NA ḫebad @  @  @ unclear @ "
+		"mrp1": "Ḫebad @ DN @ .ABS @ noun @ ",
+		"mrp2": "Ḫebad @ DN @  @ noun @ "
 	},
 	{
 		"trans": "A-NA āġrušḫi]",
-		"mrp1": "A-NA āġrušḫi] @  @  @ unclear @ "
+		"mrp1": "aġr+o+šḫe @ Räucherschale @ .ABS @ noun @ "
 	},
 	{
 		"trans": "A-NA NINDA.SIG",
