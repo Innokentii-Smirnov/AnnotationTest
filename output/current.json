@@ -10818,8 +10818,7 @@
 		"mrp1": "]fa[ @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "x-x-x",
-		"mrp1": "x-x-x @  @  @ noun @ "
+		"trans": "x-x-x"
 	},
 	{
 		"trans": "x[",
@@ -32876,8 +32875,7 @@
 		"trans": "x-šen"
 	},
 	{
-		"trans": "x",
-		"mrp1": "x@@@@"
+		"trans": "x"
 	},
 	{
 		"trans": "x-azab"
@@ -35269,15 +35267,13 @@
 		"mrp4": "fonġi-i-dan @ Nase? @ 3POSS.SG-ABL @ noun @ "
 	},
 	{
-		"trans": "x",
-		"mrp1": "x@@@@"
+		"trans": "x"
 	},
 	{
 		"trans": "x-x-pirri"
 	},
 	{
-		"trans": "x",
-		"mrp1": "x@@@@"
+		"trans": "x"
 	},
 	{
 		"trans": "x[",
@@ -35477,8 +35473,7 @@
 		"mrp6": "na @ weiden @ .ABS @ verb @ "
 	},
 	{
-		"trans": "x",
-		"mrp1": "x@@@@"
+		"trans": "x"
 	},
 	{
 		"trans": "𒀹",
@@ -78587,8 +78582,7 @@
 		"mrp7": "Pu[ @ GN @  @ noun @ "
 	},
 	{
-		"trans": "x",
-		"mrp1": "x@@@@"
+		"trans": "x"
 	},
 	{
 		"trans": "x ]",
@@ -78603,20 +78597,14 @@
 		"mrp3": "x AL @  @ .ABS @ verb @ "
 	},
 	{
-		"trans": "x x",
-		"mrp1": "x x @  @ .ABS @ noun @ ",
-		"mrp2": "x x @  @ .ABS @ ADJ @ ",
-		"mrp3": "x x @  @ .ABS @ verb @ "
+		"trans": "x x"
 	},
 	{
 		"trans": "x x[",
 		"mrp1": "] [ @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "x x",
-		"mrp1": "x x @  @ .ABS @ noun @ ",
-		"mrp2": "x x @  @ .ABS @ ADJ @ ",
-		"mrp3": "x x @  @ .ABS @ verb @ "
+		"trans": "x x"
 	},
 	{
 		"trans": "x(-)kinuni",
@@ -79070,8 +79058,7 @@
 		"mrp2": "x-felz-a-b @  @ INT-b @ verb @ "
 	},
 	{
-		"trans": "x-x",
-		"mrp1": "x-x @  @  @ noun @ "
+		"trans": "x-x"
 	},
 	{
 		"trans": "x-xUD",
@@ -79199,8 +79186,7 @@
 		"trans": "x-x-fan"
 	},
 	{
-		"trans": "x-x-x",
-		"mrp1": "x-x-x @  @  @ noun @ "
+		"trans": "x-x-x"
 	},
 	{
 		"trans": "x-x-x-ārġa"
@@ -79327,8 +79313,7 @@
 		"mrp1": "]ḫa[ @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "x",
-		"mrp1": "x@@@@"
+		"trans": "x"
 	},
 	{
 		"trans": "x-kēmištiž"
@@ -79463,8 +79448,7 @@
 		"mrp2": "x[ @ ? @  @ unclear @ "
 	},
 	{
-		"trans": "x",
-		"mrp1": "x@@@@"
+		"trans": "x"
 	},
 	{
 		"trans": "s]ablungi",

@@ -2136,7 +2136,7 @@
 <w trans="pa]lianibi" mrp1="Palia-ne-ve @ GN @ RELAT.SG-GEN @ noun @ "><d>URU</d>pa<del_fin/>-li-ia-ni-bi</w>
 <w trans="tax[" mrp1="ta[ @ u.B. @ @ unclear @ " mrp2="Ta[ @ GN @ @ noun @ " mrp3="Ta[ @ DN @ @ noun @ "><d>URU</d>ta-x<del_in/></w>
 <w trans="x-fax[" mrp1="]fa[ @ u.B. @ @ unclear @ "><d>URU</d>x-wa-x<del_in/><note c="Alternativ wäre auch URU-⸢ni⸣-wa-x[ nicht gänzlich auszuschließen, allerdings wäre dann die Verwendung von WA ohne Subskription bemerkenswert. Das WA ohne Subskription deutet auf ein vorangehendes /u/ hin, was für einen Ortsnamen spräche."/></w>
-<w trans="x-x-x" mrp1="x-x-x @ @ @ noun @ "><d>URU</d>x-x-x</w>
+<w trans="x-x-x"><d>URU</d>x-x-x</w>
 <w trans="x[" mrp1="ḫu[ @ u.B. @ @ unclear @ " mrp2="x[ @ ? @ @ unclear @ "><d>URU</d>x<del_in/></w>
 <w trans="s[i" mrp1="si[ @ u.B. @ @ unclear @ " mrp2="Si[ @ GN @ @ noun @ " mrp3="si[ @ u.B. @ .ABS @ unclear @ "><d>URU</d>z<del_in/>i-</w>
 <w trans="sarmadenin" mrp1="Sarmade-ne-n @ GN @ RELAT.SG-ABL/INS @ noun @ "><d>URU</d>za-ar-ma-te-ni-in</w>
@@ -6224,7 +6224,7 @@
 <w trans="fūwa" mrp1="fuwi-a @ u.B. @ ESS @ noun @ "><laes_in/>wu<subscr c="ú"/><laes_fin/>-ú-wa</w>
 <w trans="x-lu[" mrp1="]lu[ @ u.B. @ @ noun @ "><laes_in/>x-lu<laes_fin/>-<del_in/></w>
 <w trans="x-šen"><laes_in/>x-še-en<laes_fin/></w>
-<w trans="x" mrp1="x@@@@"><laes_in/>x<laes_fin/></w>
+<w trans="x"><laes_in/>x<laes_fin/></w>
 <w trans="x-azab"><laes_in/>x<laes_fin/>-a-za-ap</w>
 <w trans="x-pitti"><laes_in/>x<laes_fin/>-bi-it-ti</w>
 <w trans="x-rabōniž"><laes_in/>x<laes_fin/>-ra-<laes_in/>pu-u<laes_fin/>-ni-iš</w>
@@ -6729,9 +6729,9 @@
 <w trans="fori" mrp1="fori @ Blick @ .ABS @ noun @ " mrp2="for-i @ sehen @ ANTIP @ verb @ " mrp3="fori @ angesichts @ @ POST @ " mrp4="for-i @ sehen @ { a → ANTIP} { b → TR.IMP} @ verb @ " mrp5="pori @ u.B. @ .ABS @ noun @ " mrp6="for-i @ sehen @ TR.IMP @ verb @ " mrp7="for-i @ sehen @ { a → TR.IMP} { b → ANTIP} @ verb @ " mrp8="fori @ angesichts @ @ PREP @ "><ras_in/>wu<subscr c="u"/><ras_fin/>-ri</w>
 <w trans="fodiġi" mrp1="fod+i+ġe @ u.B. @ .ABS @ noun @ "><ras_in/>wu<subscr c="u"/><ras_fin/>-ti-ḫi<note c="Die Subskription war urpsrünglich ein immer noch deutlich erkennbaren PU."/></w>
 <w trans="funġidan" mrp1="fonġi-da=n @ Nase? @ DIR=3SG.ABS @ noun @ " mrp2="fonġi-dan @ Nase? @ ABL @ noun @ " mrp3="fonġi-i-da=n @ Nase? @ 3POSS.SG-DIR=3SG.ABS @ noun @ " mrp4="fonġi-i-dan @ Nase? @ 3POSS.SG-ABL @ noun @ "><ras_in/>wu<subscr c="ú"/>-un<ras_fin/>-ḫi-ta-an</w>
-<w trans="x" mrp1="x@@@@"><ras_in/>x</w>
+<w trans="x"><ras_in/>x</w>
 <w trans="x-x-pirri"><ras_in/>x-x<corr c="?"/>-bi-ir-ri<ras_fin/></w>
-<w trans="x" mrp1="x@@@@"><ras_in/>x<ras_fin/></w>
+<w trans="x"><ras_in/>x<ras_fin/></w>
 <w trans="x[" mrp1="ḫu[ @ u.B. @ @ unclear @ " mrp2="x[ @ ? @ @ unclear @ "><ras_in/>x<ras_fin/><del_in/></w>
 <w trans="sōīb" mrp1="so-i-b @ u.B. @ ANTIP-b @ verb @ " mrp2="soi-v @ u.B. @ 2POSS.SG.ABS @ noun @ "><ras_in/>zu-u-i-ip<ras_fin/></w>
 <w trans="sulūla(-)x-x[" mrp1="sol-ol-a @ binden @ { a → ol-INT} { b → ol-3A.SG} @ verb @ " mrp2="sulula[ @ u.B. @ @ noun @ " mrp3="sululi-a @ u.B. @ ESS @ noun @ "><ras_in/>zu<ras_fin/>-lu-ú-<laes_in/>la<laes_fin/>(-)x-x<del_in/></w>
@@ -6770,7 +6770,7 @@
 <w trans="NI" mrp1="NI @ @ .ABS @ noun @ " mrp2="NI @ @ .ABS @ ADJ @ " mrp3="NI @ @ .ABS @ verb @ "><ras_in/>〈〈<c type="sign">NI</c>〉〉<ras_fin/></w>
 <w trans="ŠE" mrp1="ŠE @ @ .ABS @ noun @ " mrp2="ŠE @ @ .ABS @ ADJ @ " mrp3="ŠE @ @ .ABS @ verb @ "><ras_in/>〈〈<c type="sign">ŠE</c></w>
 <w trans="na" mrp1="nai @ u.B. @ { a → .ABS} { b → } @ noun @ " mrp2="na-a @ weiden @ { a → INT} { b → INT.IMP} { c → ESS} { d → 3A.SG} { e → INS} @ verb @ " mrp3="nu-a @ u.B. @ { a → INT} { b → INT.IMP} { c → ESS} { d → 3A.SG} { e → INS} @ verb @ " mrp4="na-i-a @ weiden @ TR-3A.SG @ verb @ " mrp5="nu-i-a @ u.B. @ TR-3A.SG @ verb @ " mrp6="na @ weiden @ .ABS @ verb @ "><ras_in/>〈〈na〉〉<ras_fin/></w>
-<w trans="x" mrp1="x@@@@"><ras_in/>〈〈x</w>
+<w trans="x"><ras_in/>〈〈x</w>
 <w trans="𒀹" mrp1="𒀹 @ @ .ABS @ noun @ " mrp2="𒀹 @ @ .ABS @ ADJ @ " mrp3="𒀹 @ @ .ABS @ verb @ "><ras_in/>𒀹<ras_fin/></w>
 <w trans="]" mrp1="a[ @ u.B. @ @ unclear @ " mrp2="NIN.É.GAL @ DN @ @ noun @ D" mrp3="] @ @ @ verb @ "><sGr><del_fin/></sGr></w>
 <w trans="[" mrp1="Teššob @ DN @ .ABS @ noun @ " mrp2="KI.MIN @ dito @ @ unclear @ " mrp3="ai=ma @ falls; wenn @ =CON @ CONJ @ " mrp4="ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ " mrp5="ao @ Siehe! @ @ INTJ @ " mrp6="x[ @ ? @ @ noun @ " mrp7="šal+a+nni @ u.B. @ .ABS @ noun @ (D)" mrp8="U.GUR @ DN @ @ noun @ D" mrp9="[ @ DN @ @ noun @ " mrp10="[ @ GN @ @ noun @ " mrp11="] @ DN @ @ noun @ " mrp12="x[ @ DN @ @ noun @ " mrp13="x[ @ DN @ .ABS @ noun @ "><sGr><del_in/></sGr></w>
@@ -15896,12 +15896,12 @@
 <w trans="fūru" mrp1="fur-u @ sehen? @ MED @ verb @ ">wu<subscr c="ú"/>-ú-ru</w>
 <w trans="fūšše" mrp1="pušše @ u.B. @ .ABS @ noun @ " mrp2="fušše @ u.B. @ .ABS @ noun @ " mrp3="pošši @ u.B. @ .ABS @ noun @ ">wu<subscr c="ú"/>-ú-uš-še</w>
 <w trans="fux[" mrp1="fo[ @ u.B. @ @ unclear @ " mrp2="pu[ @ u.B. @ @ unclear @ " mrp3="fu[ @ u.B. @ @ unclear @ " mrp4="pu[ @ u.B. @ @ noun @ " mrp5="po[ @ u.B. @ @ unclear @ " mrp6="fu[ @ u.B. @ @ noun @ " mrp7="Pu[ @ GN @ @ noun @ ">wu<subscr c="ú"/><corr c="?"/>-x<del_in/><note c="Nach der Autographie handelt es sich eher eher um ein subskribiertes Ú. Nach dem Foto scheint ein E und somit we|e nicht ausgeschlossen zu sein."/></w>
-<w trans="x" mrp1="x@@@@">x</w>
+<w trans="x">x</w>
 <w trans="x ]" mrp1="x @ @ .ABS @ noun @ " mrp2="x @ @ .ABS @ ADJ @ " mrp3="x @ @ .ABS @ verb @ ">x <del_fin/></w>
 <w trans="x AL" mrp1="x AL @ @ .ABS @ noun @ " mrp2="x AL @ @ .ABS @ ADJ @ " mrp3="x AL @ @ .ABS @ verb @ ">x <laes_in/><c type="sign">AL</c><corr c="?"/><laes_fin/></w>
-<w trans="x x" mrp1="x x @ @ .ABS @ noun @ " mrp2="x x @ @ .ABS @ ADJ @ " mrp3="x x @ @ .ABS @ verb @ ">x x</w>
+<w trans="x x">x x</w>
 <w trans="x x[" mrp1="] [ @ u.B. @ @ unclear @ ">x x<del_in/></w>
-<w trans="x x" mrp1="x x @ @ .ABS @ noun @ " mrp2="x x @ @ .ABS @ ADJ @ " mrp3="x x @ @ .ABS @ verb @ ">x x<note c="Möglicherweise ist diese Zeile die gleiche wie die folgende, d. h., diese Zeichen bilden das Ende von {€4} Rs. III 1′."/></w>
+<w trans="x x">x x<note c="Möglicherweise ist diese Zeile die gleiche wie die folgende, d. h., diese Zeichen bilden das Ende von {€4} Rs. III 1′."/></w>
 <w trans="x(-)kinuni" mrp1="x(-)kin-on-i @ @ on-ANTIP @ verb @ ">x(-)<laes_in/>ki<laes_fin/>-nu-<laes_in/>ni<laes_fin/></w>
 <w trans="x(-)mašx-x[" mrp1="]maš[ @ u.B. @ @ unclear @ " mrp2="maš[ @ u.B. @ @ unclear @ ">x(-)<laes_in/>ma-aš<corr c="?"/><laes_fin/>-x-x<del_in/></w>
 <w trans="x(-)attarri" mrp1="att+ar+i-ne @ u.B. @ ABL/INS @ noun @ " mrp2="att+ar+i-ne-e @ u.B. @ RELAT.SG-DIR/LOC @ noun @ ">x(-)at-<laes_in/>tar<corr c="?"/><laes_fin/>-ri</w>
@@ -16023,7 +16023,7 @@
 <w trans="x-uššulašti">x-uš-šu-la-aš-ti</w>
 <w trans="x-fāža[n(-)" mrp1="]-iffe-až-a=an @ u.B. @ 1POSS-PL-DAT/ESS=CON @ noun @ " mrp2="]-iffe-až-a=n @ u.B. @ 1POSS-PL-DAT/ESS=3PL.ABS @ noun @ " mrp3="]važ+a+n[ @ u.B. @ @ noun @ " mrp4="]važi-a=an @ u.B. @ ESS=CON @ noun @ " mrp5="]važi-a=n @ u.B. @ ESS=3SG.ABS @ noun @ ">x-wa<subscr c="a"/>-a-ša-a<del_in/>n(-)</w>
 <w trans="x-felzab" mrp1="x-felzab @ @ @ noun @ " mrp2="x-felz-a-b @ @ INT-b @ verb @ ">x-we<subscr c="e"/>-el-za-ap</w>
-<w trans="x-x" mrp1="x-x @ @ @ noun @ ">x-x</w>
+<w trans="x-x">x-x</w>
 <w trans="x-xUD" mrp1="x-xUD @ @ @ noun @ ">x-x-<c type="sign">UD</c><corr c="?"/></w>
 <w trans="x-x-[š]i" mrp1="]ši @ u.B. @ .ABS @ noun @ " mrp2="]š-i @ u.B. @ ANTIP @ verb @ ">x-x-<del_in/>š<del_fin/>i<corr c="?"/><note c="Ein WA (ohne Subskription) oder ein ME wäre auch möglich."/></w>
 <w trans="x-x-āḫx[" mrp1="]aḫ[ @ u.B. @ @ unclear @ ">x-x-<laes_in/>a-aḫ<laes_fin/>-x<del_in/></w>
@@ -16058,7 +16058,7 @@
 <w trans="x-x-un">x-x-un</w>
 <w trans="x-x-ušš[u" mrp1="]uššu[ @ u.B. @ @ unclear @ ">x-x-uš<corr c="?"/>-š<del_in/>u<corr c="?"/>-</w>
 <w trans="x-x-fan">x-x-wa-<laes_in/>an<laes_fin/></w>
-<w trans="x-x-x" mrp1="x-x-x @ @ @ noun @ ">x-x-x</w>
+<w trans="x-x-x">x-x-x</w>
 <w trans="x-x-x-ārġa">x-x-x-<laes_in/>a<corr c="?"/><laes_fin/>-ar-ḫa</w>
 <w trans="x-x-x-ippaž">x-x-x-<laes_in/>ip<laes_fin/>-pa-aš<corr c="?"/></w>
 <w trans="x-x-x-ši(-)[" mrp1="]ši(-)[ @ u.B. @ @ unclear @ ">x-x-x-<laes_in/>ši<laes_fin/>(-)<del_in/><note c="Vor dem ŠI könnte ein EŠ oder aber auch ein MEŠ stehen."/></w>
@@ -16096,7 +16096,7 @@
 <w trans="x-šulda">x-šu-ul-ta</w>
 <w trans="x-šūdāġi">x-šu-ú-da-a-ḫi</w>
 <w trans="x-ḫāx[" mrp1="]ḫa[ @ u.B. @ @ unclear @ ">x-ḫa-a-x<del_in/></w>
-<w trans="x" mrp1="x@@@@">x<corr c="?"/></w>
+<w trans="x">x<corr c="?"/></w>
 <w trans="x-kēmištiž">x<corr c="?"/>-ke-e-mi-iš-ti-iš<note c="Auf dem Foto sind nach dem TA Spuren zu erkennen, die ein Zeichen darstellen könnten. Die Autographie gibt den Kopf eines senkrechten Keils an. Dieses Zeichen würde direkt am TA und am folgenden KI stehen. Da auf dieser Tafel üblicherweise eine Lücke zwischen den einzelnen Wörtern erscheint und ein zusammenhängendes Wort aus morphologischen Gründen nicht zu begründen ist, könnte vielleicht erwogen werden, dass es sich bei den Spuren um ein gelöschtes Zeichen handeln könnte."/></w>
 <w trans="x-sianna" mrp1="siani-na @ u.B. @ RELAT.PL.ABS @ noun @ ">x<corr c="?"/>-zi-ia-an-na<note c="Es ist unklar, ob die Spuren vor dem ZI tatsächlich ein Keilschriftzeichen sind oder nur eine Beschädigung. Ist es eine Beschädigung, wäre das Wort nach rechts eingerückt."/></w>
 <w trans="x[" mrp1="ḫu[ @ u.B. @ @ unclear @ " mrp2="x[ @ ? @ @ unclear @ ">x<corr c="?"/><del_in/></w>
@@ -16124,7 +16124,7 @@
 <w trans="x[" mrp1="ḫu[ @ u.B. @ @ unclear @ " mrp2="x[ @ ? @ @ unclear @ ">x<del_in/><note c="Vielleicht auch KUR-ni-i[a."/></w>
 <w trans="x[" mrp1="ḫu[ @ u.B. @ @ unclear @ " mrp2="x[ @ ? @ @ unclear @ ">x<del_in/><note c="Vielleicht ein I oder DA? Zu einem ḪÉ, sofern es in üblicher Weise geschrieben wäre, passen die Zeichenspuren nicht."/></w>
 <w trans="x[" mrp1="ḫu[ @ u.B. @ @ unclear @ " mrp2="x[ @ ? @ @ unclear @ ">x<del_in/><note c="Vielleicht ein Worttrenner."/></w>
-<w trans="x" mrp1="x@@@@">x<ras_fin/></w>
+<w trans="x">x<ras_fin/></w>
 <w trans="s]ablungi" mrp1="sabl+ung+i @ u.B. @ .ABS @ noun @ ">z<del_fin/>a-ap-lu-un-ki</w>
 <w trans="s]iaruna" mrp1="s]iar-on-a @ @ { a → on-3A.SG} { b → on-INT} @ verb @ ">z<del_fin/>i-ia-ru-na</w>
 <w trans="s]ikkuza" mrp1="sikkuzi-a @ u.B. @ ESS @ noun @ ">z<del_fin/>i-ik-ku-za</w>
