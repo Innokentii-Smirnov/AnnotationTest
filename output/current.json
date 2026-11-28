@@ -3479,13 +3479,11 @@
 	},
 	{
 		"trans": "A-NA lilōri",
-		"mrp1": "A-NA lilori @  @  @ noun @ ",
-		"mrp2": "A-NA lilor-i @  @ ANTIP @ verb @ "
+		"mrp1": "A-NA lilōri @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA ḫārišta[šši",
-		"mrp1": "A-NA ḫarišta[šši @  @  @ noun @ ",
-		"mrp2": "A-NA ḫarišta[šš-i @  @ ANTIP @ verb @ "
+		"mrp1": "A-NA ḫārišta[šši @  @  @ unclear @ "
 	},
 	{
 		"trans": "PA-NI IŠKUR",
@@ -3504,96 +3502,87 @@
 	},
 	{
 		"trans": "A-N]A˽PA-NI tag[idu",
-		"mrp1": "A-N]A˽PA-NI tag[idu @  @  @ noun @ ",
-		"mrp2": "A-N]A˽PA-NI tag[id-u @  @ MED @ verb @ "
+		"mrp1": "A-N]A˽PA-NI tag[idu @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA ]nubadig",
-		"mrp1": "A-NA ]nubadig @  @  @ noun @ "
+		"mrp1": "A-NA ]nubadig @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA ]ḫebad",
-		"mrp1": "A-NA ]ḫebad @  @  @ noun @ "
+		"mrp1": "A-NA ]ḫebad @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA IŠKUR",
-		"mrp1": "A-NA IŠKUR @  @  @ noun @ "
+		"mrp1": "A-NA IŠKUR @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA adammira",
-		"mrp1": "A-NA adammir-a @  @ { a → ESS} { b → DAT} @ noun @ ",
-		"mrp2": "A-NA adammir-a @  @ INT @ verb @ "
+		"mrp1": "A-NA adammira @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA abade",
-		"mrp1": "A-NA abad-e @  @ { a → DIR/LOC} { b → GEN} @ noun @ "
+		"mrp1": "A-NA abade @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA alġižuwa",
-		"mrp1": "A-NA alġižu-wa @  @ DAT @ noun @ ",
-		"mrp2": "A-NA alġižuw-a @  @ INT @ verb @ "
+		"mrp1": "A-NA alġižuwa @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA argāba",
-		"mrp1": "A-NA argab-a @  @ { a → ESS} { b → DAT} @ noun @ ",
-		"mrp2": "A-NA argab-a @  @ INT @ verb @ "
+		"mrp1": "A-NA argāba @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA le]llōri",
-		"mrp1": "A-NA le]llori @  @  @ noun @ ",
-		"mrp2": "A-NA le]llor-i @  @ ANTIP @ verb @ "
+		"mrp1": "A-NA le]llōri @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA nanni",
-		"mrp1": "A-NA nanni @  @  @ noun @ ",
-		"mrp2": "A-NA nann-i @  @ ANTIP @ verb @ "
+		"mrp1": "A-NA nanni @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA ninatta",
-		"mrp1": "A-NA -ni--na=tta @  @ RELAT.SG-.ABS-RELAT.PL=1SG @ noun @ ",
-		"mrp2": "A-NA nin-a=tta @  @ INT=1SG @ verb @ "
+		"mrp1": "A-NA ninatta @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA ḫilašši",
-		"mrp1": "A-NA ḫilašši @  @  @ noun @ ",
-		"mrp2": "A-NA ḫilašš-i @  @ ANTIP @ verb @ "
+		"mrp1": "A-NA ḫilašši @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA ḫude[na]",
-		"mrp1": "A-NA ḫude[na] @  @  @ noun @ "
+		"mrp1": "A-NA ḫude[na] @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA ḫudena",
-		"mrp1": "A-NA ḫud-e-na @  @ { a → DIR/LOC-RELAT.PL} { b → GEN-RELAT.PL} @ noun @ ",
-		"mrp2": "A-NA ḫuden-a @  @ INT @ verb @ "
+		"mrp1": "A-NA ḫudena @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA ḫebad",
-		"mrp1": "A-NA ḫebad @  @  @ noun @ "
+		"mrp1": "A-NA ḫebad @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA āġrušḫi]",
-		"mrp1": "A-NA aġrušḫi] @  @  @ noun @ "
+		"mrp1": "A-NA āġrušḫi] @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA NINDA.SIG",
-		"mrp1": "A-NA NINDA.SIG @  @  @ noun @ "
+		"mrp1": "A-NA NINDA.SIG @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA NINDA.GUR.RA",
-		"mrp1": "A-NA NINDA.GUR.RA @  @  @ noun @ "
+		"mrp1": "A-NA NINDA.GUR.RA @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA NINDA.GUR.R]A",
-		"mrp1": "A-NA NINDA.GUR.R]A @  @  @ noun @ "
+		"mrp1": "A-NA NINDA.GUR.R]A @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-NA NINDA.SIG",
-		"mrp1": "A-NA NINDA.SIG @  @  @ noun @ "
+		"mrp1": "A-NA NINDA.SIG @  @  @ unclear @ "
 	},
 	{
 		"trans": "A-WA-AT",
-		"mrp1": "A-WA-AT @  @  @ noun @ "
+		"mrp1": "A-WA-AT @  @  @ unclear @ "
 	},
 	{
 		"trans": "IT-TI lel[luri",
@@ -3761,7 +3750,7 @@
 	},
 	{
 		"trans": "A",
-		"mrp1": "A@@@@"
+		"mrp1": "A @  @  @ unclear @ "
 	},
 	{
 		"trans": "A[N",
@@ -31389,7 +31378,7 @@
 	},
 	{
 		"trans": "1",
-		"mrp1": "1@@@@"
+		"mrp1": "1 @  @  @ unclear @ "
 	},
 	{
 		"trans": "1-x-ni"
@@ -31400,7 +31389,7 @@
 	},
 	{
 		"trans": "1",
-		"mrp1": "1@@@@"
+		"mrp1": "1 @  @  @ unclear @ "
 	},
 	{
 		"trans": "2",
@@ -31468,7 +31457,7 @@
 	},
 	{
 		"trans": "5",
-		"mrp1": "5@@@@"
+		"mrp1": "5 @  @  @ unclear @ "
 	},
 	{
 		"trans": "6",
@@ -31480,7 +31469,7 @@
 	},
 	{
 		"trans": "8",
-		"mrp1": "8@@@@"
+		"mrp1": "8 @  @  @ unclear @ "
 	},
 	{
 		"trans": "["
@@ -31493,7 +31482,7 @@
 	},
 	{
 		"trans": "n",
-		"mrp1": "n@@@@"
+		"mrp1": "n @  @  @ unclear @ "
 	},
 	{
 		"trans": "tēlu",
@@ -35288,7 +35277,7 @@
 	},
 	{
 		"trans": "===",
-		"mrp1": "=== @  @  @ noun @ "
+		"mrp1": "=== @  @  @ unclear @ "
 	},
 	{
 		"trans": "āġru[šḫi",
@@ -57624,7 +57613,7 @@
 	},
 	{
 		"trans": "luž",
-		"mrp1": "luž @  @ .ABS @ noun @ "
+		"mrp1": "luž @  @  @ unclear @ "
 	},
 	{
 		"trans": "m]ānuzu[n]na",
@@ -74267,7 +74256,7 @@
 	},
 	{
 		"trans": "x-alal",
-		"mrp1": "x-alal @  @  @ noun @ "
+		"mrp1": "]alal @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-ax(-)x-x",
@@ -74320,8 +74309,7 @@
 	},
 	{
 		"trans": "x-kōzu",
-		"mrp1": "x-kozu @  @  @ noun @ ",
-		"mrp2": "x-koz-u @  @ MED @ verb @ "
+		"mrp1": "]kōzu @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-lēni"
@@ -74334,7 +74322,7 @@
 	},
 	{
 		"trans": "x-naž",
-		"mrp1": "x-n-až @  @ RELAT.PL-PL @ noun @ "
+		"mrp1": "]naž @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-na"
@@ -74375,7 +74363,7 @@
 	},
 	{
 		"trans": "x-ul",
-		"mrp1": "x-ul @  @  @ noun @ "
+		"mrp1": "]ul @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-unzi"
@@ -74442,8 +74430,7 @@
 	},
 	{
 		"trans": "x-ab",
-		"mrp1": "x-ab @  @  @ noun @ ",
-		"mrp2": "x--a-b @  @ INT-b @ verb @ "
+		"mrp1": "]ab @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-parža"
@@ -74464,13 +74451,11 @@
 	},
 	{
 		"trans": "x-elri",
-		"mrp1": "x-elri @  @  @ noun @ ",
-		"mrp2": "x-elr-i @  @ ANTIP @ verb @ "
+		"mrp1": "]elri @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-enni",
-		"mrp1": "x-enni @  @  @ noun @ ",
-		"mrp2": "x-enn-i @  @ ANTIP @ verb @ "
+		"mrp1": "]enni @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-eġra"
@@ -74561,8 +74546,7 @@
 	},
 	{
 		"trans": "x-ri",
-		"mrp1": "x-ri @  @ RELAT.SG @ noun @ ",
-		"mrp2": "x-r-i @  @ ANTIP @ verb @ "
+		"mrp1": "]ri @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-ri[",
@@ -74636,15 +74620,14 @@
 	},
 	{
 		"trans": "x-felzab",
-		"mrp1": "x-felzab @  @  @ noun @ ",
-		"mrp2": "x-felz-a-b @  @ INT-b @ verb @ "
+		"mrp1": "]felzab @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-x"
 	},
 	{
 		"trans": "x-xUD",
-		"mrp1": "x-xUD @  @  @ noun @ "
+		"mrp1": "]UD @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-x-[š]i",
@@ -74691,8 +74674,7 @@
 	},
 	{
 		"trans": "x-x-uīb",
-		"mrp1": "x-x-uib @  @  @ noun @ ",
-		"mrp2": "x-x-u-i-b @  @ ANTIP-b @ verb @ "
+		"mrp1": "]uīb @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-x-akkiappō[",
@@ -74746,8 +74728,7 @@
 	},
 	{
 		"trans": "x-x-runa",
-		"mrp1": "x-x-ru-na @  @ RELAT.PL @ noun @ ",
-		"mrp2": "x-x-run-a @  @ INT @ verb @ "
+		"mrp1": "]runa @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-x-ta"
@@ -74849,8 +74830,7 @@
 	},
 	{
 		"trans": "x-šex-x-x-ian",
-		"mrp1": "x-šex-x-x-i=an @  @ 3=CON @ noun @ ",
-		"mrp2": "x-šex-x-x--i=an @  @ ANTIP=CON @ verb @ "
+		"mrp1": "]šex-x-x-ian @  @  @ unclear @ "
 	},
 	{
 		"trans": "x-šežex[",
@@ -92666,11 +92646,11 @@
 	},
 	{
 		"trans": "…",
-		"mrp1": "…@@@@"
+		"mrp1": "… @  @  @ unclear @ "
 	},
 	{
 		"trans": "…]",
-		"mrp1": "…]@@@@"
+		"mrp1": "…] @  @  @ unclear @ "
 	},
 	{
 		"trans": "tubanzig[iffa]",
