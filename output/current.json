@@ -1,7 +1,6 @@
 [
 	{
-		"trans": "(-)[",
-		"mrp1": "(-)[ @ u.B. @  @ unclear @ "
+		"trans": "(-)["
 	},
 	{
 		"trans": "(-)a]lga",
@@ -4621,20 +4620,7 @@
 		"mrp9": "ḫarbi-a @ u.B. @ ESS @ noun @ "
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
 		"trans": "[a]tta[umine",
@@ -4806,8 +4792,7 @@
 		"mrp1": "Nippilova-a @ GN @ ESS @ noun @ "
 	},
 	{
-		"trans": "x-x[",
-		"mrp1": "x[ @ ? @  @ noun @ "
+		"trans": "x-x["
 	},
 	{
 		"trans": "kiš[ši(-)",
@@ -5170,20 +5155,7 @@
 		"mrp1": "Ḫebad-ve-na @ DN @ GEN-RELAT.PL.ABS @ noun @ D"
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
 		"trans": "[irveena",
@@ -8046,19 +8018,13 @@
 		"mrp1": "pižaiža+p+ḫe @ zum Berg Pižaiža gehörig @ .ABS @ ADJ @ "
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "sāmina",
@@ -9614,9 +9580,7 @@
 		"mrp1": "ḫatt+o+ġe-ne-da @ hethitisch; zu Ḫattuša gehörig @ RELAT.SG-DIR @ ADJ @ "
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "KÚR.KÚR-id",
@@ -9823,9 +9787,7 @@
 		"mrp2": "ke[ @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "irri[b",
@@ -10244,22 +10206,16 @@
 		"mrp1": "Fazanigar-ve-až @ PN @ GEN-ERG @ noun @ "
 	},
 	{
-		"trans": "x-x[",
-		"mrp1": "x[ @ ? @  @ noun @ "
+		"trans": "x-x["
 	},
 	{
-		"trans": "x-x[",
-		"mrp1": "x[ @ ? @  @ noun @ "
+		"trans": "x-x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "sāza[lla",
@@ -10821,9 +10777,7 @@
 		"trans": "x-x-x"
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "s[i",
@@ -11059,20 +11013,7 @@
 		"mrp1": "Ninuwa-ve @ GN @ GEN @ noun @ "
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
 		"trans": "kumm[i",
@@ -11230,9 +11171,7 @@
 		"mrp1": "Purandi-ne-ž=l @ GN @ RELAT.SG-ERG=3PL.ABS @ noun @ "
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "sū[waḫḫu",
@@ -11283,20 +11222,7 @@
 		"mrp5": "ašši-i-a=tta @  @ 3POSS.SG-ESS=1SG.ABS @ noun @ "
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
 		"trans": "kurgutt[unni",
@@ -11454,10 +11380,7 @@
 		"mrp1": "Ḫazalmuna @ GN @ .ABS @ noun @ "
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
 		"trans": "](-)E",
@@ -16566,9 +16489,7 @@
 		"mrp2": "]f-ož-i @ u.B. @ PST-ANTIP @ verb @ "
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
 		"trans": "]x-lidužimaru",
@@ -16618,9 +16539,7 @@
 		"mrp5": "]ḫi @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
 		"trans": "]sani",
@@ -16940,10 +16859,7 @@
 		"mrp2": "Tado.Ḫeba=an @ PN @ .ABS=CON @ noun @ "
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
 		"trans": "]než",
@@ -17015,52 +16931,28 @@
 		"mrp6": "ḫill-i-a-šše @ mitteilen @ TR-3A.SG-NMLZ.ABS @ verb @ "
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
 		"trans": "]nubadig",
@@ -17080,31 +16972,23 @@
 		"mrp1": "]enin-aw-ž @  @ 1A-PL @ verb @ "
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
 		"trans": "]x KÚR-ni x[",
 		"mrp1": "] KÚR-ni [ @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "]x x",
-		"mrp1": "] [ @ u.B. @  @ unclear @ "
+		"trans": "]x x"
 	},
 	{
-		"trans": "]x x",
-		"mrp1": "] [ @ u.B. @  @ unclear @ "
+		"trans": "]x x"
 	},
 	{
-		"trans": "]x x[",
-		"mrp1": "] [ @ u.B. @  @ unclear @ "
+		"trans": "]x x["
 	},
 	{
-		"trans": "]x(-)",
-		"mrp1": "]x(-) @  @ .ABS @ noun @ ",
-		"mrp2": "]x(-) @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x(-) @  @ .ABS @ verb @ "
+		"trans": "]x(-)"
 	},
 	{
 		"trans": "]x(-)[ḫ]ōria",
@@ -21646,8 +21530,7 @@
 		"mrp1": "]vuni-a @ u.B. @ ESS @ noun @ "
 	},
 	{
-		"trans": "]x-x",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "]x-x"
 	},
 	{
 		"trans": "]x-x(-)x-užiaž",
@@ -21891,8 +21774,7 @@
 		"mrp1": "]x-ve-na @ ? @ GEN-RELAT.PL.ABS @ noun @ "
 	},
 	{
-		"trans": "]x-x-x",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "]x-x-x"
 	},
 	{
 		"trans": "]x-x-x-el",
@@ -21912,8 +21794,7 @@
 		"mrp1": "]ni(-)[ @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "]x-x-x[",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "]x-x-x["
 	},
 	{
 		"trans": "]x-x-uni",
@@ -21945,12 +21826,10 @@
 		"mrp2": "]ḫ-i @ u.B. @ ANTIP @ verb @ "
 	},
 	{
-		"trans": "]x-x[",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "]x-x["
 	},
 	{
-		"trans": "]x-x",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "]x-x"
 	},
 	{
 		"trans": "]x-sašša[r",
@@ -22580,9 +22459,7 @@
 		"mrp4": "]ḫi-i-da @ u.B. @ 3POSS.SG-DIR @ noun @ "
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
 		"trans": "]x(-)ta(-)[",
@@ -22611,8 +22488,7 @@
 		"mrp2": "]elmi @ u.B. @ .ABS @ noun @ "
 	},
 	{
-		"trans": "]x-x",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "]x-x"
 	},
 	{
 		"trans": "]x-x-uža",
@@ -22620,101 +22496,59 @@
 		"mrp2": "]-ož-a @ u.B. @ PST-3A.SG @ verb @ "
 	},
 	{
-		"trans": "]x[",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "]x["
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x[",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "]x["
 	},
 	{
-		"trans": "]x[",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "]x["
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
-		"trans": "]x",
-		"mrp1": "]ta @ u.B. @  @ unclear @ ",
-		"mrp2": "]x @ ? @  @ unclear @ "
+		"trans": "]x"
 	},
 	{
 		"trans": "]ḫinēra",
 		"mrp1": "]ḫi-ne-ra @  @ RELAT.SG-COM @ noun @ "
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
 		"trans": "[ (-)]lābeški",
@@ -22729,10 +22563,7 @@
 		"mrp2": "]pini-na=m @ u.B. @ RELAT.PL.ABS=CON @ noun @ "
 	},
 	{
-		"trans": "[ ]",
-		"mrp1": "[  @  @ .ABS @ noun @ ",
-		"mrp2": "[  @  @ .ABS @ ADJ @ ",
-		"mrp3": "[  @  @ .ABS @ verb @ "
+		"trans": "[ ]"
 	},
 	{
 		"trans": "[ ](-)ōšše",
@@ -23181,212 +23012,43 @@
 		"mrp1": "Kažiari-ne=l @ GN @ ABL/INS=3PL.ABS @ noun @ "
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
 		"trans": "[n",
@@ -27369,9 +27031,7 @@
 		"mrp1": "Tažmiž @ DN @ .ABS @ noun @ "
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "[IŠTAR",
@@ -27382,36 +27042,10 @@
 		"mrp1": "Šavoška @ DN @  @ noun @ "
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
 		"trans": "[iškalli]",
@@ -27846,20 +27480,7 @@
 		"mrp2": "Ḫebad-ve-na @ DN @ GEN-RELAT.PL.ABS @ noun @ "
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
 		"trans": "[ab]irražul",
@@ -34786,20 +34407,7 @@
 		"mrp1": "8@@@@"
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
 		"trans": "14",
@@ -35260,9 +34868,7 @@
 		"trans": "x"
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "sōīb",
@@ -35466,26 +35072,10 @@
 		"mrp3": "𒀹 @  @ .ABS @ verb @ "
 	},
 	{
-		"trans": "]",
-		"mrp1": "a[ @ u.B. @  @ unclear @ ",
-		"mrp2": "NIN.É.GAL @ DN @  @ noun @ D",
-		"mrp3": "] @  @  @ verb @ "
+		"trans": "]"
 	},
 	{
-		"trans": "[",
-		"mrp1": "Teššob @ DN @ .ABS @ noun @ ",
-		"mrp2": "KI.MIN @ dito @  @ unclear @ ",
-		"mrp3": "ai=ma @ falls; wenn @ =CON @ CONJ @ ",
-		"mrp4": "ašš-i-ež @ (ab)waschen, reinigen @ AG-OPT @ verb @ ",
-		"mrp5": "ao @ Siehe! @  @ INTJ @ ",
-		"mrp6": "x[ @ ? @  @ noun @ ",
-		"mrp7": "šal+a+nni @ u.B. @ .ABS @ noun @ (D)",
-		"mrp8": "U.GUR @ DN @  @ noun @ D",
-		"mrp9": "[ @ DN @  @ noun @ ",
-		"mrp10": "[ @ GN @  @ noun @ ",
-		"mrp11": "] @ DN @  @ noun @ ",
-		"mrp12": "x[ @ DN @  @ noun @ ",
-		"mrp13": "x[ @ DN @ .ABS @ noun @ "
+		"trans": "["
 	},
 	{
 		"trans": "[ALA]M",
@@ -78565,10 +78155,7 @@
 		"trans": "x"
 	},
 	{
-		"trans": "x ]",
-		"mrp1": "x  @  @ .ABS @ noun @ ",
-		"mrp2": "x  @  @ .ABS @ ADJ @ ",
-		"mrp3": "x  @  @ .ABS @ verb @ "
+		"trans": "x ]"
 	},
 	{
 		"trans": "x AL",
@@ -78580,8 +78167,7 @@
 		"trans": "x x"
 	},
 	{
-		"trans": "x x[",
-		"mrp1": "] [ @ u.B. @  @ unclear @ "
+		"trans": "x x["
 	},
 	{
 		"trans": "x x"
@@ -78625,8 +78211,7 @@
 		"trans": "xAḪni"
 	},
 	{
-		"trans": "x-[",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "x-["
 	},
 	{
 		"trans": "x-[ ]turi",
@@ -79194,8 +78779,7 @@
 		"trans": "x-x-x-x-x-ian"
 	},
 	{
-		"trans": "x-x-x-x[",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "x-x-x-x["
 	},
 	{
 		"trans": "x-x-x-ḫi"
@@ -79204,12 +78788,10 @@
 		"trans": "x-x-x-pa"
 	},
 	{
-		"trans": "x-x-x[",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "x-x-x["
 	},
 	{
-		"trans": "x-x-x[",
-		"mrp1": "][ @ u.B. @  @ unclear @ "
+		"trans": "x-x-x["
 	},
 	{
 		"trans": "x-x-šen"
@@ -79236,16 +78818,13 @@
 		"trans": "x-x-tā"
 	},
 	{
-		"trans": "x-x[",
-		"mrp1": "x[ @ ? @  @ noun @ "
+		"trans": "x-x["
 	},
 	{
-		"trans": "x-x[",
-		"mrp1": "x[ @ ? @  @ noun @ "
+		"trans": "x-x["
 	},
 	{
-		"trans": "x-x[",
-		"mrp1": "x[ @ ? @  @ noun @ "
+		"trans": "x-x["
 	},
 	{
 		"trans": "x-sōruž"
@@ -79303,33 +78882,23 @@
 		"mrp1": "siani-na @ u.B. @ RELAT.PL.ABS @ noun @ "
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "x-nāže(-)x[",
 		"mrp1": "]-na-až-e @ u.B. @ RELAT.PL-PL-GEN @ noun @ "
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "x[ ]šal[i(-)",
@@ -79338,94 +78907,58 @@
 		"mrp3": "x[ ]šal[i(-) @  @ .ABS @ verb @ "
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
-		"trans": "x[",
-		"mrp1": "ḫu[ @ u.B. @  @ unclear @ ",
-		"mrp2": "x[ @ ? @  @ unclear @ "
+		"trans": "x["
 	},
 	{
 		"trans": "x"
