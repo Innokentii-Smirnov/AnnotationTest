@@ -16994,9 +16994,7 @@
 	},
 	{
 		"trans": "]akkarax-x-x",
-		"mrp1": "]akkarax-x-x @  @ .ABS @ noun @ ",
-		"mrp2": "]akkarax-x-x @  @ .ABS @ ADJ @ ",
-		"mrp3": "]akkarax-x-x @  @ .ABS @ verb @ "
+		"mrp1": "]akkara[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]nenuwattene[",
@@ -17092,15 +17090,11 @@
 	},
 	{
 		"trans": "]x x",
-		"mrp1": "]x x @  @ .ABS @ noun @ ",
-		"mrp2": "]x x @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x x @  @ .ABS @ verb @ "
+		"mrp1": "] [ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x x",
-		"mrp1": "]x x @  @ .ABS @ noun @ ",
-		"mrp2": "]x x @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x x @  @ .ABS @ verb @ "
+		"mrp1": "] [ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x x[",
@@ -17280,9 +17274,7 @@
 	},
 	{
 		"trans": "]x(-)kilu(-)x",
-		"mrp1": "]x(-)kilu(-)x @  @ .ABS @ noun @ ",
-		"mrp2": "]x(-)kilu(-)x @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x(-)kilu(-)x @  @ .ABS @ verb @ "
+		"mrp1": "](-)kilu(-)[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x(-)mi(-)[",
@@ -19969,9 +19961,7 @@
 	},
 	{
 		"trans": "]x-irri(-)x",
-		"mrp1": "]x-irri(-)x @  @ .ABS @ noun @ ",
-		"mrp2": "]x-irri(-)x @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-irri(-)x @  @ .ABS @ verb @ "
+		"mrp1": "]irri(-)[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-irrix[",
@@ -21687,9 +21677,7 @@
 	},
 	{
 		"trans": "]x-x-a(-)ux",
-		"mrp1": "]x-x-a(-)ux @  @ .ABS @ noun @ ",
-		"mrp2": "]x-x-a(-)ux @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-x-a(-)ux @  @ .ABS @ verb @ "
+		"mrp1": "]a(-)u[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-x-aḫḫinež",
@@ -26355,9 +26343,7 @@
 	},
 	{
 		"trans": "[ūttumaiaraš]x",
-		"mrp1": "[uttumaiaraš]x @  @ .ABS @ noun @ ",
-		"mrp2": "[uttumaiaraš]x @  @ .ABS @ ADJ @ ",
-		"mrp3": "[uttumaiaraš]x @  @ .ABS @ verb @ "
+		"mrp1": "[ūttumaiaraš][ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "[ūttuž",
@@ -31273,9 +31259,7 @@
 	},
 	{
 		"trans": "madix-x",
-		"mrp1": "madix-x @  @ .ABS @ noun @ ",
-		"mrp2": "madix-x @  @ .ABS @ ADJ @ ",
-		"mrp3": "madix-x @  @ .ABS @ verb @ "
+		"mrp1": "madi[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "massaġamma",
@@ -59729,9 +59713,7 @@
 	},
 	{
 		"trans": "kix",
-		"mrp1": "kix @  @ .ABS @ noun @ ",
-		"mrp2": "kix @  @ .ABS @ ADJ @ ",
-		"mrp3": "kix @  @ .ABS @ verb @ "
+		"mrp1": "ki[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "kix-x-pi"
@@ -61786,9 +61768,7 @@
 	},
 	{
 		"trans": "mādi(-)patx",
-		"mrp1": "madi(-)patx @  @ .ABS @ noun @ ",
-		"mrp2": "madi(-)patx @  @ .ABS @ ADJ @ ",
-		"mrp3": "madi(-)patx @  @ .ABS @ verb @ "
+		"mrp1": "mādi(-)pat[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "manzōra",
@@ -78675,7 +78655,7 @@
 	},
 	{
 		"trans": "x-ax(-)x-x",
-		"mrp1": "x-ax(-)x-x @  @  @ noun @ "
+		"mrp1": "]ax(-)[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "x-alġina"
@@ -78814,7 +78794,7 @@
 	},
 	{
 		"trans": "x-ḫa(-)x",
-		"mrp1": "x-ḫa(-)x @  @  @ noun @ "
+		"mrp1": "]ḫa(-)[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "x-ḫirunnina"
@@ -79087,7 +79067,7 @@
 	},
 	{
 		"trans": "x-x-li(-)x",
-		"mrp1": "x-x-li(-)x @  @  @ noun @ "
+		"mrp1": "]li(-)[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "x-x-rullēž"
@@ -82588,9 +82568,7 @@
 	},
 	{
 		"trans": "ux-ižalx",
-		"mrp1": "ux-ižalx @  @ .ABS @ noun @ ",
-		"mrp2": "ux-ižalx @  @ .ABS @ ADJ @ ",
-		"mrp3": "ux-ižalx @  @ .ABS @ verb @ "
+		"mrp1": "ux-ižal[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "ux-affa"
@@ -97780,9 +97758,7 @@
 	},
 	{
 		"trans": "𒀹x",
-		"mrp1": "𒀹x @  @ .ABS @ noun @ ",
-		"mrp2": "𒀹x @  @ .ABS @ ADJ @ ",
-		"mrp3": "𒀹x @  @ .ABS @ verb @ "
+		"mrp1": "𒀹[ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "𒀹ḫebad",
