@@ -2211,7 +2211,7 @@
 <w trans="tažmižarrin" mrp1="Tažmi.šarri=n @ PN @ .ABS=3SG.ABS @ noun @ " mrp2="Tažmi.šarri=n @ PN @ { a → .ABS=3SG.ABS} { b → .ABS=CON} @ noun @ "><d>m</d>ta-aš-mi-šar-ri-in</w>
 <w trans="tažmižarriba" mrp1="Tažmi.šarri-va @ PN @ DAT @ noun @ "><d>m</d>ta-aš-mi-šar-ri-pa</w>
 <w trans="u]šḫune" mrp1="Ošḫone @ PN @ .ABS @ noun @ "><d>m</d>u<del_fin/>š-ḫu-ne</w>
-<w trans="x-x-x-x-li"><d>m</d>x-x-x-x-li</w>
+<w trans="x-x-x-x-li" mrp1="]li @ u.B. @ @ unclear @ "><d>m</d>x-x-x-x-li</w>
 <w trans="šarga[p]šarren" mrp1="Šargap.šarri=n @ PN @ .ABS=3SG.ABS @ noun @ "><d>m</d>šar-ka<del_in/>p<del_fin/>-šar-ri-en</w>
 <w trans="šīna[mm]a[d]ōrin" mrp1="Šinammadori=n @ PN @ .ABS=3SG.ABS @ noun @ "><d>m</d>ši-i-na-a<del_in/>m<corr c="?"/>-m<del_fin/>a<corr c="?"/>-<del_in/>t<del_fin/>u<corr c="?"/>-u-ri-<laes_in/>in<laes_fin/></w>
 <w trans="šinapši" mrp1="šinapši @ eine Kultbau @ .ABS @ noun @ "><d>É</d>ši-na-ap-ši</w>
@@ -6223,12 +6223,12 @@
 <w trans="fux[" mrp1="fu[ @ u.B. @ @ unclear @ "><laes_in/>wu<subscr c="ú"/><laes_fin/>-x<del_in/></w>
 <w trans="fūwa" mrp1="fuwi-a @ u.B. @ ESS @ noun @ "><laes_in/>wu<subscr c="ú"/><laes_fin/>-ú-wa</w>
 <w trans="x-lu[" mrp1="]lu[ @ u.B. @ @ unclear @ "><laes_in/>x-lu<laes_fin/>-<del_in/></w>
-<w trans="x-šen"><laes_in/>x-še-en<laes_fin/></w>
+<w trans="x-šen" mrp1="]šen @ u.B. @ @ unclear @ "><laes_in/>x-še-en<laes_fin/></w>
 <w trans="x"><laes_in/>x<laes_fin/></w>
 <w trans="x-azab"><laes_in/>x<laes_fin/>-a-za-ap</w>
 <w trans="x-pitti"><laes_in/>x<laes_fin/>-bi-it-ti</w>
 <w trans="x-rabōniž"><laes_in/>x<laes_fin/>-ra-<laes_in/>pu-u<laes_fin/>-ni-iš</w>
-<w trans="x-tō"><laes_in/>x<laes_fin/>-tu-u</w>
+<w trans="x-tō" mrp1="]tō @ u.B. @ @ unclear @ "><laes_in/>x<laes_fin/>-tu-u</w>
 <w trans="sāmmina" mrp1="sammi-na @ u.B. @ RELAT.PL.ABS @ noun @ "><laes_in/>za-a<laes_fin/>-am-mi-na</w>
 <w trans="sal[matḫi" mrp1="salmatḫi @ Epithet von Nubadig @ .ABS @ noun @ "><laes_in/>za-al<laes_fin/>-<del_in/>ma-at-ḫi</w>
 <w trans="sarzarunna" mrp1="sarzar-o=nna @ @ PAT=3SG.ABS @ verb @ " mrp2="sarzar-onna @ @ EQU2 @ noun @ " mrp3="sarzar-ow=nna @ @ 1A.SG=3SG.ABS @ verb @ " mrp4="sarzar-u=nna @ @ MED=3SG.ABS @ verb @ "><laes_in/>za-ar-za<laes_fin/>-ru-un-na</w>
@@ -15920,65 +15920,65 @@
 <w trans="x-alal" mrp1="]alal @ @ @ unclear @ ">x-<laes_in/>a<laes_fin/>-la-al</w>
 <w trans="x-ax(-)x-x" mrp1="]ax(-)[ @ u.B. @ @ unclear @ ">x-<laes_in/>a<laes_fin/>-x(-)x-x</w>
 <w trans="x-alġina">x-<laes_in/>al-ḫi<laes_fin/>-na</w>
-<w trans="x-an">x-<laes_in/>an<laes_fin/></w>
+<w trans="x-an" mrp1="]an @ u.B. @ @ unclear @ ">x-<laes_in/>an<laes_fin/></w>
 <w trans="x-pi[" mrp1="]pi[ @ u.B. @ @ unclear @ ">x-<laes_in/>bi<corr c="?"/><laes_fin/>-<del_in/></w>
 <w trans="x-tu(-)[" mrp1="]tu(-)[ @ u.B. @ @ unclear @ ">x-<laes_in/>du<corr c="?"/><laes_fin/>(-)<del_in/></w>
-<w trans="x-ēž">x-<laes_in/>e-eš<laes_fin/></w>
+<w trans="x-ēž" mrp1="]ēž @ u.B. @ @ unclear @ ">x-<laes_in/>e-eš<laes_fin/></w>
 <w trans="x-ēlli">x-<laes_in/>e<corr c="?"/>-el-li<laes_fin/></w>
 <w trans="x-en(-)[" mrp1="]en(-)[ @ u.B. @ @ unclear @ ">x-<laes_in/>en<corr c="?"/><laes_fin/>(-)<del_in/></w>
 <w trans="x-kain[a" mrp1="]kain[a @ u.B. @ @ unclear @ ">x-<laes_in/>ga-i<laes_fin/>-n<del_in/>a</w>
 <w trans="x-kadāe">x-<laes_in/>ga<laes_fin/>-da-a-e</w>
-<w trans="x-i">x-<laes_in/>i<laes_fin/></w>
+<w trans="x-i" mrp1="]i @ u.B. @ @ unclear @ ">x-<laes_in/>i<laes_fin/></w>
 <w trans="x-ia[" mrp1="]ia[ @ u.B. @ @ unclear @ ">x-<laes_in/>ia<laes_fin/>-<del_in/></w>
 <w trans="x-itx-x[" mrp1="]it[ @ u.B. @ @ unclear @ ">x-<laes_in/>it<laes_fin/>-x-x<del_in/></w>
 <w trans="x-kida">x-<laes_in/>ki<corr c="?"/>-da<laes_fin/></w>
 <w trans="x-kōzu" mrp1="]kōzu @ @ @ unclear @ ">x-<laes_in/>ku-u-zu<laes_fin/></w>
 <w trans="x-lēni">x-<laes_in/>le-e<laes_fin/>-ni</w>
-<w trans="x-na">x-<laes_in/>na<corr c="?"/><laes_fin/></w>
+<w trans="x-na" mrp1="]na @ u.B. @ @ unclear @ ">x-<laes_in/>na<corr c="?"/><laes_fin/></w>
 <w trans="x-nāna">x-<laes_in/>na<corr c="?"/><laes_fin/>-a<corr c="?"/>-na</w>
-<w trans="x-naž" mrp1="]naž @ @ @ unclear @ ">x-<laes_in/>na<corr c="?"/><laes_fin/>-aš<corr c="?"/></w>
-<w trans="x-na">x-<laes_in/>na<laes_fin/></w>
+<w trans="x-naž" mrp1="]naž @ u.B. @ @ unclear @ ">x-<laes_in/>na<corr c="?"/><laes_fin/>-aš<corr c="?"/></w>
+<w trans="x-na" mrp1="]na @ u.B. @ @ unclear @ ">x-<laes_in/>na<laes_fin/></w>
 <w trans="x-niribōž">x-<laes_in/>ni-ri-pu<corr c="?"/><laes_fin/>-u-uš</w>
-<w trans="x-ni">x-<laes_in/>ni<corr c="?"/><laes_fin/></w>
-<w trans="x-ni">x-<laes_in/>ni<laes_fin/></w>
+<w trans="x-ni" mrp1="]ni @ u.B. @ @ unclear @ ">x-<laes_in/>ni<corr c="?"/><laes_fin/></w>
+<w trans="x-ni" mrp1="]ni @ u.B. @ @ unclear @ ">x-<laes_in/>ni<laes_fin/></w>
 <w trans="x-ne[ž" mrp1="]ne[ž @ u.B. @ @ unclear @ ">x-<laes_in/>ni<laes_fin/>-e<del_in/>š</w>
 <w trans="x-rarammannie">x-<laes_in/>ra<laes_fin/>-ra-am-ma-an-ni-e</w>
 <w trans="x-rida">x-<laes_in/>ri-ta<laes_fin/></w>
 <w trans="x-rippāl">x-<laes_in/>ri<corr c="?"/><laes_fin/>-ip-pa-a-al</w>
 <w trans="x-rux[" mrp1="]ru[ @ u.B. @ @ unclear @ ">x-<laes_in/>ru<laes_fin/>-x<del_in/></w>
-<w trans="x-taw">x-<laes_in/>ta-ú<laes_fin/></w>
+<w trans="x-taw" mrp1="]taw @ u.B. @ @ unclear @ ">x-<laes_in/>ta-ú<laes_fin/></w>
 <w trans="x-tani[šš]an" mrp1="]tan+i+šše-a=an @ u.B. @ ESS=CON @ noun @ " mrp2="]tan+i+šše-a=n @ u.B. @ ESS=3SG.ABS @ noun @ ">x-<laes_in/>ta<laes_fin/>-ni-i<del_in/>š<corr c="?"/>-š<del_fin/>a<corr c="?"/>-an<note c="Oder: x-⸢ta⸣-ni-u[š-š]a?-an. Statt ŠA wäre auch ein TA möglich. In diesem Fall wäre x-⸢ta⸣-ni-i[š-t]a-an zu bevorzugen."/></w>
-<w trans="x-ul" mrp1="]ul @ @ @ unclear @ ">x-<laes_in/>ul<corr c="?"/><laes_fin/></w>
+<w trans="x-ul" mrp1="]ul @ u.B. @ @ unclear @ ">x-<laes_in/>ul<corr c="?"/><laes_fin/></w>
 <w trans="x-unzi">x-<laes_in/>un<corr c="?"/><laes_fin/>-zi</w>
 <w trans="x-fēštu">x-<laes_in/>we<subscr c="e"/><corr c="?"/><laes_fin/>-e-eš-du</w>
 <w trans="x-fo[" mrp1="]fo[ @ u.B. @ @ unclear @ ">x-<laes_in/>wu<subscr c="u"/><laes_fin/>-<del_in/></w>
 <w trans="x-u[" mrp1="]u[ @ u.B. @ @ unclear @ ">x-<laes_in/>ú<laes_fin/>-<del_in/></w>
 <w trans="x-uwox[" mrp1="]uwo[ @ u.B. @ @ unclear @ ">x-<laes_in/>ú<laes_fin/>-wu<subscr c="u"/>-x<del_in/><note c="Naheliegend wäre wie in Rs. 37′a du-ú-wu|u-ur-ra. Dies ginge nur, wenn das I gelesene Zeichen zuvor Teil eines DU wäre."/></w>
-<w trans="x-ša">x-<laes_in/>ša<corr c="?"/><laes_fin/><note c=" Oder: &lt;SP_f_AO_3a_Hurrian&gt;-&lt;laes_in/&gt;ta&lt;laes_fin/&gt;&lt;/SP_f_AO_3a_Hurrian&gt;." n="11"/></w>
-<w trans="x-ši">x-<laes_in/>ši<laes_fin/></w>
-<w trans="x-ḫa">x-<laes_in/>ḫa<corr c="?"/><laes_fin/></w>
+<w trans="x-ša" mrp1="]ša @ u.B. @ @ unclear @ ">x-<laes_in/>ša<corr c="?"/><laes_fin/><note c=" Oder: &lt;SP_f_AO_3a_Hurrian&gt;-&lt;laes_in/&gt;ta&lt;laes_fin/&gt;&lt;/SP_f_AO_3a_Hurrian&gt;." n="11"/></w>
+<w trans="x-ši" mrp1="]ši @ u.B. @ @ unclear @ ">x-<laes_in/>ši<laes_fin/></w>
+<w trans="x-ḫa" mrp1="]ḫa @ u.B. @ @ unclear @ ">x-<laes_in/>ḫa<corr c="?"/><laes_fin/></w>
 <w trans="x-ḫa(-)x" mrp1="]ḫa(-)[ @ u.B. @ @ unclear @ ">x-<laes_in/>ḫa<corr c="?"/><laes_fin/>(-)x</w>
 <w trans="x-ḫirunnina">x-<laes_in/>ḫi<corr c="?"/>-ru<corr c="?"/><laes_fin/>-un-ni-na<note c="Das RU stünde sehr dicht am ḪI."/></w>
 <w trans="x-ubādal">x-<ras_in/>u<corr c="?"/><ras_fin/>-pa-a-<laes_in/>ta<laes_fin/>-al<corr c="?"/><note c="Die Angabe der Rasur ist unsicher und basiert auf der in der Autographie zusätzlich zu dem Winkelhaken angegebenen Spur eines Kopfes eines waagerechten Keils. Nach dem Foto ist es schwer zu sagen, ob es eine Zeichenspur oder eine Beschädigung ist. Nach den Zeichenspuren scheint eine syllabische oder logographische Lesung, die zu Teššob-ada=l führen würde, nicht möglich zu sein."/></w>
 <w trans="x-arēna">x-a-re-e-na<note c="Das erste Zeichen könnte ein ŠA oder TA sein."/></w>
 <w trans="x-adōli">x-a-tu-u-li</w>
 <w trans="x-auža">x-a-uš-a</w>
-<w trans="x-aġi">x-a-ḫi</w>
+<w trans="x-aġi" mrp1="]aġi @ u.B. @ @ unclear @ ">x-a-ḫi</w>
 <w trans="x-aġināža">x-a-ḫi-na-a-ša</w>
 <w trans="x-alud">x-a<corr c="?"/>-lu-ut<note c="Vielleicht ist das A auch noch Bestandteil des unklaren Zeichens. "/></w>
 <w trans="x-amdu[kku" mrp1="]am-d-o-kko @ u.B. @ d-INT-NEG @ verb @ ">x-am-du-u<del_in/>k-ku<note c="Nach dem Foto und dem 3D-Scan wäre vielleicht ein AL möglich, wobei eine gebrochene Schreibung entstünde. Ein LA, vor allem im Vergleich zu dem LA in Rs. IV 4′ und 14′ scheint eher nicht vorzuliegen, abgesehen davon, dass das Hurritische außer bei Eigennamen keine mit /l/ anlautenden Wörter aufweist. Vgl. aber KBo 32.73, 3′ la-am-x[. Dort steht eindeutig ein LA."/></w>
 <w trans="x-amdu[kku" mrp1="]am-d-o-kko @ u.B. @ d-INT-NEG @ verb @ ">x-am-du-u<del_in/>k-ku<note c="Nach dem Foto und dem 3D-Scan wäre vielleicht ein AL möglich, wobei eine gebrochene Schreibung entstünde. Ein LA, vor allem im Vergleich zu dem LA in Rs. IV 4′ und 14′ scheint eher nicht vorzuliegen. Vgl. aber KBo 32.73, 3′ la-am-x[. Dort steht eindeutig ein LA."/></w>
-<w trans="x-ab" mrp1="]ab @ @ @ unclear @ ">x-ap</w>
+<w trans="x-ab" mrp1="]ab @ u.B. @ @ unclear @ ">x-ap</w>
 <w trans="x-parža">x-bar-ša</w>
 <w trans="x-piani">x-bi-ia-ni</w>
 <w trans="x-pidex-x(-)x(-)x(-)āšx[" mrp1="]pidex-x(-)x(-)x(-)āš[ @ u.B. @ @ unclear @ ">x-bi-te-x-x(-)x(-)x(-)<laes_in/>a-aš<laes_fin/>-x<del_in/></w>
-<w trans="x-tia">x-di-ia</w>
+<w trans="x-tia" mrp1="]tia @ u.B. @ @ unclear @ ">x-di-ia</w>
 <w trans="x-enie(-)[" mrp1="]enie(-)[ @ u.B. @ @ unclear @ ">x-e-ni-<laes_in/>e<laes_fin/>(-)<del_in/></w>
 <w trans="x-elri" mrp1="]elri @ @ @ unclear @ ">x-el<corr c="?"/>-ri</w>
 <w trans="x-enni" mrp1="]enni @ @ @ unclear @ ">x-en<corr c="?"/>-ni<corr c="?"/></w>
 <w trans="x-eġra">x-eḫ-ra</w>
-<w trans="x-ka">x-ga</w>
-<w trans="x-i">x-i</w>
+<w trans="x-ka" mrp1="]ka @ u.B. @ @ unclear @ ">x-ga</w>
+<w trans="x-i" mrp1="]i @ u.B. @ @ unclear @ ">x-i</w>
 <w trans="x-i[g" mrp1="]i[g @ u.B. @ @ unclear @ ">x-i<del_in/>k<corr c="?"/>-</w>
 <w trans="x-ikki">x-ik-ki</w>
 <w trans="x-irnāe">x-ir-na-a-e</w>
@@ -16000,11 +16000,11 @@
 <w trans="x-puda">x-pu-da</w>
 <w trans="x-pušḫarra">x-pu-uš-ḫar-ra</w>
 <w trans="x-ra(-)pibiž[a" mrp1="]ra(-)pibiž[a @ u.B. @ @ unclear @ ">x-ra(-)pí-bi-š<del_in/>a<corr c="?"/></w>
-<w trans="x-ra">x-ra<note c="Die Lücke nach dem RA ist nicht so groß, wie es in der Autografie angegeben ist."/></w>
-<w trans="x-ri" mrp1="]ri @ @ @ unclear @ ">x-ri</w>
+<w trans="x-ra" mrp1="]ra @ u.B. @ @ unclear @ ">x-ra<note c="Die Lücke nach dem RA ist nicht so groß, wie es in der Autografie angegeben ist."/></w>
+<w trans="x-ri" mrp1="]ri @ u.B. @ @ unclear @ ">x-ri</w>
 <w trans="x-ri[" mrp1="]ri[ @ u.B. @ @ unclear @ ">x-ri-<del_in/></w>
 <w trans="x-rira">x-ri-<laes_in/>ra<corr c="?"/><laes_fin/></w>
-<w trans="x-rēl">x-ri-e-el</w>
+<w trans="x-rēl" mrp1="]rēl @ u.B. @ @ unclear @ ">x-ri-e-el</w>
 <w trans="x-rinnetta">x-ri-in-ne-et-ta</w>
 <w trans="x-rinni">x-ri-in-ni</w>
 <w trans="x-rullēž">x-ru-ul-le-e-eš</w>
@@ -16012,11 +16012,11 @@
 <w trans="x-ruġēdi">x-ru-ḫi-e-ti</w>
 <w trans="x-tanġin[a" mrp1="]tanġin[a @ u.B. @ @ unclear @ ">x-ta-an-ḫi-n<del_in/>a</w>
 <w trans="x-tapše">x-tap<corr c="?"/>-še</w>
-<w trans="x-ti">x-ti</w>
+<w trans="x-ti" mrp1="]ti @ u.B. @ @ unclear @ ">x-ti</w>
 <w trans="x-tiam[m]a" mrp1="[x]t-i-a-mma @ u.B @ TR-3A.SG-NEG @ verb @ ">x-ti-ia-am-<del_in/>m<del_fin/>a<note c="Das unklare Zeichen sind übereinanderliegende Winkelhaken. Ein Glossenkeil dieser Art wäre ungewöhnlich."/></w>
 <w trans="x-ulōštōx[" mrp1="]ulōštō[ @ u.B. @ @ unclear @ ">x-u-lu-u-uš-tu-u-x<del_in/></w>
 <w trans="x-urida">x-u-ri-ta</w>
-<w trans="x-uwa">x-u<corr c="?"/>-wa<corr c="?"/></w>
+<w trans="x-uwa" mrp1="]uwa @ u.B. @ @ unclear @ ">x-u<corr c="?"/>-wa<corr c="?"/></w>
 <w trans="x-upši">x-up-ši</w>
 <w trans="x-ušte">x-uš-te</w>
 <w trans="x-užušfara">x-uš-uš-wa-ra</w>
@@ -16028,58 +16028,58 @@
 <w trans="x-x-[š]i" mrp1="]ši @ u.B. @ .ABS @ noun @ " mrp2="]š-i @ u.B. @ ANTIP @ verb @ ">x-x-<del_in/>š<del_fin/>i<corr c="?"/><note c="Ein WA (ohne Subskription) oder ein ME wäre auch möglich."/></w>
 <w trans="x-x-āḫx[" mrp1="]āḫ[ @ u.B. @ @ unclear @ ">x-x-<laes_in/>a-aḫ<laes_fin/>-x<del_in/></w>
 <w trans="x-x-anx[" mrp1="]an[ @ u.B. @ @ unclear @ ">x-x-<laes_in/>an<laes_fin/>-x<del_in/></w>
-<w trans="x-x-ar">x-x-<laes_in/>ar<corr c="?"/><laes_fin/></w>
+<w trans="x-x-ar" mrp1="]ar @ u.B. @ @ unclear @ ">x-x-<laes_in/>ar<corr c="?"/><laes_fin/></w>
 <w trans="x-x-īax[" mrp1="]īa[ @ u.B. @ @ unclear @ ">x-x-<laes_in/>i-ia<laes_fin/>-x<del_in/></w>
 <w trans="x-x-li(-)x" mrp1="]li(-)[ @ u.B. @ @ unclear @ ">x-x-<laes_in/>li<laes_fin/>(-)x</w>
 <w trans="x-x-rullēž">x-x-<laes_in/>ru<corr c="?"/><laes_fin/>-ul-le-e-eš</w>
-<w trans="x-x-ta">x-x-<laes_in/>ta<corr c="?"/><laes_fin/></w>
+<w trans="x-x-ta" mrp1="]ta @ u.B. @ @ unclear @ ">x-x-<laes_in/>ta<corr c="?"/><laes_fin/></w>
 <w trans="x-x-ti(-)x[" mrp1="]ti(-)[ @ u.B. @ @ unclear @ ">x-x-<laes_in/>ti<laes_fin/>(-)x<del_in/></w>
-<w trans="x-x-til">x-x-<laes_in/>ti<laes_fin/>-il<note c="Die Zeichen stehen direkt am NI, sodass ein einziges Wort denkbar wäre. Allerdings erlauben die Zeichenspuren nach dem NI und insbesondere vor dem TI keine morphologisch klare Analyse. Zwar könnte nach dem NI ein A folgen und somit ein Dativ ohne Schreibung des Labials vorliegen, doch wäre dann das Zeichen vor dem TI nicht zu erklären."/></w>
-<w trans="x-x-un">x-x-<laes_in/>un<laes_fin/></w>
-<w trans="x-x-fa">x-x-<laes_in/>wa<laes_fin/></w>
-<w trans="x-x-uīb" mrp1="]uīb @ @ @ unclear @ ">x-x-<laes_in/>ú<laes_fin/>-i-ip</w>
+<w trans="x-x-til" mrp1="]til @ u.B. @ @ unclear @ ">x-x-<laes_in/>ti<laes_fin/>-il<note c="Die Zeichen stehen direkt am NI, sodass ein einziges Wort denkbar wäre. Allerdings erlauben die Zeichenspuren nach dem NI und insbesondere vor dem TI keine morphologisch klare Analyse. Zwar könnte nach dem NI ein A folgen und somit ein Dativ ohne Schreibung des Labials vorliegen, doch wäre dann das Zeichen vor dem TI nicht zu erklären."/></w>
+<w trans="x-x-un" mrp1="]un @ u.B. @ @ unclear @ ">x-x-<laes_in/>un<laes_fin/></w>
+<w trans="x-x-fa" mrp1="]fa @ u.B. @ @ unclear @ ">x-x-<laes_in/>wa<laes_fin/></w>
+<w trans="x-x-uīb" mrp1="]uīb @ u.B. @ @ unclear @ ">x-x-<laes_in/>ú<laes_fin/>-i-ip</w>
 <w trans="x-x-akkiappō[" mrp1="]akkiappō[ @ u.B. @ @ unclear @ ">x-x-ak-ki-ia-ap-pu-<laes_in/>u<laes_fin/>-<del_in/></w>
 <w trans="x-x-allinuḫḫāl">x-x-al-li-nu-uḫ-ḫa-a-al</w>
 <w trans="x-x-annāžum">x-x-an-na-a-šu-um</w>
 <w trans="x-x-anġalla">x-x-an-ḫa-al-la</w>
 <w trans="x-x-ex[" mrp1="]e[ @ u.B. @ @ unclear @ ">x-x-e-x<del_in/></w>
 <w trans="x-x-essi">x-x-ez-zi</w>
-<w trans="x-x-la">x-x-la</w>
-<w trans="x-x-ma">x-x-ma</w>
-<w trans="x-x-n[i(-)" mrp1="]ni @ u.B. @ @ unclear @ " mrp2="]ni[ @ u.B. @ @ unclear @ ">x-x-n<del_in/>i<corr c="?"/>(-)</w>
-<w trans="x-x-nāi">x-x-na-a-i</w>
-<w trans="x-x-ni">x-x-ni</w>
-<w trans="x-x-než">x-x-ni-eš</w>
+<w trans="x-x-la" mrp1="]la @ u.B. @ @ unclear @ ">x-x-la</w>
+<w trans="x-x-ma" mrp1="]ma @ u.B. @ @ unclear @ ">x-x-ma</w>
+<w trans="x-x-n[i(-)" mrp1="]n[i(-) @ u.B. @ @ unclear @ ">x-x-n<del_in/>i<corr c="?"/>(-)</w>
+<w trans="x-x-nāi" mrp1="]nāi @ u.B. @ @ unclear @ ">x-x-na-a-i</w>
+<w trans="x-x-ni" mrp1="]ni @ u.B. @ @ unclear @ ">x-x-ni</w>
+<w trans="x-x-než" mrp1="]než @ u.B. @ @ unclear @ ">x-x-ni-eš</w>
 <w trans="x-x-rāēd">x-x-ra-a-e-<laes_in/>et<laes_fin/></w>
 <w trans="x-x-rinna">x-x-ri-in-na</w>
 <w trans="x-x-rivine[l" mrp1="]rivine[l @ u.B. @ @ unclear @ ">x-x-ri-wi<subscr c="i"/>-ni-e<del_in/>l</w>
 <w trans="x-x-runa" mrp1="]runa @ @ @ unclear @ ">x-x-ru<corr c="?"/>-na</w>
-<w trans="x-x-ta">x-x-ta</w>
-<w trans="x-x-un">x-x-un</w>
+<w trans="x-x-ta" mrp1="]ta @ u.B. @ @ unclear @ ">x-x-ta</w>
+<w trans="x-x-un" mrp1="]un @ u.B. @ @ unclear @ ">x-x-un</w>
 <w trans="x-x-ušš[u" mrp1="]ušš[u @ u.B. @ @ unclear @ ">x-x-uš<corr c="?"/>-š<del_in/>u<corr c="?"/>-</w>
-<w trans="x-x-fan">x-x-wa-<laes_in/>an<laes_fin/></w>
+<w trans="x-x-fan" mrp1="]fan @ u.B. @ @ unclear @ ">x-x-wa-<laes_in/>an<laes_fin/></w>
 <w trans="x-x-x">x-x-x</w>
 <w trans="x-x-x-ārġa">x-x-x-<laes_in/>a<corr c="?"/><laes_fin/>-ar-ḫa</w>
 <w trans="x-x-x-ippaž">x-x-x-<laes_in/>ip<laes_fin/>-pa-aš<corr c="?"/></w>
 <w trans="x-x-x-ši(-)[" mrp1="]ši(-)[ @ u.B. @ @ unclear @ ">x-x-x-<laes_in/>ši<laes_fin/>(-)<del_in/><note c="Vor dem ŠI könnte ein EŠ oder aber auch ein MEŠ stehen."/></w>
 <w trans="x-x-x-arġa">x-x-x-ar-ḫa</w>
-<w trans="x-x-x-ēž">x-x-x-e-eš</w>
-<w trans="x-x-x-ta">x-x-x-ta</w>
+<w trans="x-x-x-ēž" mrp1="]ēž @ u.B. @ @ unclear @ ">x-x-x-e-eš</w>
+<w trans="x-x-x-ta" mrp1="]ta @ u.B. @ @ unclear @ ">x-x-x-ta</w>
 <w trans="x-x-x-tedā">x-x-x-te-da-a</w>
-<w trans="x-x-x-x-x-ian">x-x-x-x-x-ia-an<note c="Das zweite unklare Zeichen kann nach der Autographie als ŠE gelesen werden. Möglicherweise könnte es auch mit den anschließenden Zeichenspuren zusammen ein LI ergeben."/></w>
+<w trans="x-x-x-x-x-ian" mrp1="]ian @ u.B. @ @ unclear @ ">x-x-x-x-x-ia-an<note c="Das zweite unklare Zeichen kann nach der Autographie als ŠE gelesen werden. Möglicherweise könnte es auch mit den anschließenden Zeichenspuren zusammen ein LI ergeben."/></w>
 <w trans="x-x-x-x[">x-x-x-x<del_in/></w>
-<w trans="x-x-x-ḫi">x-x-x-ḫi</w>
-<w trans="x-x-x-pa">x-x-x<corr c="?"/>-<laes_in/>pa<laes_fin/></w>
+<w trans="x-x-x-ḫi" mrp1="]ḫi @ u.B. @ @ unclear @ ">x-x-x-ḫi</w>
+<w trans="x-x-x-pa" mrp1="]pa @ u.B. @ @ unclear @ ">x-x-x<corr c="?"/>-<laes_in/>pa<laes_fin/></w>
 <w trans="x-x-x[">x-x-x<del_in/></w>
 <w trans="x-x-x[">x-x-x<del_in/><note c=" Nach dem Foto sind es eher drei Zeichen als zwei (so in der Autographie)." n="8"/></w>
-<w trans="x-x-šen">x-x-ši-en</w>
-<w trans="x-x-šuž">x-x-šu-uš</w>
-<w trans="x-x-ḫāl">x-x-ḫa-a-al</w>
-<w trans="x-x-ḫia">x-x-ḫi-ia</w>
+<w trans="x-x-šen" mrp1="]šen @ u.B. @ @ unclear @ ">x-x-ši-en</w>
+<w trans="x-x-šuž" mrp1="]šuž @ u.B. @ @ unclear @ ">x-x-šu-uš</w>
+<w trans="x-x-ḫāl" mrp1="]ḫāl @ u.B. @ @ unclear @ ">x-x-ḫa-a-al</w>
+<w trans="x-x-ḫia" mrp1="]ḫia @ u.B. @ @ unclear @ ">x-x-ḫi-ia</w>
 <w trans="x-x-ḫini">x-x-ḫi-ni</w>
-<w trans="x-x-ān">x-x<corr c="?"/>-<laes_in/>a<corr c="?"/><laes_fin/>-an</w>
+<w trans="x-x-ān" mrp1="]ān @ u.B. @ @ unclear @ ">x-x<corr c="?"/>-<laes_in/>a<corr c="?"/><laes_fin/>-an</w>
 <w trans="x-x-ažinni">x-x<corr c="?"/>-a-ši-in-ni<note c="Die Zeichenspur vor dem A sieht auf dem Foto wie der Kopf eines senkrechten Keils aus, sodass ein E statt eines A nicht möglich wäre."/></w>
-<w trans="x-x-tā">x-x<corr c="?"/>-da-a</w>
+<w trans="x-x-tā" mrp1="]tā @ u.B. @ @ unclear @ ">x-x<corr c="?"/>-da-a</w>
 <w trans="x-x[">x-x<del_in/></w>
 <w trans="x-x[">x-x<del_in/><note c=" Das erste Zeichen ist offenbar über ein anderes geschrieben worden und daher schwer zu bestimmen. Es könnte ein &lt;SP_f_AO_3a_SIGN&gt;ŠE&lt;/SP_f_AO_3a_SIGN&gt; oder &lt;SP_f_AO_3a_SIGN&gt;PU&lt;/SP_f_AO_3a_SIGN&gt; sein." n="3"/></w>
 <w trans="x-x[">x-x<del_in/><note c="Die Zeichenspuren, die in der Autographie angegeben sind, würden für ein LU sprechen. Allerdings ist die Lücke zum NI nicht so groß, wie es in der Autographie angegeben ist und auch der untere Bereich direkt vor dem Zeichen ist nicht zerstört, zeigt aber keine Keilspur. Dass noch ein Zeichen zwischen diesem und dem NI stand ist daher fraglich. Vielleicht sind die Zeichenspuren nach dem Foto als ⸢ta⸣-[ interpretierbar."/></w>
@@ -16088,7 +16088,7 @@
 <w trans="x-unidan">x-ú-ni-ta-an</w>
 <w trans="x-šex-x-x-ian" mrp1="]šex-x-x-ian @ @ @ unclear @ ">x-še-x-x-x-ia-an</w>
 <w trans="x-šežex[" mrp1="]šeže[ @ u.B. @ @ unclear @ ">x-še<corr c="?"/>-še-x<del_in/></w>
-<w trans="x-ši">x-ši</w>
+<w trans="x-ši" mrp1="]ši @ u.B. @ @ unclear @ ">x-ši</w>
 <w trans="x-ši(-)x[" mrp1="]ši(-)[ @ u.B. @ @ unclear @ ">x-ši(-)x<del_in/><note c="Vor dem ŠI könnte vielleicht ein U stehen, doch könnte der Winkelhaken auch nur ein Teil des Zeichens sein."/></w>
 <w trans="x-ši[" mrp1="]ši[ @ u.B. @ @ unclear @ ">x-ši-<del_in/></w>
 <w trans="x-šiwukki">x-ši-<laes_in/>ú-ug<laes_fin/>-gi</w>
