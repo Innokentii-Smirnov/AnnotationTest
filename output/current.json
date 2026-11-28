@@ -13820,8 +13820,7 @@
 	},
 	{
 		"trans": "]ia(-)",
-		"mrp1": "]-i-a @ u.B. @ TR-3A.SG @ verb @ ",
-		"mrp2": "]-i-a @ u.B. @ 3POSS.SG-ESS @ noun @ "
+		"mrp1": "]ia(-) @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]iāma",
@@ -13966,9 +13965,7 @@
 	},
 	{
 		"trans": "]l[a(-)",
-		"mrp1": "]l[a(-) @  @ .ABS @ noun @ ",
-		"mrp2": "]l[a(-) @  @ .ABS @ ADJ @ ",
-		"mrp3": "]l[a(-) @  @ .ABS @ verb @ "
+		"mrp1": "]l[a(-) @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]la",
@@ -14604,7 +14601,7 @@
 	},
 	{
 		"trans": "]t[al",
-		"mrp1": "]-da=l @ u.B. @ DIR=3PL.ABS @ noun @ "
+		"mrp1": "]t[al @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]ta",
@@ -16586,9 +16583,7 @@
 	},
 	{
 		"trans": "]x-an[a(-)",
-		"mrp1": "]ani-a @ u.B. @ ESS @ noun @ ",
-		"mrp2": "]an-a @ u.B. @ { a → INT} { b → 3A.SG} @ verb @ ",
-		"mrp3": "]ana[ @ u.B. @  @ unclear @ "
+		"mrp1": "]an[a(-) @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-anažikki",
@@ -17498,9 +17493,7 @@
 	},
 	{
 		"trans": "]x-i[a(-)",
-		"mrp1": "]-i-a @ u.B. @ TR-3A.SG @ verb @ ",
-		"mrp2": "]-i-a @ u.B. @ 3POSS.SG-ESS @ noun @ ",
-		"mrp3": "]ia[ @ u.B. @  @ noun @ "
+		"mrp1": "]i[a(-) @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-i[pp]ina",
@@ -17508,9 +17501,7 @@
 	},
 	{
 		"trans": "]x-i[š(-)",
-		"mrp1": "]i-ž @ u.B. @ ERG @ noun @ ",
-		"mrp2": "]-i-ež @ u.B. @ AG-OPT @ verb @ ",
-		"mrp3": "]iš[ @ u.B. @  @ unclear @ "
+		"mrp1": "]i[š(-) @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-ia",
@@ -17762,8 +17753,7 @@
 	},
 	{
 		"trans": "]x-l[i(-)",
-		"mrp1": "]li @ u.B. @  @ unclear @ ",
-		"mrp2": "]li[ @ u.B. @  @ unclear @ "
+		"mrp1": "]l[i(-) @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-la",
@@ -18375,8 +18365,7 @@
 	},
 	{
 		"trans": "]x-r[a(-)",
-		"mrp1": "]ra @ u.B. @  @ unclear @ ",
-		"mrp2": "]ra[ @ u.B. @  @ unclear @ "
+		"mrp1": "]r[a(-) @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-ra",
@@ -18540,7 +18529,7 @@
 	},
 	{
 		"trans": "]x-t[a(-)",
-		"mrp1": "]x-da @  @ DIR @ noun @ "
+		"mrp1": "]t[a(-) @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-ta",
@@ -19466,9 +19455,7 @@
 	},
 	{
 		"trans": "]x-š[u(-)",
-		"mrp1": "]š-u @ u.B. @ MED @ verb @ ",
-		"mrp2": "]šu[ @ u.B. @  @ unclear @ ",
-		"mrp3": "]š-o @ u.B. @ { a → PAT} { b → 2A.SG} @ verb @ "
+		"mrp1": "]š[u(-) @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-š[u",

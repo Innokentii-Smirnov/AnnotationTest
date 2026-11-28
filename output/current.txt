@@ -2867,7 +2867,7 @@
 <w trans="]iba" mrp1="]iba @ u.B. @ @ unclear @ "><del_fin/>-i-pa</w>
 <w trans="]iwkari" mrp1="]iwk-ar-i @ @ { a → ITER-ANTIP} { b → ITER-TR.IMP} @ verb @ "><del_fin/>-i-ú-ga-ri</w>
 <w trans="]ia" mrp1="]ia @ u.B. @ @ unclear @ "><del_fin/>-ia</w>
-<w trans="]ia(-)" mrp1="]-i-a @ u.B. @ TR-3A.SG @ verb @ " mrp2="]-i-a @ u.B. @ 3POSS.SG-ESS @ noun @ "><del_fin/>-ia(-)</w>
+<w trans="]ia(-)" mrp1="]ia(-) @ u.B. @ @ unclear @ "><del_fin/>-ia(-)</w>
 <w trans="]iāma" mrp1="]-i-a-ma @ u.B. @ TR-3A.SG-NEG @ verb @ " mrp2="]-i-a=ma @ u.B. @ 3POSS.SG-ESS=CON @ noun @ " mrp3="]-i-a=ma @ u.B. @ TR-3A.SG=CON @ verb @ "><del_fin/>-ia-a-ma</w>
 <w trans="]iaž" mrp1="]iaž @ u.B. @ @ unclear @ "><del_fin/>-ia-aš</w>
 <w trans="]iaža" mrp1="]-i-až-a @ u.B. @ 3POSS-PL-DAT/ESS @ noun @ "><del_fin/>-ia-ša</w>
@@ -2897,7 +2897,7 @@
 <w trans="]ki" mrp1="]ki @ u.B. @ @ unclear @ "><del_fin/>-ki</w>
 <w trans="]kūri" mrp1="]kuri @ u.B. @ .ABS @ noun @ "><del_fin/>-ku-<laes_in/>ú<laes_fin/>-ri</w>
 <w trans="]kunni" mrp1="]+kk+o+nni @ u.B. @ .ABS @ noun @ "><del_fin/>-ku-un-ni</w>
-<w trans="]l[a(-)" mrp1="]l[a(-) @ @ .ABS @ noun @ " mrp2="]l[a(-) @ @ .ABS @ ADJ @ " mrp3="]l[a(-) @ @ .ABS @ verb @ "><del_fin/>-l<del_in/>a<corr c="?"/>(-)</w>
+<w trans="]l[a(-)" mrp1="]l[a(-) @ u.B. @ @ unclear @ "><del_fin/>-l<del_in/>a<corr c="?"/>(-)</w>
 <w trans="]la" mrp1="]la @ u.B. @ @ unclear @ "><del_fin/>-la</w>
 <w trans="]lāuž" mrp1="]-ol-aw-ž @ u.B. @ ol-1A-PL @ noun @ "><del_fin/>-la-a-<laes_in/>uš<laes_fin/></w>
 <w trans="]lāe" mrp1="]lāe @ u.B. @ @ unclear @ "><del_fin/>-la-a-e</w>
@@ -3030,7 +3030,7 @@
 <w trans="]rušḫi" mrp1="]r+o+šḫe @ u.B. @ .ABS @ noun @ "><del_fin/>-ru-uš-ḫi</w>
 <w trans="]rūnni[š(-)" mrp1="]r+o+ni-ne-ž @ u.B. @ RELAT.SG-ERG @ noun @ " mrp2="]r+o+nn+i+š[ @ u.B. @ @ noun @ " mrp3="]r+o+nni-ž @ u.B. @ ERG @ noun @ "><del_fin/>-ru-ú-un-ni-i<del_in/>š(-)</w>
 <w trans="]ružamma" mrp1="]r+o+že-a=mma @ u.B. @ ESS=2SG.ABS @ noun @ " mrp2="]r-ož-a=mma @ u.B. @ PST-3A.SG=2SG.ABS @ verb @ "><del_fin/>-ru-ša-am-ma</w>
-<w trans="]t[al" mrp1="]-da=l @ u.B. @ DIR=3PL.ABS @ noun @ "><del_fin/>-t<del_in/>a-al</w>
+<w trans="]t[al" mrp1="]t[al @ u.B. @ @ unclear @ "><del_fin/>-t<del_in/>a-al</w>
 <w trans="]ta" mrp1="]ta @ u.B. @ @ unclear @ "><del_fin/>-ta</w>
 <w trans="]ta(-)[" mrp1="]ta(-)[ @ u.B. @ @ unclear @ "><del_fin/>-ta(-)<del_in/></w>
 <w trans="]ta[bi]" mrp1="tai-ve @ u.B. @ GEN @ noun @ " mrp2="tab-i @ u.B. @ { a → ANTIP} { b → TR.IMP} @ verb @ " mrp3="tav-i @ gießen @ { a → ANTIP} { b → TR.IMP} @ verb @ " mrp4="tav-i @ u.B. @ { a → ANTIP} { b → TR.IMP} @ verb @ " mrp5="tab-e @ u.B. @ STAT @ verb @ " mrp6="tav-e @ gießen @ STAT @ verb @ " mrp7="tav-e @ u.B. @ STAT @ verb @ "><del_fin/>-ta-<del_in/>bi<del_fin/></w>
@@ -3458,7 +3458,7 @@
 <w trans="]x-ama" mrp1="]ama @ u.B. @ @ unclear @ "><del_fin/>x-a-ma<note c="Oder: -i]a-ma"/></w>
 <w trans="]x-ame" mrp1="]ame @ u.B. @ @ unclear @ "><del_fin/>x-a-me</w>
 <w trans="]x-amī" mrp1="]amī @ u.B. @ @ unclear @ "><del_fin/>x-a-mi-i</w>
-<w trans="]x-an[a(-)" mrp1="]ani-a @ u.B. @ ESS @ noun @ " mrp2="]an-a @ u.B. @ { a → INT} { b → 3A.SG} @ verb @ " mrp3="]ana[ @ u.B. @ @ unclear @ "><del_fin/>x-a-n<del_in/>a<corr c="?"/>(-)</w>
+<w trans="]x-an[a(-)" mrp1="]an[a(-) @ u.B. @ @ unclear @ "><del_fin/>x-a-n<del_in/>a<corr c="?"/>(-)</w>
 <w trans="]x-anažikki" mrp1="]an-až-i-kki @ u.B. @ až-ANTIP-NEG @ verb @ " mrp2="]anažikki @ u.B. @ .ABS @ noun @ "><del_fin/>x-a-na-šik-ki</w>
 <w trans="]x-ane" mrp1="]ane @ u.B. @ @ unclear @ "><del_fin/>x-a-ne</w>
 <w trans="]x-ani" mrp1="]ani @ u.B. @ @ unclear @ "><del_fin/>x-a-ni</w>
@@ -3652,9 +3652,9 @@
 <w trans="]x-ivi" mrp1="]ivi @ u.B. @ @ unclear @ "><del_fin/>x-i-wi<subscr c="i"/></w>
 <w trans="]x-iža(-)[" mrp1="]iža(-)[ @ u.B. @ @ unclear @ "><del_fin/>x-i-ša(-)<del_in/></w>
 <w trans="]x-iži" mrp1="]iži @ u.B. @ @ unclear @ "><del_fin/>x-i-ši</w>
-<w trans="]x-i[a(-)" mrp1="]-i-a @ u.B. @ TR-3A.SG @ verb @ " mrp2="]-i-a @ u.B. @ 3POSS.SG-ESS @ noun @ " mrp3="]ia[ @ u.B. @ @ noun @ "><del_fin/>x-i<del_in/>a(-)</w>
+<w trans="]x-i[a(-)" mrp1="]i[a(-) @ u.B. @ @ unclear @ "><del_fin/>x-i<del_in/>a(-)</w>
 <w trans="]x-i[pp]ina" mrp1="]x-i-v-ve-na @ @ 2POSS.SG-GEN-RELAT.PL.ABS @ noun @ "><del_fin/>x-i<del_in/>b-b<del_fin/>i-na</w>
-<w trans="]x-i[š(-)" mrp1="]i-ž @ u.B. @ ERG @ noun @ " mrp2="]-i-ež @ u.B. @ AG-OPT @ verb @ " mrp3="]iš[ @ u.B. @ @ unclear @ "><del_fin/>x-i<del_in/>š<corr c="?"/>(-)<note c="Oder: -u]š?(-)."/></w>
+<w trans="]x-i[š(-)" mrp1="]i[š(-) @ u.B. @ @ unclear @ "><del_fin/>x-i<del_in/>š<corr c="?"/>(-)<note c="Oder: -u]š?(-)."/></w>
 <w trans="]x-ia" mrp1="]ia @ u.B. @ @ unclear @ "><del_fin/>x-ia</w>
 <w trans="]x-iār" mrp1="]iār @ u.B. @ @ unclear @ "><del_fin/>x-ia-a-ar</w>
 <w trans="]x-ia[n]" mrp1="]x-i-en @ @ AG-3JUSS @ verb @ " mrp2="]x-i-a=n @ @ TR-3A.SG=3SG.ABS @ verb @ " mrp3="]x-i-a=an @ @ TR-3A.SG=CON @ verb @ " mrp4="]x-i-an @ @ AG-3JUSS @ verb @ " mrp5="]x-i-a=n @ @ 3POSS.SG-ESS=3SG.ABS @ noun @ " mrp6="]x-i-a=an @ @ 3POSS.SG-ESS=CON @ noun @ " mrp7="]x-ie-a=n @ @ 3POSS.SG-ESS=3SG.ABS @ noun @ "><del_fin/>x-ia-a<del_in/>n<corr c="?"/><del_fin/></w>
@@ -3705,7 +3705,7 @@
 <w trans="]x-kuttenež" mrp1="]kutte-ne-ž @ u.B. @ RELAT.SG-ERG @ noun @ "><del_fin/>x-ku-ut-te-ni-eš</w>
 <w trans="]x-kum" mrp1="]kum @ u.B. @ @ unclear @ "><del_fin/>x-kum</w>
 <w trans="]x-kanzax-x-ma" mrp1="]kanza[-x-]ma @ ? @ @ noun @ "><del_fin/>x-kán-za-x-x-ma</w>
-<w trans="]x-l[i(-)" mrp1="]li @ u.B. @ @ unclear @ " mrp2="]li[ @ u.B. @ @ unclear @ "><del_fin/>x-l<del_in/>i(-)</w>
+<w trans="]x-l[i(-)" mrp1="]l[i(-) @ u.B. @ @ unclear @ "><del_fin/>x-l<del_in/>i(-)</w>
 <w trans="]x-la" mrp1="]la @ u.B. @ @ unclear @ "><del_fin/>x-la</w>
 <w trans="]x-lāež" mrp1="]-l-ai-ž @ u.B. @ l-PURP-ž @ verb @ "><del_fin/>x-la-a-eš</w>
 <w trans="]x-lāīn" mrp1="]-l-ai-n @ u.B. @ l-PURP-n @ verb @ " mrp2="]-l-ai=n @ u.B. @ { a → l-PURP=3SG.ABS} { b → l-PURP=CON} @ verb @ "><del_fin/>x-la-a-i-<laes_in/>in<laes_fin/></w>
@@ -3843,7 +3843,7 @@
 <w trans="]x-punzu" mrp1="]p+un+z-o @ u.B. @ PAT @ verb @ " mrp2="]p+un+z-u @ u.B. @ MED @ verb @ " mrp3="]punzu @ u.B. @ @ ADV @ "><del_fin/>x-pu-un-zu<note c="Liegt vielleicht ein Fehler ZU für ZI vor?"/></w>
 <w trans="]x-purrive" mrp1="]puri-ne-ve @ u.B. @ RELAT.SG-GEN @ noun @ "><del_fin/>x-pur-ri-we<subscr c="e"/></w>
 <w trans="]x-pēna" mrp1="]-ve-na @ u.B. @ GEN-RELAT.PL.ABS @ noun @ " mrp2="]bi-na @ u.B. @ RELAT.PL.ABS @ noun @ " mrp3="]x-ve-na @ @ GEN-RELAT.PL.ABS @ noun @ "><del_fin/>x-pé-e-na</w>
-<w trans="]x-r[a(-)" mrp1="]ra @ u.B. @ @ unclear @ " mrp2="]ra[ @ u.B. @ @ unclear @ "><del_fin/>x-r<del_in/>a(-)</w>
+<w trans="]x-r[a(-)" mrp1="]r[a(-) @ u.B. @ @ unclear @ "><del_fin/>x-r<del_in/>a(-)</w>
 <w trans="]x-ra" mrp1="]ra @ u.B. @ @ unclear @ "><del_fin/>x-ra</w>
 <w trans="]x-ra(-)x-x-ri" mrp1="]ri @ u.B. @ .ABS @ noun @ "><del_fin/>x-ra(-)x-x-ri</w>
 <w trans="]x-ra[" mrp1="]ra[ @ u.B. @ @ unclear @ "><del_fin/>x-ra-<del_in/></w>
@@ -3879,7 +3879,7 @@
 <w trans="]x-runnažuž" mrp1="]r+oni-na-až-ož @ ? @ RELAT.PL-PL-ERG @ noun @ "><del_fin/>x-ru-un-na-šu-uš</w>
 <w trans="]x-ruži" mrp1="]r+o+že @ u.B. @ .ABS @ noun @ " mrp2="]r-ož-i @ u.B. @ PST-ANTIP @ verb @ "><del_fin/>x-ru-ši</w>
 <w trans="]x-ruġukkal" mrp1="]r-uġ-o-kko=l @ u.B. @ uġ-INT-NEG=3PL.ABS @ verb @ "><del_fin/>x-ru-ḫu-uk-kal</w>
-<w trans="]x-t[a(-)" mrp1="]x-da @ @ DIR @ noun @ "><del_fin/>x-t<del_in/>a<corr c="?"/>(-)</w>
+<w trans="]x-t[a(-)" mrp1="]t[a(-) @ u.B. @ @ unclear @ "><del_fin/>x-t<del_in/>a<corr c="?"/>(-)</w>
 <w trans="]x-ta" mrp1="]ta @ u.B. @ @ unclear @ "><del_fin/>x-ta</w>
 <w trans="]x-tāi" mrp1="]tāi @ u.B. @ @ unclear @ "><del_fin/>x-ta-a-i</w>
 <w trans="]x-tāx[" mrp1="]tā[ @ u.B. @ @ unclear @ "><del_fin/>x-ta-a-x<del_in/></w>
@@ -4085,7 +4085,7 @@
 <w trans="]x-uwax[" mrp1="]uwa[ @ u.B. @ @ unclear @ "><del_fin/>x-ú-wa-x<del_in/></w>
 <w trans="]x-uġa" mrp1="]uġa @ u.B. @ @ unclear @ "><del_fin/>x-ú-ḫa</w>
 <w trans="]x-š[a](-)x[" mrp1="]š[a](-)[ @ u.B. @ @ unclear @ "><del_fin/>x-š<del_in/>a<corr c="?"/><del_fin/>(-)x<del_in/><note c="Ist das als š[a? gelesene Zeichen Teil eines Wortes mit dem dicht davor befindlichen Winkelhaken, scheidet eine alternative Lesung GU4 aus."/></w>
-<w trans="]x-š[u(-)" mrp1="]š-u @ u.B. @ MED @ verb @ " mrp2="]šu[ @ u.B. @ @ unclear @ " mrp3="]š-o @ u.B. @ { a → PAT} { b → 2A.SG} @ verb @ "><del_fin/>x-š<del_in/>u(-)</w>
+<w trans="]x-š[u(-)" mrp1="]š[u(-) @ u.B. @ @ unclear @ "><del_fin/>x-š<del_in/>u(-)</w>
 <w trans="]x-š[u" mrp1="]š[u @ u.B. @ @ unclear @ "><del_fin/>x-š<del_in/>u-</w>
 <w trans="]x-ša" mrp1="]ša @ u.B. @ @ unclear @ "><del_fin/>x-ša</w>
 <w trans="]x-ša(-)[" mrp1="]ša(-)[ @ u.B. @ @ unclear @ "><del_fin/>x-ša(-)<del_in/></w>
