@@ -17850,11 +17850,7 @@
 	},
 	{
 		"trans": "]x-ku",
-		"mrp1": "]x-ku @  @ .ABS @ noun @ ",
-		"mrp2": "]x-ku @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-k-u @  @ MED @ verb @ ",
-		"mrp4": "]x-k-o @  @ { a → PAT} { b → 2A.SG} { c → MOD.PAT} @ verb @ ",
-		"mrp5": "]x-ku @  @ .ABS @ verb @ "
+		"mrp1": "]ku @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-la(-)[",
@@ -18410,11 +18406,7 @@
 	},
 	{
 		"trans": "]x-su",
-		"mrp1": "]x-su @  @ .ABS @ noun @ ",
-		"mrp2": "]x-su @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-s-u @  @ MED @ verb @ ",
-		"mrp4": "]x-s-o @  @ { a → PAT} { b → 2A.SG} { c → MOD.PAT} @ verb @ ",
-		"mrp5": "]x-su @  @ .ABS @ verb @ "
+		"mrp1": "]su @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-uenaža",
@@ -19861,9 +19853,7 @@
 	},
 	{
 		"trans": "]x-iār",
-		"mrp1": "]x-iar @  @ .ABS @ noun @ ",
-		"mrp2": "]x-iar @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-iar @  @ .ABS @ verb @ "
+		"mrp1": "]iār @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-ia[n]",
@@ -20341,10 +20331,7 @@
 	},
 	{
 		"trans": "]x-māl",
-		"mrp1": "]x-m-a=l @  @ { a → ESS=3PL.ABS} { b → .ABS-EPNTH=3PL.ABS} @ noun @ ",
-		"mrp2": "]x-m-a=l @  @ { a → INT=3PL.ABS} { b → ESS=3PL.ABS} @ verb @ ",
-		"mrp3": "]x-m-i-a=l @  @ 3POSS.SG-ESS=3PL.ABS @ noun @ ",
-		"mrp4": "]x-m-a=l @  @ ESS=3PL.ABS @ ADJ @ "
+		"mrp1": "]māl @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-man",
@@ -21671,9 +21658,7 @@
 	},
 	{
 		"trans": "]x-x",
-		"mrp1": "]x-x @  @ .ABS @ noun @ ",
-		"mrp2": "]x-x @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-x @  @ .ABS @ verb @ "
+		"mrp1": "][ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-x(-)x-užiaž",
@@ -21699,14 +21684,7 @@
 	},
 	{
 		"trans": "]x-x-a",
-		"mrp1": "]x-x-a @  @ .ABS @ noun @ ",
-		"mrp2": "]x-x-a @  @ { a → ESS} { b → INT} @ noun @ ",
-		"mrp3": "]x-x-a @  @ .ABS @ ADJ @ ",
-		"mrp4": "]x-x-i-a @  @ 3POSS.SG-ESS @ noun @ ",
-		"mrp5": "]x-x-a @  @ { a → INT} { b → INT.IMP} { c → ESS} { d → 3A.SG} { e → INS} @ verb @ ",
-		"mrp6": "]x-x-a @  @ ESS @ ADJ @ ",
-		"mrp7": "]x-x-i-a @  @ TR-3A.SG @ verb @ ",
-		"mrp8": "]x-x-a @  @ .ABS @ verb @ "
+		"mrp1": "]a @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-x-a(-)ux",
@@ -21927,9 +21905,7 @@
 	},
 	{
 		"trans": "]x-x-x",
-		"mrp1": "]x-x-x @  @ .ABS @ noun @ ",
-		"mrp2": "]x-x-x @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-x-x @  @ .ABS @ verb @ "
+		"mrp1": "][ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-x-x-el",
@@ -21954,7 +21930,7 @@
 	},
 	{
 		"trans": "]x-x-uni",
-		"mrp1": "]x-x-on-i @  @ on-ANTIP @ verb @ "
+		"mrp1": "]uni @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-x-ša[r",
@@ -21987,9 +21963,7 @@
 	},
 	{
 		"trans": "]x-x",
-		"mrp1": "]x-x @  @ .ABS @ noun @ ",
-		"mrp2": "]x-x @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-x @  @ .ABS @ verb @ "
+		"mrp1": "][ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-sašša[r",
@@ -22016,8 +21990,7 @@
 	},
 	{
 		"trans": "]x-sia",
-		"mrp1": "]x-s-i-a @  @ { a → TR-3A.SG} { b → 3POSS.SG-ESS} { c → AG-3JUSS} @ verb @ ",
-		"mrp2": "]x-s-i-a @  @ 3POSS.SG-ESS @ noun @ "
+		"mrp1": "]sia @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-siš(-)[",
@@ -22044,11 +22017,7 @@
 	},
 	{
 		"trans": "]x-su",
-		"mrp1": "]x-su @  @ .ABS @ noun @ ",
-		"mrp2": "]x-su @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-s-u @  @ MED @ verb @ ",
-		"mrp4": "]x-s-o @  @ { a → PAT} { b → 2A.SG} { c → MOD.PAT} @ verb @ ",
-		"mrp5": "]x-su @  @ .ABS @ verb @ "
+		"mrp1": "]su @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-suenež",
@@ -22582,11 +22551,7 @@
 	},
 	{
 		"trans": "]x-ḫu",
-		"mrp1": "]x-ḫu @  @ .ABS @ noun @ ",
-		"mrp2": "]x-ḫu @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-ḫ-u @  @ MED @ verb @ ",
-		"mrp4": "]x-ḫ-o @  @ { a → PAT} { b → 2A.SG} { c → MOD.PAT} @ verb @ ",
-		"mrp5": "]x-ḫu @  @ .ABS @ verb @ "
+		"mrp1": "]ḫu @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-ḫōi",
@@ -22660,9 +22625,7 @@
 	},
 	{
 		"trans": "]x-x",
-		"mrp1": "]x-x @  @ .ABS @ noun @ ",
-		"mrp2": "]x-x @  @ .ABS @ ADJ @ ",
-		"mrp3": "]x-x @  @ .ABS @ verb @ "
+		"mrp1": "][ @ u.B. @  @ unclear @ "
 	},
 	{
 		"trans": "]x-x-uža",
