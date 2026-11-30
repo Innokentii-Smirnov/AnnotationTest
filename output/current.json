@@ -3740,54 +3740,31 @@
 		"mrp4": "ḫillame=n @ u.B. @ { a → .ABS=3SG.ABS} { b → .ABS=CON} @ noun @ "
 	},
 	{
-		"trans": "AN",
-		"mrp1": "AN @  @ .ABS @ noun @ ",
-		"mrp2": "AN @  @ .ABS @ ADJ @ ",
-		"mrp3": "AN @  @ .ABS @ verb @ "
+		"trans": "AN"
 	},
 	{
-		"trans": "ŠI",
-		"mrp1": "ŠI @  @ .ABS @ noun @ ",
-		"mrp2": "ŠI @  @ .ABS @ ADJ @ ",
-		"mrp3": "ŠI @  @ .ABS @ verb @ "
+		"trans": "ŠI"
 	},
 	{
-		"trans": "A",
-		"mrp1": "A @  @  @ unclear @ "
+		"trans": "A"
 	},
 	{
-		"trans": "A[N",
-		"mrp1": "A[N @  @ .ABS @ noun @ ",
-		"mrp2": "A[N @  @ .ABS @ ADJ @ ",
-		"mrp3": "A[N @  @ .ABS @ verb @ "
+		"trans": "A[N"
 	},
 	{
-		"trans": "AN",
-		"mrp1": "AN @  @ .ABS @ noun @ ",
-		"mrp2": "AN @  @ .ABS @ ADJ @ ",
-		"mrp3": "AN @  @ .ABS @ verb @ "
+		"trans": "AN"
 	},
 	{
-		"trans": "A[N",
-		"mrp1": "A[N @  @ .ABS @ noun @ ",
-		"mrp2": "A[N @  @ .ABS @ ADJ @ ",
-		"mrp3": "A[N @  @ .ABS @ verb @ "
+		"trans": "A[N"
 	},
 	{
-		"trans": "A[N",
-		"mrp1": "A[N @  @ .ABS @ noun @ ",
-		"mrp2": "A[N @  @ .ABS @ ADJ @ ",
-		"mrp3": "A[N @  @ .ABS @ verb @ "
+		"trans": "A[N"
 	},
 	{
-		"trans": "AḪ ḪI ḪÉ MEŠ",
-		"mrp1": "AḪ ḪI ḪÉ MEŠ @  @ .ABS @ noun @ ",
-		"mrp2": "AḪ ḪI ḪÉ MEŠ @  @ .ABS @ ADJ @ ",
-		"mrp3": "AḪ ḪI ḪÉ MEŠ @  @ .ABS @ verb @ "
+		"trans": "AḪ ḪI ḪÉ MEŠ"
 	},
 	{
-		"trans": "AḪ[",
-		"mrp1": "AḪ[ @ u.B. @  @ unclear @ "
+		"trans": "AḪ["
 	},
 	{
 		"trans": "AḪluge",
@@ -3823,10 +3800,7 @@
 		"mrp5": "uḫḫi-na @ u.B. @ RELAT.PL.ABS @ noun @ "
 	},
 	{
-		"trans": "BAD",
-		"mrp1": "BAD @  @ .ABS @ noun @ ",
-		"mrp2": "BAD @  @ .ABS @ ADJ @ ",
-		"mrp3": "BAD @  @ .ABS @ verb @ "
+		"trans": "BAD"
 	},
 	{
 		"trans": "BADniri",
@@ -3846,86 +3820,56 @@
 		"mrp6": "pittori-a=lla @ u.B. @ ESS=3PL.ABS @ noun @ "
 	},
 	{
-		"trans": "DIN[GIR",
-		"mrp1": "eni-na @ Gottheit @ RELAT.PL.ABS @ noun @ ",
-		"mrp2": "eni-na-[ @ Gottheit @ RELAT.PL @ noun @ "
+		"trans": "DIN[GIR"
 	},
 	{
-		"trans": "DINGIR",
-		"mrp1": "eni-na @ Gottheit @ RELAT.PL.ABS @ noun @ "
+		"trans": "DINGIR"
 	},
 	{
-		"trans": "DING[IR",
-		"mrp1": "eni-na @ Gottheit @ RELAT.PL.ABS @ noun @ "
+		"trans": "DING[IR"
 	},
 	{
-		"trans": "E",
-		"mrp1": "ai @ falls; wenn @  @ CONJ @ ",
-		"mrp2": "E @ Deich; Kanal @  @ noun @ "
+		"trans": "E"
 	},
 	{
-		"trans": "GI",
-		"mrp1": "GI @  @ .ABS @ noun @ ",
-		"mrp2": "GI @  @ .ABS @ ADJ @ ",
-		"mrp3": "GI @  @ .ABS @ verb @ "
+		"trans": "GI"
 	},
 	{
-		"trans": "GIŠ",
-		"mrp1": "GIŠ @  @ .ABS @ noun @ ",
-		"mrp2": "GIŠ @  @ .ABS @ ADJ @ ",
-		"mrp3": "GIŠ @  @ .ABS @ verb @ "
+		"trans": "GIŠ"
 	},
 	{
-		"trans": "MAŠ",
-		"mrp1": "MAŠ @  @ .ABS @ noun @ ",
-		"mrp2": "MAŠ @  @ .ABS @ ADJ @ ",
-		"mrp3": "MAŠ @  @ .ABS @ verb @ "
+		"trans": "MAŠ"
 	},
 	{
-		"trans": "MI",
-		"mrp1": "MI @  @ .ABS @ noun @ ",
-		"mrp2": "MI @  @ .ABS @ ADJ @ ",
-		"mrp3": "MI @  @ .ABS @ verb @ "
+		"trans": "MI"
 	},
 	{
-		"trans": "RI",
-		"mrp1": "RI @  @ .ABS @ noun @ ",
-		"mrp2": "RI @  @ .ABS @ ADJ @ ",
-		"mrp3": "RI @  @ .ABS @ verb @ "
+		"trans": "RI"
 	},
 	{
-		"trans": "TI",
-		"mrp1": "TI @  @ .ABS @ noun @ ",
-		"mrp2": "TI @  @ .ABS @ ADJ @ ",
-		"mrp3": "TI @  @ .ABS @ verb @ "
+		"trans": "TI"
 	},
 	{
-		"trans": "UD",
-		"mrp1": "šowa @ Tag @  @ noun @ "
+		"trans": "UD"
 	},
 	{
-		"trans": "W[A",
-		"mrp1": "f[ @ u.B. @  @ unclear @ "
+		"trans": "W[A"
 	},
 	{
-		"trans": "W[A",
-		"mrp1": "f[ @ u.B. @  @ unclear @ "
+		"trans": "W[A"
 	},
 	{
 		"trans": "W[A]lu[ž",
 		"mrp1": "W[A]lu[ž @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "W[A",
-		"mrp1": "f[ @ u.B. @  @ unclear @ "
+		"trans": "W[A"
 	},
 	{
-		"trans": "W[A",
-		"mrp1": "f[ @ u.B. @  @ unclear @ "
+		"trans": "W[A"
 	},
 	{
-		"trans": "W[A",
-		"mrp1": "f[ @ u.B. @  @ unclear @ "
+		"trans": "W[A"
 	},
 	{
 		"trans": "Ḫ]ARmiž",
@@ -3937,14 +3881,10 @@
 		"mrp6": "ḫurmi-ž @ u.B. @ ERG @ noun @ "
 	},
 	{
-		"trans": "ḪA",
-		"mrp1": "ḪA @  @ .ABS @ noun @ ",
-		"mrp2": "ḪA @  @ .ABS @ ADJ @ ",
-		"mrp3": "ḪA @  @ .ABS @ verb @ "
+		"trans": "ḪA"
 	},
 	{
-		"trans": "ḪAR[",
-		"mrp1": "ḪAR[ @ u.B. @  @ unclear @ "
+		"trans": "ḪAR["
 	},
 	{
 		"trans": "ḪARna(-)[",
@@ -4030,14 +3970,10 @@
 		"mrp1": "ḪARrāe(-)[ @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "ḪARx[",
-		"mrp1": "ḪAR[ @ u.B. @  @ unclear @ "
+		"trans": "ḪARx["
 	},
 	{
-		"trans": "ḪI",
-		"mrp1": "ḪI @  @ .ABS @ noun @ ",
-		"mrp2": "ḪI @  @ .ABS @ ADJ @ ",
-		"mrp3": "ḪI @  @ .ABS @ verb @ "
+		"trans": "ḪI"
 	},
 	{
 		"trans": "ḪURrar[",
@@ -10810,10 +10746,7 @@
 		"trans": "]"
 	},
 	{
-		"trans": "](-)E",
-		"mrp1": "ai @ falls; wenn @  @ CONJ @ ",
-		"mrp2": "]e @ u.B. @  @ unclear @ ",
-		"mrp3": "E @ Deich; Kanal @  @ noun @ "
+		"trans": "](-)E"
 	},
 	{
 		"trans": "](-)WA(-)innuġie(-)[",
@@ -12291,8 +12224,7 @@
 		"mrp1": "]ḫḫi-ae=lla @ u.B. @ INS=3PL.ABS @ noun @ "
 	},
 	{
-		"trans": "]WA(-)[",
-		"mrp1": "]WA(-)[ @ u.B. @  @ unclear @ "
+		"trans": "]WA(-)["
 	},
 	{
 		"trans": "]ā(-)[",
@@ -15589,10 +15521,7 @@
 		"mrp3": "]x-da=an @  @ DIR=CON @ noun @ "
 	},
 	{
-		"trans": "]xWA",
-		"mrp1": "]xWA @  @ .ABS @ noun @ ",
-		"mrp2": "]xWA @  @ .ABS @ ADJ @ ",
-		"mrp3": "]xWA @  @ .ABS @ verb @ "
+		"trans": "]xWA"
 	},
 	{
 		"trans": "]x-už",
@@ -24296,60 +24225,38 @@
 		"mrp1": "ḫorm+ar+i @ u.B. @ .ABS @ noun @ "
 	},
 	{
-		"trans": "[…",
-		"mrp1": "[… @  @ .ABS @ noun @ ",
-		"mrp2": "[… @  @ .ABS @ ADJ @ ",
-		"mrp3": "[… @  @ .ABS @ verb @ "
+		"trans": "[…"
 	},
 	{
-		"trans": "[…]",
-		"mrp1": "[… @  @ .ABS @ noun @ ",
-		"mrp2": "[… @  @ .ABS @ ADJ @ ",
-		"mrp3": "[… @  @ .ABS @ verb @ "
+		"trans": "[…]"
 	},
 	{
-		"trans": "[𒀹",
-		"mrp1": "[𒀹 @  @ .ABS @ noun @ ",
-		"mrp2": "[𒀹 @  @ .ABS @ ADJ @ ",
-		"mrp3": "[𒀹 @  @ .ABS @ verb @ "
+		"trans": "[𒀹"
 	},
 	{
-		"trans": "AN",
-		"mrp1": "AN @  @ .ABS @ noun @ ",
-		"mrp2": "AN @  @ .ABS @ ADJ @ ",
-		"mrp3": "AN @  @ .ABS @ verb @ "
+		"trans": "AN"
 	},
 	{
-		"trans": "AN(-)[",
-		"mrp1": "AN(-)[ @ u.B. @  @ unclear @ "
+		"trans": "AN(-)["
 	},
 	{
 		"trans": "BADural[i(-)",
 		"mrp1": "BAD.urali @ u.B. @ .ABS @ noun @ "
 	},
 	{
-		"trans": "NI",
-		"mrp1": "NI @  @ .ABS @ noun @ ",
-		"mrp2": "NI @  @ .ABS @ ADJ @ ",
-		"mrp3": "NI @  @ .ABS @ verb @ "
+		"trans": "NI"
 	},
 	{
-		"trans": "PI",
-		"mrp1": "PI @  @ .ABS @ noun @ ",
-		"mrp2": "PI @  @ .ABS @ ADJ @ ",
-		"mrp3": "PI @  @ .ABS @ verb @ "
+		"trans": "PI"
 	},
 	{
-		"trans": "WAx[",
-		"mrp1": "WA[ @ u.B. @  @ unclear @ "
+		"trans": "WAx["
 	},
 	{
-		"trans": "WAx[",
-		"mrp1": "WA[ @ u.B. @  @ unclear @ "
+		"trans": "WAx["
 	},
 	{
-		"trans": "Wx[",
-		"mrp1": "W[ @ u.B. @  @ unclear @ "
+		"trans": "Wx["
 	},
 	{
 		"trans": "IŠTAR-kabinā[ža",
@@ -31338,16 +31245,10 @@
 		"mrp1": "ḫer @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "𒀹",
-		"mrp1": "𒀹 @  @ .ABS @ noun @ ",
-		"mrp2": "𒀹 @  @ .ABS @ ADJ @ ",
-		"mrp3": "𒀹 @  @ .ABS @ verb @ "
+		"trans": "𒀹"
 	},
 	{
-		"trans": "𒀹",
-		"mrp1": "𒀹 @  @ .ABS @ noun @ ",
-		"mrp2": "𒀹 @  @ .ABS @ ADJ @ ",
-		"mrp3": "𒀹 @  @ .ABS @ verb @ "
+		"trans": "𒀹"
 	},
 	{
 		"trans": ""
@@ -32098,22 +31999,13 @@
 		"mrp1": "ḫobri-ne-va @ u.B. @ RELAT.SG-DAT @ noun @ "
 	},
 	{
-		"trans": "IN",
-		"mrp1": "IN @  @ .ABS @ noun @ ",
-		"mrp2": "IN @  @ .ABS @ ADJ @ ",
-		"mrp3": "IN @  @ .ABS @ verb @ "
+		"trans": "IN"
 	},
 	{
-		"trans": "NI",
-		"mrp1": "NI @  @ .ABS @ noun @ ",
-		"mrp2": "NI @  @ .ABS @ ADJ @ ",
-		"mrp3": "NI @  @ .ABS @ verb @ "
+		"trans": "NI"
 	},
 	{
-		"trans": "ŠE",
-		"mrp1": "ŠE @  @ .ABS @ noun @ ",
-		"mrp2": "ŠE @  @ .ABS @ ADJ @ ",
-		"mrp3": "ŠE @  @ .ABS @ verb @ "
+		"trans": "ŠE"
 	},
 	{
 		"trans": "na",
@@ -32128,10 +32020,7 @@
 		"trans": "x"
 	},
 	{
-		"trans": "𒀹",
-		"mrp1": "𒀹 @  @ .ABS @ noun @ ",
-		"mrp2": "𒀹 @  @ .ABS @ ADJ @ ",
-		"mrp3": "𒀹 @  @ .ABS @ verb @ "
+		"trans": "𒀹"
 	},
 	{
 		"trans": "]"
@@ -74185,10 +74074,7 @@
 		"trans": "x ]"
 	},
 	{
-		"trans": "x AL",
-		"mrp1": "x AL @  @ .ABS @ noun @ ",
-		"mrp2": "x AL @  @ .ABS @ ADJ @ ",
-		"mrp3": "x AL @  @ .ABS @ verb @ "
+		"trans": "x AL"
 	},
 	{
 		"trans": "x x"
@@ -74651,8 +74537,7 @@
 		"trans": "x-x"
 	},
 	{
-		"trans": "x-xUD",
-		"mrp1": "]UD @  @  @ unclear @ "
+		"trans": "x-xUD"
 	},
 	{
 		"trans": "x-x-[š]i",
@@ -92694,22 +92579,17 @@
 		"mrp1": "ḫe[ @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "…",
-		"mrp1": "… @  @  @ unclear @ "
+		"trans": "…"
 	},
 	{
-		"trans": "…]",
-		"mrp1": "…] @  @  @ unclear @ "
+		"trans": "…]"
 	},
 	{
 		"trans": "tubanzig[iffa]",
 		"mrp1": "tubanzigiffa @ ein Gefäß? @ .ABS @ verb @ "
 	},
 	{
-		"trans": "NI",
-		"mrp1": "NI @  @ .ABS @ noun @ ",
-		"mrp2": "NI @  @ .ABS @ ADJ @ ",
-		"mrp3": "NI @  @ .ABS @ verb @ "
+		"trans": "NI"
 	},
 	{
 		"trans": "aluma",
@@ -92721,20 +92601,13 @@
 		"mrp2": "egi-ne-e=ma @ Inneres; Mitte; innere @ RELAT.SG-DIR/LOC=CON @ noun @ "
 	},
 	{
-		"trans": "𒀹",
-		"mrp1": "𒀹 @  @ .ABS @ noun @ ",
-		"mrp2": "𒀹 @  @ .ABS @ ADJ @ ",
-		"mrp3": "𒀹 @  @ .ABS @ verb @ "
+		"trans": "𒀹"
 	},
 	{
-		"trans": "𒀹",
-		"mrp1": "𒀹 @  @ .ABS @ noun @ ",
-		"mrp2": "𒀹 @  @ .ABS @ ADJ @ ",
-		"mrp3": "𒀹 @  @ .ABS @ verb @ "
+		"trans": "𒀹"
 	},
 	{
-		"trans": "𒀹x",
-		"mrp1": "𒀹[ @ u.B. @  @ unclear @ "
+		"trans": "𒀹x"
 	},
 	{
 		"trans": "𒀹ḫebad",
@@ -92742,8 +92615,7 @@
 		"mrp2": "𒀹ḫ-i-eva=d @  @ AG-POT=1SG.ABS @ verb @ "
 	},
 	{
-		"trans": "𒀹[",
-		"mrp1": "𒀹[ @ u.B. @  @ unclear @ "
+		"trans": "𒀹["
 	},
 	{
 		"trans": "𒀹allanōenež",
@@ -92769,10 +92641,7 @@
 		"mrp1": "𒀹si[ @ u.B. @  @ unclear @ "
 	},
 	{
-		"trans": "𒉽",
-		"mrp1": "𒉽 @  @ .ABS @ noun @ ",
-		"mrp2": "𒉽 @  @ .ABS @ ADJ @ ",
-		"mrp3": "𒉽 @  @ .ABS @ verb @ "
+		"trans": "𒉽"
 	},
 	{
 		"trans": "𒑱",
